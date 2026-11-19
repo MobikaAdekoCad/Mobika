@@ -1,0 +1,78 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Hettich Atira H176 Single Bordure_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "cedfb422-40e0-44a8-97fb-dc3b07c03c2f"
+    },
+    {
+      "name": "Hettich Atira H176 Single Bordure_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "c3332217-7991-40a3-b8b1-0f463b13bdb2"
+    },
+    {
+      "name": "Hettich Atira H176 Single Bordure_420",
+      "insertionPoint": "0,0,0",
+      "depth": "420",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "8b4ec1e4-67b1-47a1-886d-eb19fa190eac"
+    },
+    {
+      "name": "Hettich Atira H176 Single Bordure_470",
+      "insertionPoint": "0,0,0",
+      "depth": "470",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "0c0a76db-656a-4c4e-87eb-a4c23592022b"
+    },
+    {
+      "name": "Hettich Atira H176 Single Bordure_520",
+      "insertionPoint": "0,0,0",
+      "depth": "520",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "ed962159-5b7b-4742-b37f-7ae242af2a98"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "afe53e4b-8a0c-407b-88ef-d20df5c84e21"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "metalside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "-10",
+    "frontMargin": "0",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "36.0",
+    "backPanelSideMargin": "42",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "176",
+    "grooveBeginning": "10",
+    "totalSideMargin": "0",
+    "totalbottomMargin": "26",
+    "backPanelOffset": "0.0",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "209"
+  }
+}

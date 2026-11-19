@@ -1,0 +1,106 @@
+{
+  "cuboids": [],
+  "holes": [],
+  "kitCode": "",
+  "middle": {
+    "dataId": "21c3d143-57ef-46c3-b46e-fcf753a661e3",
+    "enabled": true,
+    "insertionPoint": "0,0,2",
+    "isExpanded": false,
+    "isFixed": false,
+    "name": "Samet Flowbox 16mmH106 Inner Single BordureMiddle"
+  },
+  "model": "",
+  "parameters": {
+    "backPanelBottomMargin": "0",
+    "backPanelHeight": "144",
+    "backPanelOffset": "-2.45",
+    "backPanelSideMargin": "21",
+    "backPanelTopMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelSideMargin": "11",
+    "bottomPanelYOfset": "0",
+    "drawerPT": "16",
+    "frontMargin": "3",
+    "grooveBeginning": "0",
+    "loadCapacity": "50.0",
+    "rearMargin": "12",
+    "securityGap": "10",
+    "sideMargin": "0",
+    "systemBoxHeight": "195",
+    "topMargin": "0",
+    "totalSideMargin": "0",
+    "totalbottomMargin": "47.5"
+  },
+  "sideBlocks": [
+    {
+      "dataId": "5b7c26cc-973d-43da-ad28-2607ca147bfe",
+      "depth": "270",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH106 Inner Single Bordure_270"
+    },
+    {
+      "dataId": "5fdc23fc-8696-42d7-8463-76bc1df0c5e3",
+      "depth": "300",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH106 Inner Single Bordure_300"
+    },
+    {
+      "dataId": "577b2fd4-2ff2-4ac8-8d6b-5887b635d9ef",
+      "depth": "350",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH106 Inner Single Bordure_350"
+    },
+    {
+      "dataId": "182bd40b-c7f3-46d4-a34c-8b9eff1d4c10",
+      "depth": "400",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH106 Inner Single Bordure_400"
+    },
+    {
+      "dataId": "81444524-4f42-445a-8816-5f6d12c01af5",
+      "depth": "450",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH106 Inner Single Bordure_450"
+    },
+    {
+      "dataId": "2008920c-5792-4750-8558-cf10ce46d6c7",
+      "depth": "500",
+      "enabled": true,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH106 Inner Single Bordure_500"
+    },
+    {
+      "dataId": "f0c47e31-7323-435c-9027-94d6f93a7178",
+      "depth": "550",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH106 Inner Single Bordure_550"
+    },
+    {
+      "dataId": "c034f2cf-a265-464f-b373-36cf8f305657",
+      "depth": "600",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH106 Inner Single Bordure_600"
+    }
+  ],
+  "tag": "metalside",
+  "used": 2,
+  "vendor": ""
+}

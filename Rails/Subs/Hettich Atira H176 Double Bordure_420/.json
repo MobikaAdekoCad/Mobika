@@ -1,0 +1,108 @@
+{
+  "side": 0,
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "",
+  "holes": [],
+  "cuboids": [],
+  "subrails": [
+    [
+      {
+        "name": "9194396.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "3e45ff3f-fe72-4a91-a3c6-fa64c78bd636"
+      }
+    ],
+    [
+      {
+        "name": "9237607.dwg",
+        "insertionPoint": "0,2,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "57bdd594-e97c-4598-ae41-2d4511f49ea9"
+      }
+    ],
+    [
+      {
+        "name": "1061450.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "b6897d58-bedc-4cae-9cd0-6824c3236404"
+      },
+      {
+        "name": "1065191.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "83468309-20c9-4c11-83f2-cde21be144df"
+      }
+    ],
+    [
+      {
+        "name": "9194528.dwg",
+        "insertionPoint": "0,0,32",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "c4c80ece-b114-45e3-a8bc-4094f3c254c1"
+      }
+    ],
+    [
+      {
+        "name": "1061965.dwg",
+        "insertionPoint": "0,0,32",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "599691a5-3662-4d0f-a7fc-9cbbe90ebc0b"
+      },
+      {
+        "name": "9002503.dwg",
+        "insertionPoint": "0,0,32",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "41705a48-50e7-4fb2-ae4a-16baf85783fa"
+      }
+    ],
+    [
+      {
+        "name": "1061965.dwg",
+        "insertionPoint": "0,0,-32",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "869238e9-34c3-484b-b604-4bedc116da1a"
+      },
+      {
+        "name": "9002503.dwg",
+        "insertionPoint": "0,0,-32",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "ff468e2f-44a6-4855-8c07-265c0eb239e2"
+      }
+    ],
+    [
+      {
+        "name": "9027831.dwg",
+        "insertionPoint": "0,120,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "d980f06b-49d5-441a-87bd-e5be5045bfe8"
+      }
+    ],
+    [
+      {
+        "name": "9195016.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "82d095de-24b1-45d3-b653-3856a224982f"
+      }
+    ]
+  ],
+  "parameters": {}
+}

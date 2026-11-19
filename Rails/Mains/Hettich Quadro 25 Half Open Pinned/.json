@@ -1,0 +1,74 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Hettich Quadro 25 Half Open Pinned_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "b8b817ec-8bb3-4ea4-a837-2fea03c46e32"
+    },
+    {
+      "name": "Hettich Quadro 25 Half Open Pinned_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "09dd8526-36bd-487f-b4b0-9d0e4e641e16"
+    },
+    {
+      "name": "Hettich Quadro 25 Half Open Pinned_400",
+      "insertionPoint": "0,0,0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "dab66598-3632-48e9-b1ac-bd5bf651f502"
+    },
+    {
+      "name": "Hettich Quadro 25 Half Open Pinned_450",
+      "insertionPoint": "0,0,0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "858c4ae0-412f-4df5-8ecf-9da22e07dcc7"
+    },
+    {
+      "name": "Hettich Quadro 25 Half Open Pinned_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "c117a78e-59e7-432b-9f43-d8f522aa7676"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "fc88e348-40f9-4af3-9a4c-e96b978b95cd"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "woodside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "totalSideMargin-drawerPT",
+    "bottomMargin": "totalbottomMargin-grooveBeginning",
+    "topMargin": "0",
+    "rearMargin": "0",
+    "frontMargin": "0",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0.0",
+    "bottomPanelSideMargin": "0.0",
+    "backPanelSideMargin": "0.0",
+    "backPanelTopMargin": "0.0",
+    "grooveBeginning": "10",
+    "totalSideMargin": "23",
+    "totalbottomMargin": "23.2",
+    "backPanelOffset": "0.0",
+    "securityGap": "10",
+    "loadCapacity": "50.0"
+  }
+}

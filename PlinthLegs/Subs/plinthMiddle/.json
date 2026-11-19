@@ -1,0 +1,19 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [
+    {
+      "name": "SUBTRACT",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "isSideHole": false,
+      "enabled": true
+    }
+  ],
+  "subplinths": [],
+  "plinthRole": 1,
+  "items": []
+}

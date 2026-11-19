@@ -1,0 +1,26 @@
+{
+  "side": 0,
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "",
+  "subrails": [
+    [
+      {
+        "name": "433.07.114.dwg",
+        "insertionPoint": "0,2,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "1b0033b2-d7b0-4ed2-8aed-e67b4b9bf0f5"
+      }
+    ]
+  ],
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": []
+}

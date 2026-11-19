@@ -1,0 +1,20 @@
+{
+  "name": "Uhg 6120 Zeytin",
+  "searchTags": "GIZIR_Uhg ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Uhg 6120 Zeytin_color.jpg",
+  "localThumbnailFileName": "Uhg 6120 Zeytin_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 566,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

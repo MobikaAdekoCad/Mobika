@@ -1,0 +1,78 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Blum Legrabox Free C_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "f45042a9-524c-423b-b3ba-e038874e0d77"
+    },
+    {
+      "name": "Blum Legrabox Free C_400",
+      "insertionPoint": "0,0,0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "b38a652d-d29c-4833-951b-1b606863c571"
+    },
+    {
+      "name": "Blum Legrabox Free C_450",
+      "insertionPoint": "0,0,0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "c02fd6ff-f0c5-401c-8752-880997e6a482"
+    },
+    {
+      "name": "Blum Legrabox Free C_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "6bfdd379-55f0-467b-b307-a9ee820c876e"
+    },
+    {
+      "name": "Blum Legrabox Free C_550",
+      "insertionPoint": "0, 0, 0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "0ffa0d35-7e0d-46d6-a4eb-32b854693feb"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "f661c00b-e4b8-43ee-ace6-47b9d446d853"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "metalside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "10",
+    "frontMargin": "-2",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "17.5",
+    "backPanelSideMargin": "19",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "148",
+    "grooveBeginning": "10",
+    "totalSideMargin": "22",
+    "backPanelOffset": "16-drawerPT",
+    "totalbottomMargin": "40.1",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "194"
+  }
+}

@@ -1,0 +1,12 @@
+[parameters]
+W=600;None
+H1=400;None
+H2=720;None
+D=580;None
+
+[typeDef]
+refBody=RotatedTrapezoid
+
+insertionType=0
+
+assemblyLayerName=

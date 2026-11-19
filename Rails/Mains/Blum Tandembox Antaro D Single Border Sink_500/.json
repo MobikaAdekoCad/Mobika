@@ -1,0 +1,46 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Blum Tandembox Antaro D Single Border Sink_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "e8ef1a8f-176f-4910-8d28-b725057ae132"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "3ab8a25a-c348-4dc3-a289-b96f02240d2f"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "metalside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "8",
+    "frontMargin": "0",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelBackMargin": "-16",
+    "bottomPanelSideMargin": "37.0",
+    "backPanelSideMargin": "43.5",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "67",
+    "grooveBeginning": "10",
+    "totalSideMargin": "22",
+    "backPanelOffset": "0.0",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "totalbottomMargin": "25.2",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "216"
+  }
+}

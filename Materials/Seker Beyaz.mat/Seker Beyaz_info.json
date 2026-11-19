@@ -1,0 +1,20 @@
+{
+  "name": "Seker Beyaz",
+  "searchTags": "",
+  "grainDirection": -1.0,
+  "code": "",
+  "localTextureFileName": "Seker Beyaz_color.png",
+  "localThumbnailFileName": "Seker Beyaz_thumb.png",
+  "specularColor": "255, 242, 242",
+  "reflectanceColor": "255, 242, 242",
+  "diffuseColor": "255, 242, 242",
+  "shininess": 0.0182648401826484,
+  "transparency": 255,
+  "textureLength": 70,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

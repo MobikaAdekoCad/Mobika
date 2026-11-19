@@ -1,0 +1,19 @@
+{
+  "name": "Test Material",
+  "searchTags": "",
+  "grainDirection": 0,
+  "code": "",
+  "attribute1": "",
+  "attribute2": "",
+  "attribute3": "",
+  "attribute4": "",
+  "localTextureFileName": "test_Material.jpeg",
+  "specularColor": "White",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 404,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

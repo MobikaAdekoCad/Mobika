@@ -1,0 +1,20 @@
+{
+  "name": "Yaban Armudu Orma",
+  "searchTags": "Orma",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Yaban Armudu Orma_color.jpg",
+  "localThumbnailFileName": "Yaban Armudu Orma_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1760,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

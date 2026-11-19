@@ -1,0 +1,19 @@
+{
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": [],
+  "subrails": [
+    [
+      {
+        "name": "433.03.953.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "f4d53bca-6acf-4f75-ac13-99accd1ec8a5"
+      }
+    ]
+  ],
+  "side": 0
+}

@@ -1,0 +1,62 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Hettich Atira H144 Bordure Inner_420",
+      "insertionPoint": "0, 0, 0",
+      "depth": "420",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "5834695b-33fd-45f3-8966-a5f29b9f0f9b"
+    },
+    {
+      "name": "Hettich Atira H144 Bordure Inner_470",
+      "insertionPoint": "0,0,0",
+      "depth": "470",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "944f3767-43b1-4f91-ad75-5c5f1bf5fa13"
+    },
+    {
+      "name": "Hettich Atira H144 Bordure Inner_520",
+      "insertionPoint": "0,0,0",
+      "depth": "520",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "5d4ee875-6d73-4476-956f-3e8ea59402fc"
+    }
+  ],
+  "middle": {
+    "name": "Hettich Atira H144 Bordure Inner middle",
+    "insertionPoint": "0, 0, 0",
+    "enabled": true,
+    "isFixed": false,
+    "dataId": "e2b997af-28ae-43f4-b201-aeb407eda6e8"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "metalside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "-10",
+    "frontMargin": "0",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "36.0",
+    "backPanelSideMargin": "42",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "144",
+    "grooveBeginning": "10",
+    "totalSideMargin": "0",
+    "totalbottomMargin": "26",
+    "backPanelOffset": "0.0",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "184"
+  }
+}

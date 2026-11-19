@@ -1,0 +1,42 @@
+{
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,37,33.5",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "91bf9043-60eb-488e-aaf4-c4f9bf10b77a"
+    },
+    {
+      "center": "0,165,33.5",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "f026e6a6-aaf8-4735-a320-497c4ef36921"
+    },
+    {
+      "center": "0,229,33.5",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "fbb57014-2ce0-4dbf-944b-b619378811b8"
+    },
+    {
+      "center": "0,261,33.5",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "5559b31c-2fe4-4121-aa40-fa3836be8b3e"
+    }
+  ],
+  "cuboids": [],
+  "subrails": [],
+  "side": 0
+}

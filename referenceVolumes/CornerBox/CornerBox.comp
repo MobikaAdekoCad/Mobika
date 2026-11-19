@@ -1,0 +1,14 @@
+[parameters]
+A=90;None
+W1=900;None
+W2=900;None
+H=720;None
+D1=580;None
+D2=580;None
+
+[typeDef]
+refBody=CornerBoxPlain
+
+insertionType=0
+
+assemblyLayerName=

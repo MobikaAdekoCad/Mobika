@@ -1,0 +1,30 @@
+{
+  "Vendor": "",
+  "Model": "",
+  "Holes": [],
+  "Cuboids": [],
+  "Parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "subrails": [
+    [
+      {
+        "name": "8479020.dwg",
+        "insertionPoint": "65,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "98d05d51-5916-42bd-94dd-d5f04b45b4f7"
+      }
+    ],
+    [
+      {
+        "name": "8473390.dwg",
+        "insertionPoint": "55,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "4545e460-cfe3-41e3-a985-47e01d36a3d9"
+      }
+    ]
+  ],
+  "side": 0
+}

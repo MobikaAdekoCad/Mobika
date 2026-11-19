@@ -1,0 +1,114 @@
+{
+  "kitCode": "",
+  "used": 2,
+  "tag": "metalside",
+  "middle": {
+    "isExpanded": false,
+    "dataId": "a3229c89-f1b1-4c80-8b17-7add2d47bfc0",
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false
+  },
+  "sideBlocks": [
+    {
+      "name": "Samet Smartbox 18mmH100 Double Bordure_270",
+      "insertionPoint": "0,0,0",
+      "depth": "270",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "beb4a0c7-9140-4c42-ac46-4924e4e67bd7"
+    },
+    {
+      "name": "Samet Smartbox 18mmH100 Double Bordure_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "0ba082aa-9e07-40a5-bd6a-42b9a9dab443"
+    },
+    {
+      "name": "Samet Smartbox 18mmH100 Double Bordure_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "b285568d-c513-4c8b-b841-45f70af729e9"
+    },
+    {
+      "name": "Samet Smartbox 18mmH100 Double Bordure_400",
+      "insertionPoint": "0,0,0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "3a8076ab-0985-4b63-837c-487a33b918dd"
+    },
+    {
+      "name": "Samet Smartbox 18mmH100 Double Bordure_450",
+      "insertionPoint": "0,0,0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "10d3c01e-1084-4832-bb1f-2960ecedae47"
+    },
+    {
+      "name": "Samet Smartbox 18mmH100 Double Bordure_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "8fd6aa38-b9d2-467f-908a-0d26cbfd66c3"
+    },
+    {
+      "name": "Samet Smartbox 18mmH100 Double Bordure_550",
+      "insertionPoint": "0,0,0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "22086805-d286-4db9-a5bf-8ae9eeb039f8"
+    },
+    {
+      "name": "Samet Smartbox 18mmH100 Double Bordure_600",
+      "insertionPoint": "0,0,0",
+      "depth": "600",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "d13134aa-72ae-4cfc-aa2e-7ff0563e21db"
+    },
+    {
+      "name": "Samet Smartbox 18mmH100 Double Bordure_650",
+      "insertionPoint": "0,0,0",
+      "depth": "650",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "b80fe827-9a9a-4e56-bf41-eb677fc4bb17"
+    }
+  ],
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "5",
+    "frontMargin": "-2",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelYOfset": "0",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "40.5",
+    "backPanelSideMargin": "45",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "180",
+    "grooveBeginning": "0",
+    "totalSideMargin": "0",
+    "backPanelOffset": "-3",
+    "totalbottomMargin": "31.5",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "225"
+  },
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": []
+}

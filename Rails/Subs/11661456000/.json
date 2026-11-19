@@ -1,0 +1,79 @@
+{
+  "side": 0,
+  "leftCode": "11661456000",
+  "leftQuantity": "1",
+  "leftUnit": "tk",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "metal",
+  "holes": [
+    {
+      "center": "0.00,37.00,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "6cda8e32-7ae7-4fc3-bacd-ed0f29799552"
+    },
+    {
+      "center": "0.00,165.00,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "f9e01396-a400-483c-8f91-8fbee25f3e7e"
+    },
+    {
+      "center": "0.00,261.00,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "c09fe614-6f41-41fa-9b35-838d80ce8334"
+    },
+    {
+      "center": "0.00,421.00,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "b77206e1-0972-434a-9e9e-280a128aae5c"
+    },
+    {
+      "center": "13,48.5,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "4bf96a88-ad7b-440c-9783-997209693515"
+    },
+    {
+      "center": "13,144.5,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "935b28f2-ce5c-40a7-bd06-74f30a934db3"
+    },
+    {
+      "center": "13,400.5,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "77fb2567-30b7-4720-9f03-2eb4e5487f3c"
+    },
+    {
+      "center": "13,468.5,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "3ca41c94-0d96-4104-9279-02d6fec13977"
+    }
+  ],
+  "cuboids": [],
+  "subrails": [],
+  "parameters": {}
+}

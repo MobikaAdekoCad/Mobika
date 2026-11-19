@@ -1,0 +1,93 @@
+{
+  "kitCode": "",
+  "tag": "woodside",
+  "used": 2,
+  "middle": {
+    "isExpanded": false,
+    "dataId": "2fc672fc-287c-48de-b64e-4104e64110b3",
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false
+  },
+  "sideBlocks": [
+    {
+      "name": "Hafele UM S30 Full Open 550",
+      "insertionPoint": "0, 0, 0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": true,
+      "dataId": "83c08937-b5ed-4a7d-953f-55ffb0dea1c9"
+    },
+    {
+      "name": "Hafele UM S30 Full Open 500",
+      "insertionPoint": "0, 0, 0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": true,
+      "dataId": "c22d0f19-1996-484b-b554-8e25fbfd4f81"
+    },
+    {
+      "name": "Hafele UM S30 Full Open 450",
+      "insertionPoint": "0, 0, 0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": true,
+      "dataId": "3b27d5df-086d-4554-a4ae-5eaf9a0e058f"
+    },
+    {
+      "name": "Hafele UM S30 Full Open 400",
+      "insertionPoint": "0, 0, 0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": true,
+      "dataId": "c0312db7-650e-4549-87ef-8efdb8e3f2d8"
+    },
+    {
+      "name": "Hafele UM S30 Full Open 350",
+      "insertionPoint": "0, 0, 0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": true,
+      "dataId": "c643def0-a996-4a22-99ff-d4504995a2b4"
+    },
+    {
+      "name": "Hafele UM S30 Full Open 300",
+      "insertionPoint": "0, 0, 0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": true,
+      "dataId": "449ba9fe-87a2-473b-a490-8153dc824bba"
+    },
+    {
+      "name": "Hafele UM S30 Full Open 250",
+      "insertionPoint": "0, 0, 0",
+      "depth": "250",
+      "enabled": false,
+      "isFixed": true,
+      "dataId": "44ab8e40-68be-401d-a0d9-d4a331255a6c"
+    }
+  ],
+  "parameters": {
+    "sideMargin": "totalSideMargin-drawerPT",
+    "bottomMargin": "totalbottomMargin-grooveBeginning",
+    "topMargin": "0",
+    "rearMargin": "0",
+    "frontMargin": "-2",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelSideMargin": "0.0",
+    "backPanelSideMargin": "0.0",
+    "backPanelTopMargin": "0.0",
+    "grooveBeginning": "10",
+    "totalSideMargin": "23",
+    "totalbottomMargin": "28.0",
+    "backPanelOffset": "0.0",
+    "securityGap": "15",
+    "loadCapacity": "50.0"
+  },
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": []
+}

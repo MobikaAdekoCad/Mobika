@@ -1,0 +1,20 @@
+{
+  "name": "Starwood Messina",
+  "searchTags": "STARWOOD ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Starwood Messina_color.jpg",
+  "localThumbnailFileName": "Starwood Messina_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 603,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

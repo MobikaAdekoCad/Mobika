@@ -1,0 +1,114 @@
+{
+  "kitCode": "",
+  "used": 2,
+  "tag": "metalside",
+  "middle": {
+    "isExpanded": false,
+    "dataId": "6a5f6fdc-e823-4f0f-b5f0-609a9eb5a389",
+    "name": "Samet Smartbox 16mmH100 InnerMiddle",
+    "insertionPoint": "0, 0, 0",
+    "enabled": true,
+    "isFixed": false
+  },
+  "sideBlocks": [
+    {
+      "name": "Samet Smartbox 16mmH100 Inner_270",
+      "insertionPoint": "0,0,0",
+      "depth": "270",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "018c5648-378b-4b16-9b08-8f2a548305cd"
+    },
+    {
+      "name": "Samet Smartbox 16mmH100 Inner_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "4ba6eaaf-c6f8-4a66-a602-8e8a58086878"
+    },
+    {
+      "name": "Samet Smartbox 16mmH100 Inner_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "ec066a83-b2cf-4bf4-b1b1-46446b6efca9"
+    },
+    {
+      "name": "Samet Smartbox 16mmH100 Inner_400",
+      "insertionPoint": "0,0,0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "393c0724-6838-4586-8126-e0b77bda88d4"
+    },
+    {
+      "name": "Samet Smartbox 16mmH100 Inner_450",
+      "insertionPoint": "0,0,0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "2c656103-bad6-4223-a428-3b237aec9f11"
+    },
+    {
+      "name": "Samet Smartbox 16mmH100 Inner_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "94c7488d-8905-42f6-b3e9-6963b4477378"
+    },
+    {
+      "name": "Samet Smartbox 16mmH100 Inner_550",
+      "insertionPoint": "0,0,0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "fa5d62c8-81cb-41b1-95db-4d36e5425c38"
+    },
+    {
+      "name": "Samet Smartbox 16mmH100 Inner_600",
+      "insertionPoint": "0,0,0",
+      "depth": "600",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "cc02056c-5bc2-4f1e-b581-fe9f4202daf4"
+    },
+    {
+      "name": "Samet Smartbox 16mmH100 Inner_650",
+      "insertionPoint": "0,0,0",
+      "depth": "650",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "6716f0eb-8ef8-4bc1-bfca-50de68549c56"
+    }
+  ],
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "5",
+    "frontMargin": "3",
+    "drawerPT": "16",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelYOfset": "0",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "40.5",
+    "backPanelSideMargin": "45",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "68",
+    "grooveBeginning": "0",
+    "totalSideMargin": "0",
+    "backPanelOffset": "-1",
+    "totalbottomMargin": "31.5",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "121"
+  },
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": []
+}

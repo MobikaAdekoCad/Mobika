@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "be106dae-c298-453d-bc54-f588bd701384",
+    "Name": {
+      "tr": "KULPLU"
+    },
+    "SearchKey": "Kulplu",
+    "IsHeader": false
+  },
+  {
+    "Id": "b97f0eea-c72c-4c37-aa4b-4b5d49623d65",
+    "Name": {
+      "tr": "ALUMİNYUM GOLA"
+    },
+    "SearchKey": "ALMGola",
+    "IsHeader": false
+  },
+  {
+    "Id": "bc52cfb0-017c-4f9f-9faa-491acc158fad",
+    "Name": {
+      "tr": "AHŞAP GOLA"
+    },
+    "SearchKey": "WGola",
+    "IsHeader": false
+  }
+]

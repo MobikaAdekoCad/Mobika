@@ -1,0 +1,750 @@
+{
+  "GY_BaseLB": {
+    "type": "decimal",
+    "value": "-PLH+EXT_BL"
+  },
+  "GY_BaseRB": {
+    "type": "decimal",
+    "value": "-PLH+EXT_BR"
+  },
+  "GY_LB": {
+    "type": "decimal",
+    "value": "EXT_BL"
+  },
+  "GY_RB": {
+    "type": "decimal",
+    "value": "EXT_BR"
+  },
+  "GY_BL": {
+    "type": "decimal",
+    "value": "if(EXT_BL < 0| 0, -PT)"
+  },
+  "GY_BR": {
+    "type": "decimal",
+    "value": "if(EXT_BR < 0| 0, -PT)"
+  },
+  "GY_LT": {
+    "type": "decimal",
+    "value": "EXT_TL"
+  },
+  "GY_RT": {
+    "type": "decimal",
+    "value": "EXT_TR"
+  },
+  "GY_TL": {
+    "type": "decimal",
+    "value": "if(EXT_TL < 0| 0, -PT)"
+  },
+  "GY_TR": {
+    "type": "decimal",
+    "value": "if(EXT_TR < 0| 0, -PT)"
+  },
+  "AppBaseOvenGBack": {
+    "type": "decimal",
+    "value": "AppTallGBack"
+  },
+  "AppTallGBack": {
+    "type": "decimal",
+    "value": "50"
+  },
+  "AdjGLift": {
+    "type": "decimal",
+    "value": "35"
+  },
+  "AdjGSideGlass": {
+    "type": "decimal",
+    "value": "2"
+  },
+  "AdjGFrontGlass": {
+    "type": "decimal",
+    "value": "10"
+  },
+  "AdjGFront": {
+    "type": "decimal",
+    "value": "10"
+  },
+  "AdjGSide": {
+    "type": "decimal",
+    "value": "0"
+  },
+  "AdjWFront": {
+    "type": "decimal",
+    "value": "AdjGFront"
+  },
+  "AdjGStay": {
+    "type": "decimal",
+    "value": "25"
+  },
+  "AdjGGas": {
+    "type": "decimal",
+    "value": "65"
+  },
+  "MicroH": {
+    "type": "decimal",
+    "value": "382"
+  },
+  "MicroTallH": {
+    "type": "decimal",
+    "value": "385"
+  },
+  "MicroPartHGola": {
+    "type": "decimal",
+    "value": "70"
+  },
+  "MicroTallHGola": {
+    "type": "decimal",
+    "value": "MicroTallH+MicropartHGola+GolaWCGap+GolaWCOverlapB+(PT/2)-DOsTopClr"
+  },
+  "MicroPartH": {
+    "type": "decimal",
+    "value": "70"
+  },
+  "AspHCalc": {
+    "type": "decimal",
+    "value": "180"
+  },
+  "AspH": {
+    "type": "decimal",
+    "value": "135"
+  },
+  "BPDep": {
+    "type": "decimal",
+    "value": "8"
+  },
+  "BPLoss": {
+    "type": "decimal",
+    "value": "0.5"
+  },
+  "BPOff": {
+    "type": "decimal",
+    "value": "BPGrooveFinish-BPDep-BPLoss"
+  },
+  "BPT": {
+    "type": "decimal",
+    "value": "8"
+  },
+  "BPGrooveFinish": {
+    "type": "decimal",
+    "value": "20"
+  },
+  "DG2D": {
+    "type": "decimal",
+    "value": "3"
+  },
+  "DGPL": {
+    "type": "decimal",
+    "value": "1.5"
+  },
+  "DPT": {
+    "type": "decimal",
+    "value": "PT"
+  },
+  "F_Gola_D": {
+    "type": "decimal",
+    "value": "26"
+  },
+  "F_Gola_H": {
+    "type": "decimal",
+    "value": "18.8"
+  },
+  "MarkerDia": {
+    "type": "decimal",
+    "value": "3"
+  },
+  "MarkerDep": {
+    "type": "decimal",
+    "value": "2"
+  },
+  "MarkerCapDia": {
+    "type": "decimal",
+    "value": "35"
+  },
+  "MarkerCapDep": {
+    "type": "decimal",
+    "value": "14"
+  },
+  "MarkerHSideDia": {
+    "type": "decimal",
+    "value": "MarkerDia"
+  },
+  "MarkerHSideDep": {
+    "type": "decimal",
+    "value": "MarkerDep"
+  },
+  "MarkerHDoorDia": {
+    "type": "decimal",
+    "value": "MarkerDia"
+  },
+  "MarkerHDoorDep": {
+    "type": "decimal",
+    "value": "MarkerDep"
+  },
+  "PlFrontOff": {
+    "type": "decimal",
+    "value": "PT+TKO"
+  },
+  "PlBackOff": {
+    "type": "decimal",
+    "value": "90"
+  },
+  "PlSideOff": {
+    "type": "decimal",
+    "value": "if(W < 251| PlMinSideOff, PlStdSideOff)"
+  },
+  "PlMinSideOff": {
+    "type": "decimal",
+    "value": "20"
+  },
+  "PlStdSideOff": {
+    "type": "decimal",
+    "value": "60"
+  },
+  "SinkBotPGFront": {
+    "type": "decimal",
+    "value": "2"
+  },
+  "SinkBotPGBack": {
+    "type": "decimal",
+    "value": "495"
+  },
+  "WorktopT": {
+    "type": "decimal",
+    "value": "40"
+  },
+  "PlWidth": {
+    "type": "decimal",
+    "value": "45"
+  },
+  "CLRWallXBtwn": {
+    "type": "decimal",
+    "value": "3"
+  },
+  "CLRWallXSide": {
+    "type": "decimal",
+    "value": "1.5"
+  },
+  "CLRWallZBot": {
+    "type": "decimal",
+    "value": "0"
+  },
+  "CLRWallZBtwn": {
+    "type": "decimal",
+    "value": "3"
+  },
+  "CLRWallZTop": {
+    "type": "decimal",
+    "value": "3"
+  },
+  "CLRBaseXSide": {
+    "type": "decimal",
+    "value": "1.5"
+  },
+  "CLRBaseXBtwn": {
+    "type": "decimal",
+    "value": "1.5"
+  },
+  "CLRBaseZBot": {
+    "type": "decimal",
+    "value": "0"
+  },
+  "CLRBaseZBtwn": {
+    "type": "decimal",
+    "value": "3"
+  },
+  "CLRBaseZTop": {
+    "type": "decimal",
+    "value": "3"
+  },
+  "CLROffset": {
+    "type": "decimal",
+    "value": "2"
+  },
+  "CLRSinkDrwZBot": {
+    "type": "decimal",
+    "value": "if(SinkBotPGFront > 0| -PT| -36)"
+  },
+  "DRW_M": {
+    "type": "decimal",
+    "value": "110"
+  },
+  "DRW_E": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "DRW_L": {
+    "type": "decimal",
+    "value": "160"
+  },
+  "DRW_XL": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "DRW_G": {
+    "type": "decimal",
+    "value": "95"
+  },
+  "DRW_S": {
+    "type": "decimal",
+    "value": "75"
+  },
+  "DRW_K": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "OvenPartGola": {
+    "type": "decimal",
+    "value": "70"
+  },
+  "OvenHBase": {
+    "type": "decimal",
+    "value": "582"
+  },
+  "OvenHTall": {
+    "type": "decimal",
+    "value": "588"
+  },
+  "OvenHTallGola": {
+    "type": "decimal",
+    "value": "OvenHTall+GolaWCGap+OvenPartGola+PT+PT/2-DOsMidClr"
+  },
+  "TallAHRef": {
+    "type": "decimal",
+    "value": "BUH-PT-PT"
+  },
+  "TallAHRefGola": {
+    "type": "decimal",
+    "value": "TallAHRef"
+  },
+  "TallAH2Ref": {
+    "type": "decimal",
+    "value": "BUH-PT-PT-DOsTopClr+(PT-DOsMidClr)/2+DOsMidClr"
+  },
+  "TallAH2RefGola": {
+    "type": "decimal",
+    "value": "TallAHRef"
+  },
+  "TallWHRef": {
+    "type": "decimal",
+    "value": "((BUH+BSH)-PT-(PT / 2))"
+  },
+  "Tall1DrwRef": {
+    "type": "decimal",
+    "value": "(BUH-DOsTopClr+DOsMidClr)/2-PT-PT"
+  },
+  "Tall1L1MDrwRef": {
+    "type": "decimal",
+    "value": "Tall1DrwRef+PT+(Tall1DrwRef/2)"
+  },
+  "Tall1L1MDrwRefGola": {
+    "type": "decimal",
+    "value": "Tall1L1MDrwRef+CLRBaseXBtwn+CLRBaseZTop-PT"
+  },
+  "Tall1DrwRefGola": {
+    "type": "decimal",
+    "value": "((BUH/2)-PT*2)"
+  },
+  "MinNotch": {
+    "type": "decimal",
+    "value": "60"
+  },
+  "MiddleNotchPos": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_CORNERCol_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_CORNERCol_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_CORNERLEFTCol_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_CORNERLEFTCol_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_CORNERLEFTMIDDLE_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_CORNERLEFTMIDDLE_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_CORNERLEFTMIDDLE_1_X": {
+    "type": "decimal",
+    "value": "100"
+  },
+  "FNT_CORNERLEFTTOPBeam_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_CORNERLEFTTOPBeam_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_CORNERRIGHTCol_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_CORNERRIGHTCol_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_CORNERRIGHTMIDDLE_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_CORNERRIGHTMIDDLE_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_CORNERRIGHTMIDDLE_1_X": {
+    "type": "decimal",
+    "value": "100"
+  },
+  "FNT_CORNERRIGHTTOPBeam_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_CORNERRIGHTTOPBeam_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_LEFTCol_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_LEFTCol_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_MIDDLECol_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_MIDDLE_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_MIDDLE_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_MIDDLE_1_X": {
+    "type": "decimal",
+    "value": "100"
+  },
+  "FNT_RIGHTCol_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_RIGHTCol_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "FNT_TOPBeam_1_D": {
+    "type": "decimal",
+    "value": "250"
+  },
+  "FNT_TOPBeam_1_W": {
+    "type": "decimal",
+    "value": "200"
+  },
+  "MIDDLECol_1_W": {
+    "type": "decimal",
+    "value": "if(FNT_CORNERLEFTMIDDLE_1_D > (MinNotch+1) | FNT_CORNERLEFTMIDDLE_1_D | if(FNT_CORNERRIGHTMIDDLE_1_W > (MinNotch+1) | FNT_CORNERRIGHTMIDDLE_1_W | FNT_MIDDLE_1_W))"
+  },
+  "MIDDLECol_1_D": {
+    "type": "decimal",
+    "value": "if(FNT_CORNERLEFTMIDDLE_1_W > (MinNotch+1) | FNT_CORNERLEFTMIDDLE_1_W | if(FNT_CORNERRIGHTMIDDLE_1_D > (MinNotch+1) | FNT_CORNERRIGHTMIDDLE_1_D | FNT_MIDDLE_1_D))"
+  },
+  "MIDDLECol_1_X": {
+    "type": "decimal",
+    "value": "if(FNT_CORNERLEFTMIDDLE_1_X > (MiddleNotchPos+1) | W-FNT_CORNERLEFTMIDDLE_1_X-GAP-FNT_CORNERLEFTMIDDLE_1_W | if(FNT_CORNERRIGHTMIDDLE_1_X > (MiddleNotchPos+1) | FNT_CORNERRIGHTMIDDLE_1_X-GAP | FNT_MIDDLE_1_X))"
+  },
+  "LEFTCol_1_W": {
+    "type": "decimal",
+    "value": "if(FNT_CORNERCol_1_W > (MinNotch+1) | FNT_CORNERCol_1_W-GAP | if(FNT_CORNERLeftCol_1_D > (MinNotch+1) | FNT_CORNERLeftCol_1_D | FNT_LEFTCol_1_W))"
+  },
+  "LEFTCol_1_D": {
+    "type": "decimal",
+    "value": "if(FNT_CORNERCol_1_D > (MinNotch+1) | FNT_CORNERCol_1_D | if(FNT_CORNERLeftCol_1_W > (MinNotch+1) | FNT_CORNERLeftCol_1_W | FNT_LEFTCol_1_D))"
+  },
+  "RIGHTCol_1_W": {
+    "type": "decimal",
+    "value": "if(FNT_CORNERCol_1_D > (MinNotch+1) | FNT_CORNERCol_1_D-GAP | if(FNT_CORNERRIGHTCol_1_W > (MinNotch+1) | FNT_CORNERRIGHTCol_1_W+GAP | FNT_RIGHTCol_1_W))"
+  },
+  "RIGHTCol_1_D": {
+    "type": "decimal",
+    "value": "if(FNT_CORNERCol_1_W > (MinNotch+1) | FNT_CORNERCol_1_W | if(FNT_CORNERRIGHTCol_1_D > (MinNotch+1) | FNT_CORNERRIGHTCol_1_D | FNT_RIGHTCol_1_D))"
+  },
+  "GAP": {
+    "type": "decimal",
+    "value": "0"
+  },
+  "GlasShelvesPT": {
+    "type": "decimal",
+    "value": "6"
+  },
+  "FUD": {
+    "type": "decimal",
+    "value": "450"
+  },
+  "LED_W": {
+    "type": "decimal",
+    "value": "10"
+  },
+  "LED_D": {
+    "type": "decimal",
+    "value": "6"
+  },
+  "LEDLEFT_OFF": {
+    "type": "decimal",
+    "value": "100"
+  },
+  "LEDRIGHT_OFF": {
+    "type": "decimal",
+    "value": "100"
+  },
+  "LEDTOP_OFF": {
+    "type": "decimal",
+    "value": "100"
+  },
+  "LEDBOT_OFF": {
+    "type": "decimal",
+    "value": "100"
+  },
+  "TRUE": {
+    "type": "decimal",
+    "value": "1"
+  },
+  "FALSE": {
+    "type": "decimal",
+    "value": "0"
+  },
+  "LED_LEFT": {
+    "type": "decimal",
+    "value": "TRUE"
+  },
+  "LED_RIGHT": {
+    "type": "decimal",
+    "value": "TRUE"
+  },
+  "LED_BOTTOM": {
+    "type": "decimal",
+    "value": "TRUE"
+  },
+  "TOP_LED": {
+    "type": "decimal",
+    "value": "TRUE"
+  },
+  "PJ_BASEBOT": {
+    "type": "decimal",
+    "value": "-PT"
+  },
+  "PJ_BASETOP": {
+    "type": "decimal",
+    "value": "0"
+  },
+  "PJ_SINKBOT": {
+    "type": "decimal",
+    "value": "PJ_BASEBOT"
+  },
+  "PJ_OVENBOT": {
+    "type": "decimal",
+    "value": "PJ_BASEBOT"
+  },
+  "PJ_DRWBOT": {
+    "type": "decimal",
+    "value": "PJ_BASEBOT"
+  },
+  "PJ_DRWTOP": {
+    "type": "decimal",
+    "value": "PJ_BASETOP"
+  },
+  "PJ_BASEBLINDBOT": {
+    "type": "decimal",
+    "value": "PJ_BASEBOT"
+  },
+  "PJ_BASEBLINDTOP": {
+    "type": "decimal",
+    "value": "PJ_BASETOP"
+  },
+  "PJ_BASECRN90BOT": {
+    "type": "decimal",
+    "value": "PJ_BASEBOT"
+  },
+  "PJ_BASECRN90TOP": {
+    "type": "decimal",
+    "value": "PJ_BASETOP"
+  },
+  "PJ_BASECRN135BOT": {
+    "type": "decimal",
+    "value": "PJ_BASEBOT"
+  },
+  "PJ_BASECRN135TOP": {
+    "type": "decimal",
+    "value": "PJ_BASETOP"
+  },
+  "PJ_WALLBOT": {
+    "type": "decimal",
+    "value": "0"
+  },
+  "PJ_WALLTOP": {
+    "type": "decimal",
+    "value": "0"
+  },
+  "PJ_WALLBLINDBOT": {
+    "type": "decimal",
+    "value": "PJ_WALLBOT"
+  },
+  "PJ_WALLBLINDTOP": {
+    "type": "decimal",
+    "value": "PJ_WALLTOP"
+  },
+  "PJ_WALLCRN90BOT": {
+    "type": "decimal",
+    "value": "PJ_WALLBOT"
+  },
+  "PJ_WALLCRN90TOP": {
+    "type": "decimal",
+    "value": "PJ_WALLTOP"
+  },
+  "PJ_FRIDGE90BOT": {
+    "type": "decimal",
+    "value": "PJ_WALLBOT"
+  },
+  "PJ_FRIDGE90TOP": {
+    "type": "decimal",
+    "value": "PJ_WALLTOP"
+  },
+  "PJ_TALLBOT": {
+    "type": "decimal",
+    "value": "-PT"
+  },
+  "PJ_TALLTOP": {
+    "type": "decimal",
+    "value": "0"
+  },
+  "PJ_TALLBLINDBOT": {
+    "type": "decimal",
+    "value": "PJ_TALLBOT"
+  },
+  "PJ_TALLBLINDTOP": {
+    "type": "decimal",
+    "value": "PJ_TALLTOP"
+  },
+  "PJ_TALLCRN90BOT": {
+    "type": "decimal",
+    "value": "PJ_TALLBOT"
+  },
+  "PJ_TALLCRN90TOP": {
+    "type": "decimal",
+    "value": "PJ_TALLTOP"
+  },
+  "PJ_TALLOVENBOT": {
+    "type": "decimal",
+    "value": "PJ_TALLBOT"
+  },
+  "PJ_TALLOVENTOP": {
+    "type": "decimal",
+    "value": "PJ_TALLTOP"
+  },
+  "MarkerRailDia": {
+    "type": "decimal",
+    "value": "3"
+  },
+  "MarkerRailDep": {
+    "type": "decimal",
+    "value": "2"
+  },
+  "MarkerLiftDia": {
+    "type": "decimal",
+    "value": "5"
+  },
+  "MarkerLiftDep": {
+    "type": "decimal",
+    "value": "12"
+  },
+  "MarkerLiftDia_V": {
+    "type": "decimal",
+    "value": "3"
+  },
+  "MarkerLiftDep_V": {
+    "type": "decimal",
+    "value": "2"
+  },
+  "DOORDRW_2_1": {
+    "type": "decimal",
+    "value": "(BUH-DOsTopClr-DOsMidClr-DOsBotClr)/2"
+  },
+  "GolaAlmDiff": {
+    "type": "decimal",
+    "value": "30"
+  },
+  "GolaWDiff": {
+    "type": "decimal",
+    "value": "30"
+  },
+  "GBUH": {
+    "type": "decimal",
+    "value": "BUH+GolaAlmDiff"
+  },
+  "WBUH": {
+    "type": "decimal",
+    "value": "BUH+GolaWDiff"
+  },
+  "GUH": {
+    "type": "decimal",
+    "value": "BUH+PLH"
+  },
+  "DRW_MG": {
+    "type": "decimal",
+    "value": "160"
+  },
+  "Kyt_OnYatay": {
+    "type": "decimal",
+    "value": "100"
+  },
+  "Kyt_ArkaDikey": {
+    "type": "decimal",
+    "value": "100"
+  },
+  "Kyt_OnDikey": {
+    "type": "decimal",
+    "value": "80"
+  },
+  "Kyt_AltDikey": {
+    "type": "decimal",
+    "value": "75"
+  },
+  "Kyt_ArkaYatay": {
+    "type": "decimal",
+    "value": "100"
+  },
+  "OvenHTallWGola": {
+    "type": "decimal",
+    "value": "500"
+  },
+  "MikroTallWGola": {
+    "type": "decimal",
+    "value": "350"
+  },
+  "K_Sark": {
+    "type": "decimal",
+    "value": "0"
+  },
+  "D_Gola_D": {
+    "type": "decimal",
+    "value": "12"
+  },
+  "MicroTallWGola": {
+    "type": "decimal",
+    "value": "450"
+  }
+}

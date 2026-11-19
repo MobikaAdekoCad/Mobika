@@ -1,0 +1,49 @@
+{
+  "side": 0,
+  "leftCode": "127168360022",
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightCode": "127168360021",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "material": "metal",
+  "subrails": [],
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0.10,37.00,39.00",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "e6847139-15f5-4b13-bc41-ba70674871a8"
+    },
+    {
+      "center": "0.10,69.00,39.00",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "e3c0f657-c263-4567-ba2a-07827bce963e"
+    },
+    {
+      "center": "0.10,165.00,39.00",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "6ebcba38-46fe-4a7d-af10-a62bfb66b6a5"
+    },
+    {
+      "center": "0.10,261.00,39.00",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "a117bbb4-5d52-42af-a36f-15cb8d9cdb73"
+    }
+  ],
+  "cuboids": []
+}

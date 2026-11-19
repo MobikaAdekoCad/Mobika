@@ -1,0 +1,20 @@
+{
+  "name": "Transparent",
+  "searchTags": "",
+  "grainDirection": -1,
+  "code": "",
+  "attribute1": "",
+  "attribute2": "",
+  "attribute3": "",
+  "attribute4": "",
+  "localTextureFileName": "Transparent.png",
+  "localThumbnailFileName": null,
+  "specularColor": "White",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 0,
+  "textureLength": 70,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

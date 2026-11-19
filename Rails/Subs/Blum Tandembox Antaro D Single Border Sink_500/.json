@@ -1,0 +1,101 @@
+{
+  "side": 0,
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "",
+  "holes": [],
+  "cuboids": [],
+  "subrails": [
+    [
+      {
+        "name": "7907526.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "36caec52-a829-4fa7-8977-74d798f68091"
+      }
+    ],
+    [
+      {
+        "name": "9301459.dwg",
+        "insertionPoint": "0,2,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "841bafed-41ce-4f8a-9017-568999342983"
+      }
+    ],
+    [
+      {
+        "name": "7561427.dwg",
+        "insertionPoint": "0,230,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "33260907-90aa-441e-b038-c90ce0304230"
+      }
+    ],
+    [
+      {
+        "name": "8338119.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "5ce18711-b7f9-493b-87fa-824b9443ff9e"
+      },
+      {
+        "name": "ZSF.39A2.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "d40db324-4361-4122-acab-563a902322bb"
+      },
+      {
+        "name": "8338119.dwg",
+        "insertionPoint": "139,150,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "7118bd02-7c44-488b-b283-717205d9cebb"
+      }
+    ],
+    [
+      {
+        "name": "8705976.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "39c7ae01-a488-40b6-b557-4de65762a483"
+      }
+    ],
+    [
+      {
+        "name": "eviye_d_arka_tutucu.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "d7907bb8-b3ce-4145-be3b-110dd7025915"
+      }
+    ],
+    [
+      {
+        "name": "eviye_ic_tutucu.dwg",
+        "insertionPoint": "170,230,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "7e1c6cf3-b656-467e-962b-17fb93aeceab"
+      }
+    ],
+    [
+      {
+        "name": "eviye_ic_yanak.dwg",
+        "insertionPoint": "170,150,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "571dbdf4-ea02-4ff1-b69c-32b4c1099862"
+      }
+    ]
+  ],
+  "parameters": {}
+}

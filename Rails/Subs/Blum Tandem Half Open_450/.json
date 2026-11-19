@@ -1,0 +1,33 @@
+{
+  "side": 0,
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "",
+  "holes": [],
+  "cuboids": [],
+  "subrails": [
+    [
+      {
+        "name": "550F4500B.dwg",
+        "insertionPoint": "0,2,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "11890d83-e1a8-482e-ab86-88ae768f7357"
+      }
+    ],
+    [
+      {
+        "name": "T51.1700.04 L.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "825cde3b-f5c2-42c9-bf7d-fb6d22b96ebc"
+      }
+    ]
+  ],
+  "parameters": {}
+}

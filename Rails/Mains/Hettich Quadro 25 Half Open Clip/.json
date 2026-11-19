@@ -1,0 +1,74 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Hettich Quadro 25 Half Open Clip_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "3daff5bc-194d-4089-acc8-d7a9a8731e00"
+    },
+    {
+      "name": "Hettich Quadro 25 Half Open Clip_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "889ce1b0-4a28-45f0-a121-d22e814486fd"
+    },
+    {
+      "name": "Hettich Quadro 25 Half Open Clip_400",
+      "insertionPoint": "0,0,0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "f298e7c6-4d38-4960-a3f5-a46449f30836"
+    },
+    {
+      "name": "Hettich Quadro 25 Half Open Clip_450",
+      "insertionPoint": "0,0,0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "40260a6b-6438-47fe-9e81-3d0f208949d7"
+    },
+    {
+      "name": "Hettich Quadro 25 Half Open Clip_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "4b9df291-c1dd-4ffc-b9fe-b651133ca65f"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "19307db9-f6d8-409a-ae2b-19e28d1f0326"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "woodside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "totalSideMargin-drawerPT",
+    "bottomMargin": "totalbottomMargin-grooveBeginning",
+    "topMargin": "0",
+    "rearMargin": "0",
+    "frontMargin": "0",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0.0",
+    "bottomPanelSideMargin": "0.0",
+    "backPanelSideMargin": "0.0",
+    "backPanelTopMargin": "0.0",
+    "grooveBeginning": "10",
+    "totalSideMargin": "23",
+    "totalbottomMargin": "23.2",
+    "backPanelOffset": "0.0",
+    "securityGap": "10",
+    "loadCapacity": "50.0"
+  }
+}

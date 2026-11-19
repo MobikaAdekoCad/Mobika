@@ -1,0 +1,98 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Blum Tandem Full Open_250",
+      "insertionPoint": "0, 0, 0",
+      "depth": "250",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "f64653a8-9019-4eef-b273-142a67d60def"
+    },
+    {
+      "name": "Blum Tandem Full Open_270",
+      "insertionPoint": "0, 0, 0",
+      "depth": "270",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "b0d6eed5-6851-4693-9fa4-bc21d8a4fe84"
+    },
+    {
+      "name": "Blum Tandem Full Open_300",
+      "insertionPoint": "0, 0, 0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "50f955f3-2fc9-44d7-8925-e1dbc481c7be"
+    },
+    {
+      "name": "Blum Tandem Full Open_350",
+      "insertionPoint": "0, 0, 0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "eecb6f27-3ba5-488c-9062-07469eb566a4"
+    },
+    {
+      "name": "Blum Tandem Full Open_400",
+      "insertionPoint": "0, 0, 0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "e3d87edc-469e-445a-a8fb-9dce9797e71d"
+    },
+    {
+      "name": "Blum Tandem Full Open_450",
+      "insertionPoint": "0, 0, 0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "0ec9204d-42c4-4664-bfde-3fcd4bb1f35a"
+    },
+    {
+      "name": "Blum Tandem Full Open_500",
+      "insertionPoint": "0, 0, 0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "4260b2af-f48c-4722-ba80-b6e071b37d1c"
+    },
+    {
+      "name": "Blum Tandem Full Open_550",
+      "insertionPoint": "0, 0, 0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "810badfa-99f2-4a7b-9560-cf29a86e3f5b"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "05532060-3d33-427a-ba46-55b79bc938e0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "woodside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "totalSideMargin-drawerPT",
+    "bottomMargin": "totalbottomMargin-grooveBeginning",
+    "topMargin": "0",
+    "rearMargin": "10",
+    "frontMargin": "-2",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelSideMargin": "0.0",
+    "backPanelSideMargin": "0.0",
+    "backPanelTopMargin": "0.0",
+    "grooveBeginning": "11",
+    "totalSideMargin": "24.5",
+    "totalbottomMargin": "27.2",
+    "backPanelOffset": "0.0",
+    "securityGap": "5",
+    "loadCapacity": "50.0"
+  }
+}

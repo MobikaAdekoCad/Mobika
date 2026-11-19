@@ -1,0 +1,106 @@
+{
+  "cuboids": [],
+  "holes": [],
+  "kitCode": "",
+  "middle": {
+    "dataId": "b9e5f52e-1322-4ad8-9d32-18212bde2561",
+    "enabled": true,
+    "insertionPoint": "0,0,2",
+    "isExpanded": false,
+    "isFixed": false,
+    "name": "Samet Flowbox 18mmH106 InnerMiddle"
+  },
+  "model": "",
+  "parameters": {
+    "backPanelBottomMargin": "0",
+    "backPanelHeight": "58",
+    "backPanelOffset": "-2.45",
+    "backPanelSideMargin": "21",
+    "backPanelTopMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelSideMargin": "11",
+    "bottomPanelYOfset": "0",
+    "drawerPT": "PT",
+    "frontMargin": "3",
+    "grooveBeginning": "0",
+    "loadCapacity": "50.0",
+    "rearMargin": "12",
+    "securityGap": "10",
+    "sideMargin": "0",
+    "systemBoxHeight": "108",
+    "topMargin": "0",
+    "totalSideMargin": "0",
+    "totalbottomMargin": "47.5"
+  },
+  "sideBlocks": [
+    {
+      "dataId": "ac9db9bf-34af-47ae-bc27-1b2bc6fc5c48",
+      "depth": "270",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 18mmH106 Inner_270"
+    },
+    {
+      "dataId": "7b09da67-e76a-4ab9-88d3-565757c214b5",
+      "depth": "300",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 18mmH106 Inner_300"
+    },
+    {
+      "dataId": "dc5f732a-b27e-4252-a7ca-d1dbf842714c",
+      "depth": "350",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 18mmH106 Inner_350"
+    },
+    {
+      "dataId": "19bd9fff-6f61-46f5-b5b3-574b99fd4345",
+      "depth": "400",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 18mmH106 Inner_400"
+    },
+    {
+      "dataId": "23718d9a-ab5a-4a95-a6cf-321b1803a44d",
+      "depth": "450",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 18mmH106 Inner_450"
+    },
+    {
+      "dataId": "6fb85bce-e914-4385-8e91-84b23d9aaf32",
+      "depth": "500",
+      "enabled": true,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 18mmH106 Inner_500"
+    },
+    {
+      "dataId": "31d7775b-ce5a-4ddf-b732-6cdb4552bde1",
+      "depth": "550",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 18mmH106 Inner_550"
+    },
+    {
+      "dataId": "98591ad6-d3ab-46f3-8354-1d7f51cc9f7d",
+      "depth": "600",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 18mmH106 Inner_600"
+    }
+  ],
+  "tag": "metalside",
+  "used": 2,
+  "vendor": ""
+}

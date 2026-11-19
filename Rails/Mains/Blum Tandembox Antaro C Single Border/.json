@@ -1,0 +1,94 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Blum Tandembox Antaro C Single Border_270",
+      "insertionPoint": "0, 0, 0",
+      "depth": "270",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "2c4443a0-8c4d-44b7-9029-13fea8517637"
+    },
+    {
+      "name": "Blum Tandembox Antaro C Single Border_300",
+      "insertionPoint": "0, 0, 0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "fdcf4006-6da9-4e17-9c8a-dd937bd7c047"
+    },
+    {
+      "name": "Blum Tandembox Antaro C Single Border_350",
+      "insertionPoint": "0, 0, 0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "8be331e4-da95-488b-874b-6b946c53eeda"
+    },
+    {
+      "name": "Blum Tandembox Antaro C Single Border_400",
+      "insertionPoint": "0, 0, 0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "534437c4-1c16-43ff-be19-7d52e3a4e107"
+    },
+    {
+      "name": "Blum Tandembox Antaro C Single Border_450",
+      "insertionPoint": "0, 0, 0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "f46b130f-3854-4a39-871d-ac98eb028777"
+    },
+    {
+      "name": "Blum Tandembox Antaro C Single Border_500",
+      "insertionPoint": "0, 0, 0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "bc0435e5-88f7-429a-a89c-6f4e51429c40"
+    },
+    {
+      "name": "Blum Tandembox Antaro C Single Border_550",
+      "insertionPoint": "0, 0, 0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "799c72af-f924-43da-9172-ff14bbe68b14"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "e2766fe9-b22a-4009-bb8f-367a4e99a1cd"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "metalside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "7.20",
+    "topMargin": "0",
+    "rearMargin": "8",
+    "frontMargin": "-2",
+    "drawerPT": "18.00",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "37.0",
+    "backPanelSideMargin": "43.5",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "151",
+    "grooveBeginning": "10",
+    "totalSideMargin": "22",
+    "backPanelOffset": "0",
+    "totalbottomMargin": "25.2",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "184"
+  }
+}

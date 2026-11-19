@@ -1,0 +1,92 @@
+{
+  "cuboids": [],
+  "holes": [],
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "material": "",
+  "model": "",
+  "parameters": {},
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "side": 0,
+  "subrails": [
+    [
+      {
+        "dataId": "f74f87b4-f089-4528-9b6d-872f43b5d25a",
+        "enabled": true,
+        "insertionPoint": "0, 2, 0",
+        "isFixed": true,
+        "name": "127168370022.dwg"
+      }
+    ],
+    [
+      {
+        "dataId": "fb055488-fb7e-4921-9fb9-b98eb2145f52",
+        "enabled": true,
+        "insertionPoint": "0,0,0",
+        "isFixed": false,
+        "name": "127171470302.dwg"
+      }
+    ],
+    [
+      {
+        "dataId": "28e0e7d6-93bd-4549-a873-5e89cd9578e4",
+        "enabled": false,
+        "insertionPoint": "0,0,2",
+        "isFixed": false,
+        "name": "127974125.dwg"
+      },
+      {
+        "dataId": "8c4fe519-a7e8-49a4-b2b5-46244a323c72",
+        "enabled": true,
+        "insertionPoint": "0,0,2",
+        "isFixed": false,
+        "name": "127974121.dwg"
+      }
+    ],
+    [
+      {
+        "dataId": "59888fad-0ec9-48a7-bb1b-c90ecf3e9d1c",
+        "enabled": false,
+        "insertionPoint": "0,0,0",
+        "isFixed": false,
+        "name": "12797142703.dwg"
+      },
+      {
+        "dataId": "ac604d5e-cc40-4768-85a3-2258d0ddada9",
+        "enabled": true,
+        "insertionPoint": "0,0,0",
+        "isFixed": false,
+        "name": "12797141703.dwg"
+      }
+    ],
+    [
+      {
+        "dataId": "f88f0584-ed52-4a14-af40-43f6bf7ad469",
+        "enabled": true,
+        "insertionPoint": "0,0,0",
+        "isFixed": false,
+        "name": "127975103001.dwg"
+      }
+    ],
+    [
+      {
+        "dataId": "14de81cb-1aed-4e04-a72c-2e263f08734d",
+        "enabled": true,
+        "insertionPoint": "0,0,0",
+        "isFixed": false,
+        "name": "127975203001.dwg"
+      },
+      {
+        "dataId": "42f67b4f-a048-4c65-9b23-6af2b7e307c6",
+        "enabled": false,
+        "insertionPoint": "0,0,0",
+        "isFixed": false,
+        "name": "127975203999.dwg"
+      }
+    ]
+  ],
+  "vendor": ""
+}

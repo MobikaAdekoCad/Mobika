@@ -1,0 +1,51 @@
+{
+  "side": 0,
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "",
+  "holes": [],
+  "cuboids": [],
+  "subrails": [
+    [
+      {
+        "name": "2270844.dwg",
+        "insertionPoint": "0,3,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "040948da-76a4-4e92-b0bb-b8b25d4adc5a"
+      }
+    ],
+    [
+      {
+        "name": "5722072.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "e2bde6c1-8834-45ea-83b1-c1dd83e00f08"
+      }
+    ],
+    [
+      {
+        "name": "4160461.dwg",
+        "insertionPoint": "0,203,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "5cdeb8f7-4363-40b6-9a80-9033d600bca8"
+      }
+    ],
+    [
+      {
+        "name": "3868654.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "56e78a05-adb2-4033-95a4-6549fd35b13e"
+      }
+    ]
+  ],
+  "parameters": {}
+}

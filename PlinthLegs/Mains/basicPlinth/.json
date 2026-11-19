@@ -1,0 +1,37 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "kitCode": "12345",
+  "items": [
+    {
+      "name": "plinthBase",
+      "insertionPoint": "0,0,0",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "ccf171ff-1d04-475e-937b-8b795e2c43f6",
+      "isExpanded": false,
+      "expandDirection": "0,0,1"
+    },
+    {
+      "name": "plinthMiddle",
+      "insertionPoint": "0,0,0",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "7b1fc8f3-171b-4a29-a1b7-a5ab330cd18e",
+      "isStrech": true,
+      "expandDirection": "0,0,1"
+    },
+    {
+      "name": "plinthTop",
+      "insertionPoint": "0,0,0",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "dab6c82f-5586-4e85-b958-4fcdab907356",
+      "isStrech": false,
+      "expandDirection": "0,0,1"
+    }
+  ]
+}

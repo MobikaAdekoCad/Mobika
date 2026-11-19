@@ -1,0 +1,20 @@
+{
+  "name": "Tuareg_2",
+  "searchTags": "",
+  "grainDirection": -1.0,
+  "code": "",
+  "localTextureFileName": "Tuareg_2_color.png",
+  "localThumbnailFileName": "Tuareg_2_thumb.png",
+  "specularColor": "38, 50, 132",
+  "reflectanceColor": "38, 50, 132",
+  "diffuseColor": "38, 50, 132",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 70,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

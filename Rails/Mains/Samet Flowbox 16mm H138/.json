@@ -1,0 +1,106 @@
+{
+  "cuboids": [],
+  "holes": [],
+  "kitCode": "",
+  "middle": {
+    "dataId": "06e2de37-d19d-4180-920e-e5a496f7559a",
+    "enabled": false,
+    "insertionPoint": "0, 0, 0",
+    "isExpanded": false,
+    "isFixed": false,
+    "name": ""
+  },
+  "model": "",
+  "parameters": {
+    "backPanelBottomMargin": "0",
+    "backPanelHeight": "90",
+    "backPanelOffset": "-2.45",
+    "backPanelSideMargin": "21",
+    "backPanelTopMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelSideMargin": "11",
+    "bottomPanelYOfset": "0",
+    "drawerPT": "16",
+    "frontMargin": "-2",
+    "grooveBeginning": "0",
+    "loadCapacity": "50.0",
+    "rearMargin": "12",
+    "securityGap": "10",
+    "sideMargin": "0",
+    "systemBoxHeight": "143",
+    "topMargin": "0",
+    "totalSideMargin": "0",
+    "totalbottomMargin": "47.5"
+  },
+  "sideBlocks": [
+    {
+      "dataId": "7fd7f3f3-aff4-4756-a647-7d93a43bba14",
+      "depth": "270",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH138_270"
+    },
+    {
+      "dataId": "5ec51531-b191-4460-a340-0d1e5cbb8e15",
+      "depth": "300",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH138_300"
+    },
+    {
+      "dataId": "d6ae7f70-0248-4f6e-bb23-8245db0461a6",
+      "depth": "350",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH138_350"
+    },
+    {
+      "dataId": "77d9b2a6-30ab-4d40-b963-1361405d05eb",
+      "depth": "400",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH138_400"
+    },
+    {
+      "dataId": "a10ce11a-0a99-4afc-b612-eb13cc82d56b",
+      "depth": "450",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH138_450"
+    },
+    {
+      "dataId": "5808ca44-e699-4dc1-bd8a-4a4e1b771211",
+      "depth": "500",
+      "enabled": true,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH138_500"
+    },
+    {
+      "dataId": "2c64556c-06ea-4c19-80aa-91f782c1d10a",
+      "depth": "550",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH138_550"
+    },
+    {
+      "dataId": "5e322b81-b89c-4233-88b6-8dfef577bc46",
+      "depth": "600",
+      "enabled": false,
+      "insertionPoint": "0,0,2",
+      "isFixed": false,
+      "name": "Samet Flowbox 16mmH138_600"
+    }
+  ],
+  "tag": "metalside",
+  "used": 2,
+  "vendor": ""
+}

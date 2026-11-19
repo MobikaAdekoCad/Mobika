@@ -1,0 +1,35 @@
+{
+  "side": 0,
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "",
+  "subrails": [
+    [
+      {
+        "name": "12796469011040.dwg",
+        "insertionPoint": "45,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "afffd74e-8baa-4f5d-9da6-a18263fde65e"
+      }
+    ],
+    [
+      {
+        "name": "1279616011107.dwg",
+        "insertionPoint": "33,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "4cef274a-535c-4b09-a410-f21206af6aef"
+      }
+    ]
+  ],
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": []
+}

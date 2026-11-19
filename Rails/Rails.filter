@@ -1,0 +1,193 @@
+[
+  {
+    "Id": "29bfacf9-cccd-4443-bad9-09d7bc8f4c25",
+    "Name": {
+      "en": "BLUM",
+      "tr": "BLUM"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "8f7255ed-bb7d-4efa-aaa1-bf9c835e5c04",
+    "Name": {
+      "en": "Tandem",
+      "tr": "Tandem"
+    },
+    "SearchKey": "Blum Tandem Open",
+    "IsHeader": false
+  },
+  {
+    "Id": "fce8a0ce-a8b0-4091-9629-a14f63451e83",
+    "Name": {
+      "en": "TandemBox Antaro",
+      "tr": "TandemBox Antaro"
+    },
+    "SearchKey": "Blum TandemBox Antaro",
+    "IsHeader": false
+  },
+  {
+    "Id": "449e579d-d612-4076-888f-1e9b00daa87f",
+    "Name": {
+      "en": "LegraBox Pure",
+      "tr": "LegraBox Pure"
+    },
+    "SearchKey": "Blum LegraBox Pure",
+    "IsHeader": false
+  },
+  {
+    "Id": "ada44354-f87c-4fb3-b2de-04bea99f97c3",
+    "Name": {
+      "en": "LegraBox Free",
+      "tr": "LegraBox Free"
+    },
+    "SearchKey": "Blum LegraBox Free",
+    "IsHeader": false
+  },
+  {
+    "Id": "d6bf57ba-8e2f-4ba5-b9ee-ec13368e4ab9",
+    "Name": {
+      "en": "Merivabox",
+      "tr": "Merivabox"
+    },
+    "SearchKey": "Blum Merivabox",
+    "IsHeader": false
+  },
+  {
+    "Id": "d3c7b99d-cdaf-4605-8f1e-b581f3d6f1e8",
+    "Name": {
+      "en": "SAMET",
+      "tr": "SAMET"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "e94820dd-0fd1-4fa5-8572-cf7bda6a5b30",
+    "Name": {
+      "en": "Smart Slide",
+      "tr": "Smart Slide"
+    },
+    "SearchKey": "Samet Smart Slide",
+    "IsHeader": false
+  },
+  {
+    "Id": "1b69a8c5-4920-4ab6-8d82-c744bf2f2dc4",
+    "Name": {
+      "en": "So Class",
+      "tr": "So Class"
+    },
+    "SearchKey": "Samet So Class",
+    "IsHeader": false
+  },
+  {
+    "Id": "9a5de36a-82cb-4c9a-ba8f-02bb5d2f8be3",
+    "Name": {
+      "en": "Simple Rail",
+      "tr": "Basit Ray"
+    },
+    "SearchKey": "Samet Simple Rail",
+    "IsHeader": false
+  },
+  {
+    "Id": "dac66286-af6e-44d1-a076-f7f75fdcf2c7",
+    "Name": {
+      "en": "Alphabox 18mm"
+    },
+    "SearchKey": "Samet Alphabox 18mm",
+    "IsHeader": false
+  },
+  {
+    "Id": "5e3fbf86-1a56-4c58-8837-aa0846837b72",
+    "Name": {
+      "en": "Alphabox 16mm"
+    },
+    "SearchKey": "Samet Alphabox 16mm",
+    "IsHeader": false
+  },
+  {
+    "Id": "ca49c594-87c8-4cb6-9abe-4d9d030ca294",
+    "Name": {
+      "en": "Smartbox 18mm"
+    },
+    "SearchKey": "Samet Smartbox 18mm",
+    "IsHeader": false
+  },
+  {
+    "Id": "b100cd69-1622-4e89-9f17-f81c3543e030",
+    "Name": {
+      "en": "Smartbox 16mm"
+    },
+    "SearchKey": "Samet Smartbox 16mm",
+    "IsHeader": false
+  },
+  {
+    "Id": "348f9d30-36e6-45a4-8330-1a8897282fea",
+    "Name": {
+      "en": "Flowbox 16mm"
+    },
+    "SearchKey": "Samet Flowbox 16mm",
+    "IsHeader": false
+  },
+  {
+    "Id": "0a802508-07b2-4e86-9b88-bc52661a515f",
+    "Name": {
+      "en": "Flowbox 18mm"
+    },
+    "SearchKey": "Samet Flowbox 18mm",
+    "IsHeader": false
+  },
+  {
+    "Id": "a9afe5ca-9576-4dc2-aa86-a50a9699ef8a",
+    "Name": {
+      "en": "HETTICH",
+      "tr": "HETTICH"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "1430ebc0-a96c-4d40-8b21-6ff6764ac911",
+    "Name": {
+      "en": "Atira",
+      "tr": "Atira"
+    },
+    "SearchKey": "Hettich Atira",
+    "IsHeader": false
+  },
+  {
+    "Id": "47f16959-a0fd-4c53-b8b3-3548807ef6ae",
+    "Name": {
+      "en": "Quadro V6",
+      "tr": "Quadro V6"
+    },
+    "SearchKey": "Hettich Quadro V6",
+    "IsHeader": false
+  },
+  {
+    "Id": "08039256-a2ca-4019-a31e-09bf173f7f86",
+    "Name": {
+      "en": "HAFELE",
+      "tr": "HAFELE"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "ceca170d-29e9-41fc-b92f-5b8ee801587d",
+    "Name": {
+      "en": "Pow",
+      "tr": "Pow"
+    },
+    "SearchKey": "Hafele Pow Open",
+    "IsHeader": false
+  },
+  {
+    "Id": "513fffc5-24be-41e2-add8-1bdf7721faf3",
+    "Name": {
+      "en": "MatrixRunner"
+    },
+    "SearchKey": "Hafele UM",
+    "IsHeader": false
+  }
+]

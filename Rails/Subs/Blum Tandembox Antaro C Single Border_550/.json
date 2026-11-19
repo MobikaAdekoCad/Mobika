@@ -1,0 +1,67 @@
+{
+  "side": 0,
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "",
+  "holes": [],
+  "cuboids": [],
+  "subrails": [
+    [
+      {
+        "name": "7915701.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "484c4e59-39ab-44fe-99c2-65e3a7251bce"
+      }
+    ],
+    [
+      {
+        "name": "9403708.dwg",
+        "insertionPoint": "0,2,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "3c826a37-2f61-4c03-9145-340572eaa60a"
+      }
+    ],
+    [
+      {
+        "name": "Z30C000S.dwg",
+        "insertionPoint": "0,280,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "22475639-1c0a-40d8-b574-5702dc42baac"
+      }
+    ],
+    [
+      {
+        "name": "8338119.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "b00a7950-8604-4bb6-a4bf-3c2d38123b65"
+      },
+      {
+        "name": "ZSF.39A2.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "e5668eca-b3f1-44a9-adb4-dcbea349a708"
+      }
+    ],
+    [
+      {
+        "name": "2422408.dwg",
+        "insertionPoint": "0,0,-32",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "4f5347db-3134-4673-8265-2cc9c37b9d86"
+      }
+    ]
+  ],
+  "parameters": {}
+}

@@ -1,0 +1,39 @@
+{
+  "side": 0,
+  "leftCode": "550F4000B",
+  "leftQuantity": "1",
+  "leftUnit": "tk",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "metal",
+  "holes": [
+    {
+      "center": "0,37.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "6ba6702f-1e0f-4535-a156-e6bd19a2a11a"
+    },
+    {
+      "center": "0,165.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "84245e7b-a9c2-421d-87d4-d1ef54ead31f"
+    },
+    {
+      "center": "32,390,35.5",
+      "diameter": "8",
+      "depth": "12",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "6985b578-3d0f-4606-ba7d-1b5160e6a583"
+    }
+  ],
+  "cuboids": [],
+  "subrails": [],
+  "parameters": {}
+}

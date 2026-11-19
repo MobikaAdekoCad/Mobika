@@ -1,0 +1,11 @@
+[parameters]
+W=600;None
+H=720;None
+D=580;None
+
+[typeDef]
+refBody=StdBox
+
+insertionType=0
+
+assemblyLayerName=

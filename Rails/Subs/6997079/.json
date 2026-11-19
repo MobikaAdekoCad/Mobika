@@ -1,0 +1,39 @@
+{
+  "side": 0,
+  "leftCode": "6997079",
+  "leftQuantity": "2",
+  "leftUnit": "ad",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "metal",
+  "holes": [
+    {
+      "center": "14.00,0,179.00",
+      "diameter": "10",
+      "depth": "12",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "5862ac5d-7681-4edd-98d8-d22fb88ded34"
+    },
+    {
+      "center": "14.00,0,83.00",
+      "diameter": "10",
+      "depth": "12",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "3adfad97-96d1-4518-9c29-10554e00e5c9"
+    },
+    {
+      "center": "14.00,0,51.00",
+      "diameter": "10",
+      "depth": "12",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "0b989bc8-897c-4325-98cd-a7fc91a1ac7e"
+    }
+  ],
+  "cuboids": [],
+  "subrails": [],
+  "parameters": {}
+}

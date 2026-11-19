@@ -1,0 +1,19 @@
+{
+  "name": "Subtractor",
+  "searchTags": "",
+  "grainDirection": -1,
+  "code": "",
+  "attribute1": "",
+  "attribute2": "",
+  "attribute3": "",
+  "attribute4": "",
+  "localTextureFileName": "Subtractor_color.png",
+  "specularColor": "255, 8, 0",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 174,
+  "textureLength": 70,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

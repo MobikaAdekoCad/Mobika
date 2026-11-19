@@ -1,0 +1,114 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Samet So Class 46 Full Open_250",
+      "insertionPoint": "0, 2, railBottomMargin",
+      "depth": "250",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "98044a52-ec17-4d43-bea0-9cd8772457a1"
+    },
+    {
+      "name": "Samet So Class 46 Full Open_300",
+      "insertionPoint": "0, 2, railBottomMargin",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "39ea3f00-7df4-486f-ba44-44f1e3133f95"
+    },
+    {
+      "name": "Samet So Class 46 Full Open_350",
+      "insertionPoint": "0, 2, railBottomMargin",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "410d40f4-fab6-49e4-8a2c-655fe6ea8504"
+    },
+    {
+      "name": "Samet So Class 46 Full Open_400",
+      "insertionPoint": "0, 2, railBottomMargin",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "46ca2a52-26fc-4c44-ae9a-471c21f7a966"
+    },
+    {
+      "name": "Samet So Class 46 Full Open_450",
+      "insertionPoint": "0, 2, railBottomMargin",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "b4ccf3b0-4530-4e15-8c1f-84c47e17dbb6"
+    },
+    {
+      "name": "Samet So Class 46 Full Open_500",
+      "insertionPoint": "0, 2, railBottomMargin",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "a3911687-d410-4841-bd2b-1509a931af87"
+    },
+    {
+      "name": "Samet So Class 46 Full Open_550",
+      "insertionPoint": "0, 2, railBottomMargin",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "d7cc0716-bc91-49be-9b19-91b5d78dffc1"
+    },
+    {
+      "name": "Samet So Class 46 Full Open_600",
+      "insertionPoint": "0, 2, railBottomMargin",
+      "depth": "600",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "03c8de1d-16c3-4189-9d04-85d64c72ff64"
+    },
+    {
+      "name": "Samet So Class 46 Full Open_650",
+      "insertionPoint": "0, 2, railBottomMargin",
+      "depth": "650",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "7938e366-2756-41cb-b44c-1e1ad3ce0459"
+    },
+    {
+      "name": "Samet So Class 46 Full Open_700",
+      "insertionPoint": "0, 2, railBottomMargin",
+      "depth": "700",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "cfae54f4-8b4b-496f-af06-f39d933107a9"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "a34a7d2d-0a7e-4ea8-939d-ab70abee19ff"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "woodside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "13",
+    "bottomMargin": "0",
+    "topMargin": "0",
+    "rearMargin": "0",
+    "frontMargin": "-2",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelSideMargin": "0.0",
+    "backPanelSideMargin": "0.0",
+    "backPanelTopMargin": "0.0",
+    "grooveBeginning": "12",
+    "totalSideMargin": "0.0",
+    "backPanelOffset": "0.0",
+    "securityGap": "15",
+    "loadCapacity": "50.0",
+    "railBottomMargin": "10"
+  }
+}

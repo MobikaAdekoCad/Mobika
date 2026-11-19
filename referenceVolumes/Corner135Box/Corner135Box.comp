@@ -1,0 +1,15 @@
+[parameters]
+A=90;None
+W1=900;None
+W2=900;None
+H=720;None
+D1=560;None
+D2=560;None
+T=0.0;None
+
+[typeDef]
+refBody=Corner135Box
+
+insertionType=0
+
+assemblyLayerName=

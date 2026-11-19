@@ -1,0 +1,33 @@
+{
+  "side": 0,
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "",
+  "holes": [],
+  "cuboids": [],
+  "subrails": [
+    [
+      {
+        "name": "127240231.dwg",
+        "insertionPoint": "0,2,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "2fc7d650-f5ee-4cdb-b4a6-002038b6f40c"
+      }
+    ],
+    [
+      {
+        "name": "T51.1700.04 L.dwg",
+        "insertionPoint": "0,0,3",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "70f3d757-6d9e-4560-a269-ae6d922a3fd7"
+      }
+    ]
+  ],
+  "parameters": {}
+}

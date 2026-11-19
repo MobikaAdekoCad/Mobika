@@ -1,0 +1,14 @@
+{
+  "side": 0,
+  "leftCode": "112504",
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightCode": "112503",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "material": "metal",
+  "holes": [],
+  "cuboids": [],
+  "subrails": [],
+  "parameters": {}
+}

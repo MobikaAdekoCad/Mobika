@@ -1,0 +1,79 @@
+{
+  "side": 0,
+  "leftCode": "11661457000",
+  "leftQuantity": "1",
+  "leftUnit": "tk",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "metal",
+  "holes": [
+    {
+      "center": "0.00,37.00,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "96449d11-52b4-448b-9335-ab8bd8491520"
+    },
+    {
+      "center": "0.00,165.00,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "2f7e4b64-e3a3-4844-b9ca-12a8effa5e57"
+    },
+    {
+      "center": "0.00,261.00,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "38ccc224-b8d2-44ee-a203-41397b9d9b11"
+    },
+    {
+      "center": "0.00,471.00,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "88d8648c-bbe0-4868-bfcc-7f71454ed0b7"
+    },
+    {
+      "center": "13,48.75,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "60bef01e-479b-4f24-9077-f1c497d785f1"
+    },
+    {
+      "center": "13,144.5,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "8ae0472b-41d2-47d8-8ad7-728282cafa2b"
+    },
+    {
+      "center": "13,240.5,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "0c4c3eef-34f2-4a81-936d-7accc9b2d7d1"
+    },
+    {
+      "center": "13,450.5,22.80",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "6311e0e3-6fbb-435c-93cc-87c4f7743cfa"
+    }
+  ],
+  "cuboids": [],
+  "subrails": [],
+  "parameters": {}
+}

@@ -1,0 +1,12 @@
+[parameters]
+W=600;None
+H1=720;None
+H2=400;None
+D=580;None
+
+[typeDef]
+refBody=SlantedX
+
+insertionType=0
+
+assemblyLayerName=

@@ -1,0 +1,89 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Samet Simple Rail_250",
+      "insertionPoint": "0, 2, 0",
+      "depth": "250",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "afd4064c-2c36-4a65-a065-ac0d2710ff3d"
+    },
+    {
+      "name": "Samet Simple Rail_300",
+      "insertionPoint": "0, 2, 0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "eaf2e25a-7869-4662-8dae-5ddb81626b69"
+    },
+    {
+      "name": "Samet Simple Rail_350",
+      "insertionPoint": "0, 2, 0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "e4e73d27-54bf-4f99-8391-96877b2cf6be"
+    },
+    {
+      "name": "Samet Simple Rail_400",
+      "insertionPoint": "0, 2, 0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "dbb3fb02-6642-4902-b37a-524e3155cf6c"
+    },
+    {
+      "name": "Samet Simple Rail_450",
+      "insertionPoint": "0, 2, 0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "8adb394e-da0d-43de-ba1b-50fee21ac79c"
+    },
+    {
+      "name": "Samet Simple Rail_500",
+      "insertionPoint": "0, 2, 0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "db4dadde-d1de-4313-b344-a3906a9586da"
+    },
+    {
+      "name": "Samet Simple Rail_550",
+      "insertionPoint": "0, 2, 0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "14f47309-cfe9-4366-8b5b-0e5a8328b2ad"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "f9e56a92-6f6a-4f11-8796-ce9fc38909f3"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "woodside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "13",
+    "bottomMargin": "3.0",
+    "topMargin": "0.0",
+    "rearMargin": "0.0",
+    "frontMargin": "-2.0",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelSideMargin": "0.0",
+    "backPanelSideMargin": "0.0",
+    "backPanelTopMargin": "0.0",
+    "grooveBeginning": "12.0",
+    "totalSideMargin": "0.0",
+    "backPanelOffset": "0.0",
+    "securityGap": "15.0",
+    "loadCapacity": "50.0"
+  }
+}

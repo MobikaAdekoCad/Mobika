@@ -1,0 +1,98 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Samet Smartslide Half Open Clip_250",
+      "insertionPoint": "0,0,0",
+      "depth": "250",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "7aad13cd-82aa-414e-92a2-b028bdd911e5"
+    },
+    {
+      "name": "Samet Smartslide Half Open Clip_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "4a26e7a9-bcd0-4f88-b7dc-bbbc3c549dc9"
+    },
+    {
+      "name": "Samet Smartslide Half Open Clip_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "78528264-bd69-4e6c-a0d6-ab7373387386"
+    },
+    {
+      "name": "Samet Smartslide Half Open Clip_400",
+      "insertionPoint": "0,0,0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "edfb3821-6e8d-4a54-bd8f-05a1052e6dca"
+    },
+    {
+      "name": "Samet Smartslide Half Open Clip_450",
+      "insertionPoint": "0,0,0",
+      "depth": "450",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "5a459ea6-6831-411d-ba9a-e8bc23c0e2af"
+    },
+    {
+      "name": "Samet Smartslide Half Open Clip_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "cde3e59c-7ba5-481e-abcf-62514850925e"
+    },
+    {
+      "name": "Samet Smartslide Half Open Clip_550",
+      "insertionPoint": "0,0,0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "d5899d47-b495-4b44-9acd-b95dd7546b37"
+    },
+    {
+      "name": "Samet Smartslide Half Open Clip_600",
+      "insertionPoint": "0,0,0",
+      "depth": "600",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "a84ca4b0-9a9d-4574-bb73-ab742c65563d"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "b3339295-b00a-4730-ba5a-c5163da2687b"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "woodside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "totalSideMargin-drawerPT",
+    "bottomMargin": "totalbottomMargin-grooveBeginning",
+    "topMargin": "0",
+    "rearMargin": "10",
+    "frontMargin": "-2",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0.0",
+    "bottomPanelSideMargin": "0.0",
+    "backPanelSideMargin": "0.0",
+    "backPanelTopMargin": "0.0",
+    "grooveBeginning": "10",
+    "totalSideMargin": "22",
+    "totalbottomMargin": "24.5",
+    "backPanelOffset": "0.0",
+    "securityGap": "10",
+    "loadCapacity": "50.0"
+  }
+}

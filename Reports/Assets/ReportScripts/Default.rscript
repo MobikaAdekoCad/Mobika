@@ -1,0 +1,102 @@
+Start
+Clear
+
+Section "Uretim Raporlari"
+	
+	Page "Kesim Listesi Detayli"
+		Template "Cut List Template"
+	End
+
+	Page "Kesim Listesi Ozet"
+		Template "Cut List Summary Template"
+	End
+
+	Page "Malzeme Ihtiyac Listesi"
+		Template "Bill Of Materials Template"
+	End
+
+	Page "Malzeme Ihtiyac Listesi Modul Bazli"
+		Template "Bill Of Materials Module_Template"
+	End
+
+
+	Page "Modul Listesi Detayli"
+		Template "Unit List Template"
+	End
+
+	Page "Modul Listesi Ozet"
+		Template "Unit List Summary Template"
+	End
+
+
+	Page "Kapak Model Listesi Detayli"
+		Template "Door Model List Template"
+	End
+
+	Page "Kapak Model Listesi Ozet"
+		Template "Door Model List Summary Template"
+	End
+
+	Page "Plaka Listesi"
+		Template "Board List Template"
+	End
+
+	Page "Cam-Ayna Listesi"
+		Template "GlassMirror List Tempalte"
+	End
+
+
+End	
+
+Section "Fiyat Listeleri"
+	
+	Page "Malzeme Maliyet Listesi"
+		Template "Requirements ListCost_Template"
+	End
+
+	Page "Malzeme Fiyat Listesi"
+		Template "Requirements ListPrice_Template"
+	End
+
+	Page "Modul Maliyet Listesi"
+		Template "Module Cost Template"
+	End
+
+	Page "Modul Fiyat Listesi"
+		Template "Module Price Template"
+	End
+
+
+
+End
+
+Section "Gorsel Raporlar"
+	
+	Section "Modul Gorunumu + Kesim Listesi"
+	ForEachModule
+		Repeat module
+		Page "<module.pose>-<module.name>"
+			Template "Unit List Preview Template"
+			ModulePose <module.Pose>
+		End
+		End
+	End
+	Section "Modul Gorunumu ve Kesim + Ihtiyac Listesi"
+	ForEachModule
+		Repeat module
+		Page "<module.pose>-<module.name>"
+			Template "Unit List2 Preview Template"
+			ModulePose <module.Pose>
+		End
+		End
+	End
+	End
+	End
+
+
+
+
+
+
+
+

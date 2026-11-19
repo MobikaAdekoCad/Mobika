@@ -1,0 +1,20 @@
+{
+  "name": "Steel Glossy2",
+  "searchTags": "",
+  "grainDirection": -1.0,
+  "code": "",
+  "localTextureFileName": "Steel Glossy2_color.png",
+  "localThumbnailFileName": "Steel Glossy2_thumb.png",
+  "specularColor": "192, 192, 192",
+  "reflectanceColor": "192, 192, 192",
+  "diffuseColor": "192, 192, 192",
+  "shininess": 1.0,
+  "transparency": 255,
+  "textureLength": 70,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

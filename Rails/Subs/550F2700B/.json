@@ -1,0 +1,39 @@
+{
+  "side": 0,
+  "leftCode": "550F2700B",
+  "leftQuantity": "1",
+  "leftUnit": "tk",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "metal",
+  "holes": [
+    {
+      "center": "0,37.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "77e4aa94-17ff-4f8e-b111-a8128d2a7741"
+    },
+    {
+      "center": "0,133.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "959d7d99-8d39-49ab-96a4-124f96468b86"
+    },
+    {
+      "center": "32,260,35.5",
+      "diameter": "8",
+      "depth": "12",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "272e258a-5226-4d2c-b102-c1ce5a83d696"
+    }
+  ],
+  "cuboids": [],
+  "subrails": [],
+  "parameters": {}
+}

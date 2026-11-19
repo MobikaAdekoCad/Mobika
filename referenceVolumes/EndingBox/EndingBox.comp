@@ -1,0 +1,12 @@
+[parameters]
+W=600;None
+H=720;None
+D1=580;None
+D2=300;None
+
+[typeDef]
+refBody=EndingBox
+
+insertionType=0
+
+assemblyLayerName=

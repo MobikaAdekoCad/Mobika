@@ -1,0 +1,49 @@
+{
+  "side": 0,
+  "leftCode": "433.08.793",
+  "leftQuantity": "1",
+  "leftUnit": "tk",
+  "rightCode": "433.08.793",
+  "rightQuantity": "1",
+  "rightUnit": "tk",
+  "material": "",
+  "subrails": [],
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,37,33",
+      "diameter": "MarkerDia",
+      "depth": "MarkerDep",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "a398ad37-74b1-4498-9f69-6e0901e84265"
+    },
+    {
+      "center": "0,197,33",
+      "diameter": "MarkerDia",
+      "depth": "MarkerDep",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "b7178795-7503-4473-b227-3a7f4a26987e"
+    },
+    {
+      "center": "0,229,33",
+      "diameter": "MarkerDia",
+      "depth": "MarkerDep",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "97df67a1-f2ca-469b-b279-0de2875fcefc"
+    },
+    {
+      "center": "30,350,38",
+      "diameter": "6",
+      "depth": "12",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "6ea43bf0-7cc9-40d8-9cf9-80d1fcaa813a"
+    }
+  ],
+  "cuboids": []
+}

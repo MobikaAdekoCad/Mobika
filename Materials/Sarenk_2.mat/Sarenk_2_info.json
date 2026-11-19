@@ -1,0 +1,20 @@
+{
+  "name": "Sarenk_2",
+  "searchTags": "",
+  "grainDirection": -1.0,
+  "code": "",
+  "localTextureFileName": "Sarenk_2_color.png",
+  "localThumbnailFileName": "Sarenk_2_thumb.png",
+  "specularColor": "255, 255, 0",
+  "reflectanceColor": "255, 255, 0",
+  "diffuseColor": "255, 255, 0",
+  "shininess": 0.447488584474886,
+  "transparency": 255,
+  "textureLength": 70,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

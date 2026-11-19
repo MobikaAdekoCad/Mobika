@@ -1,0 +1,13 @@
+[parameters]
+D1=200;None
+D2=380;None
+H1=720;None
+H2=400;None
+W=580;None
+
+[typeDef]
+refBody=FlatSlant
+
+insertionType=0
+
+assemblyLayerName=

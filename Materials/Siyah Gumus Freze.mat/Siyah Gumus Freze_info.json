@@ -1,0 +1,20 @@
+{
+  "name": "Siyah Gumus Freze",
+  "searchTags": "",
+  "grainDirection": -1.0,
+  "code": "",
+  "localTextureFileName": "Siyah Gumus Freze_color.png",
+  "localThumbnailFileName": "Siyah Gumus Freze_thumb.png",
+  "specularColor": "128, 128, 128",
+  "reflectanceColor": "128, 128, 128",
+  "diffuseColor": "128, 128, 128",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 70,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

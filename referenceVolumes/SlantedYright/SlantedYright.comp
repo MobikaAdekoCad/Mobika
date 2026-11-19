@@ -1,0 +1,13 @@
+[parameters]
+W1=300;None
+W2=600;None
+H1=720;None
+H2=500;None
+D=580;None
+
+[typeDef]
+refBody=rightSlantedY
+
+insertionType=0
+
+assemblyLayerName=

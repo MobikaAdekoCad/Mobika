@@ -1,0 +1,13 @@
+[parameters]
+WBOTTOM=800;None
+WTOP=400;None
+H=400;None
+DELTA=120;None
+D=580;None
+
+[typeDef]
+refBody=Trapezoid
+
+insertionType=0
+
+assemblyLayerName=

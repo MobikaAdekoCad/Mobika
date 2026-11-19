@@ -1,0 +1,35 @@
+{
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "customData": {},
+      "isExpanded": false,
+      "dataId": "64ef6c9d-b1e0-4578-be65-82ee61206659",
+      "name": "toros_alt",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    },
+    {
+      "customData": {},
+      "isExpanded": false,
+      "dataId": "4f2a0ff7-9317-449f-b672-c8ad30feb01c",
+      "name": "toros_orta",
+      "insertionPoint": "0, 0, 0",
+      "enabled": "False"
+    },
+    {
+      "customData": {},
+      "isExpanded": false,
+      "dataId": "d6917a59-eb88-49f7-b85c-f6e0143980dd",
+      "name": "toros_ust",
+      "insertionPoint": "0, 0, 0",
+      "enabled": "False"
+    }
+  ],
+  "customData": {}
+}

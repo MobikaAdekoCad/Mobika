@@ -1,0 +1,33 @@
+{
+  "side": 0,
+  "leftCode": "6086707",
+  "leftQuantity": "1",
+  "leftUnit": "tk",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "metal",
+  "holes": [],
+  "cuboids": [
+    {
+      "insertionPoint": "54.5,0,24.095",
+      "width": "20",
+      "height": "5",
+      "depth": "400",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "a60a4834-70fb-4920-aa0b-b4da90dd1a99"
+    },
+    {
+      "insertionPoint": "17,0,32.10",
+      "width": "38",
+      "height": "13",
+      "depth": "400",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "893d2bfe-347f-4dde-824b-2c140dc25707"
+    }
+  ],
+  "subrails": [],
+  "parameters": {}
+}

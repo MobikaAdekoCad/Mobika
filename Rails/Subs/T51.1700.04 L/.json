@@ -1,0 +1,14 @@
+{
+  "side": 0,
+  "leftCode": "T51.1700.04 L",
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightCode": "T51.1700.04 R",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "material": "metal",
+  "holes": [],
+  "cuboids": [],
+  "subrails": [],
+  "parameters": {}
+}

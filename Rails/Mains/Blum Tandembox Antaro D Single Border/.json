@@ -1,0 +1,94 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Blum Tandembox Antaro D Single Border_270",
+      "insertionPoint": "0,0,0",
+      "depth": "270",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "ab088fa0-201e-479d-bf31-85fb70b8abab"
+    },
+    {
+      "name": "Blum Tandembox Antaro D Single Border_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "9c255157-f641-4e03-ad75-31c0f60d4401"
+    },
+    {
+      "name": "Blum Tandembox Antaro D Single Border_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "20f8c34e-15f7-4ac9-9c9f-64630ced2b3f"
+    },
+    {
+      "name": "Blum Tandembox Antaro D Single Border_400",
+      "insertionPoint": "0,0,0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "db044b79-1437-404b-8ebb-e2752df51dcb"
+    },
+    {
+      "name": "Blum Tandembox Antaro D Single Border_450",
+      "insertionPoint": "0,0,0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "afb21690-02f5-4816-96ef-683a90f06cf5"
+    },
+    {
+      "name": "Blum Tandembox Antaro D Single Border_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "1b0b4615-a505-4f47-8772-c04166c650b7"
+    },
+    {
+      "name": "Blum Tandembox Antaro D Single Border_550",
+      "insertionPoint": "0, 0, 0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "54bbbc29-f393-4b4e-862b-1d17b4b05572"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "fc2479fe-6033-4687-a324-b0452ec46366"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "metalside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "24",
+    "frontMargin": "-2",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelBackMargin": "-16",
+    "bottomPanelSideMargin": "37.0",
+    "backPanelSideMargin": "43.5",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "183",
+    "grooveBeginning": "10",
+    "totalSideMargin": "22",
+    "backPanelOffset": "-16",
+    "totalbottomMargin": "25.2",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "216"
+  }
+}

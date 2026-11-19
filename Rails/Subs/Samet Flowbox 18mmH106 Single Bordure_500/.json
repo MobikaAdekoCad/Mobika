@@ -1,0 +1,92 @@
+{
+  "cuboids": [],
+  "holes": [],
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "material": "",
+  "model": "",
+  "parameters": {},
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "side": 0,
+  "subrails": [
+    [
+      {
+        "name": "127168360022.dwg",
+        "insertionPoint": "0,2,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "71af687c-26d1-4c87-84bc-84ee08daeadb"
+      }
+    ],
+    [
+      {
+        "name": "127161260402.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "37024623-f847-40eb-a089-a15b52d15f13"
+      }
+    ],
+    [
+      {
+        "name": "127964125.dwg",
+        "insertionPoint": "0,0,2",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "9ddef2ca-3aa3-4dfb-b60d-94403990466e"
+      },
+      {
+        "name": "127974121.dwg",
+        "insertionPoint": "0,0,2",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "5dcbaaab-8537-469b-9364-f2045322fcef"
+      }
+    ],
+    [
+      {
+        "name": "127975103001.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "7712f58b-1ebe-4e88-a57f-a0fe426d62d1"
+      }
+    ],
+    [
+      {
+        "name": "127965203001.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "a7bba3db-d846-4292-83ea-e24e56783b7e"
+      },
+      {
+        "name": "127965203999.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "0a31dce6-089c-46b8-b1a7-f313d9bc2eef"
+      }
+    ],
+    [
+      {
+        "name": "12796141601.dwg",
+        "insertionPoint": "0,0,2",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "a55ff0c4-a96c-4c20-a40f-d4493918361d"
+      },
+      {
+        "name": "12796141601.dwg",
+        "insertionPoint": "0,0,2",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "786d5aeb-0b45-4469-85e8-4070a85cbb65"
+      }
+    ]
+  ],
+  "vendor": ""
+}

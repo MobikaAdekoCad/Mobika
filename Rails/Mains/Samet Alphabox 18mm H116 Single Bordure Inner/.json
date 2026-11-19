@@ -1,0 +1,106 @@
+{
+  "kitCode": "",
+  "used": 2,
+  "tag": "metalside",
+  "middle": {
+    "isExpanded": false,
+    "dataId": "de4e9e2e-7e1f-4546-93f7-229b6e9c6560",
+    "name": "Samet Alphabox 18mm H116 Single Bordure InnerMiddle",
+    "insertionPoint": "0, 0, 0",
+    "enabled": true,
+    "isFixed": false
+  },
+  "sideBlocks": [
+    {
+      "name": "Samet Alphabox 18mm H116 Single Bordure Inner_270",
+      "insertionPoint": "0,0,0",
+      "depth": "270",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "cf4a4061-01a1-4b45-acd0-da264a795c30"
+    },
+    {
+      "name": "Samet Alphabox 18mm H116 Single Bordure Inner_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "206b74fd-e170-400e-a567-4968c6a609b6"
+    },
+    {
+      "name": "Samet Alphabox 18mm H116 Single Bordure Inner_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "2bbd5df2-5fbe-49ef-ad8f-17c6d33329ab"
+    },
+    {
+      "name": "Samet Alphabox 18mm H116 Single Bordure Inner_400",
+      "insertionPoint": "0,0,0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "3217583d-47ce-4f5e-b02a-b282b6335104"
+    },
+    {
+      "name": "Samet Alphabox 18mm H116 Single Bordure Inner_450",
+      "insertionPoint": "0,0,0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "dca94831-ddb0-41da-8246-1fecacc7132e"
+    },
+    {
+      "name": "Samet Alphabox 18mm H116 Single Bordure Inner_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "f307d53a-5b2f-42b1-b360-ae45fe461b99"
+    },
+    {
+      "name": "Samet Alphabox 18mm H116 Single Bordure Inner_550",
+      "insertionPoint": "0,0,0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "c12dbddb-0fb8-44bd-8164-e2392ea6f155"
+    },
+    {
+      "name": "Samet Alphabox 18mm H116 Single Bordure Inner_600",
+      "insertionPoint": "0,0,0",
+      "depth": "600",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "f76a0a72-dac9-49a0-84ed-7bdc0d5f0418"
+    }
+  ],
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "12",
+    "frontMargin": "1",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelYOfset": "0",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "15",
+    "backPanelSideMargin": "21.5",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "144",
+    "grooveBeginning": "0",
+    "totalSideMargin": "0",
+    "backPanelOffset": "-3",
+    "totalbottomMargin": "51.65",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "197"
+  },
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": []
+}

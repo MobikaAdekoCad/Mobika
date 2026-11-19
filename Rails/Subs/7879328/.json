@@ -1,0 +1,24 @@
+{
+  "side": 0,
+  "leftCode": "7879328",
+  "leftQuantity": "1",
+  "leftUnit": "tk",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "metal",
+  "holes": [],
+  "cuboids": [
+    {
+      "insertionPoint": "36.5,0,8.80",
+      "width": "20",
+      "height": "5",
+      "depth": "300",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "dbfd8b35-c03d-4ff7-b1f0-d2b3b67b705f"
+    }
+  ],
+  "subrails": [],
+  "parameters": {}
+}

@@ -1,0 +1,90 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Blum Tandem Half Open_270",
+      "insertionPoint": "0, 0, 0",
+      "depth": "270",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "f2e3382c-c584-4a9f-8e7d-76b0b0dbb80f"
+    },
+    {
+      "name": "Blum Tandem Half Open_300",
+      "insertionPoint": "0, 0, 0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "2180708c-b154-4bce-89c2-51b5f77eca6e"
+    },
+    {
+      "name": "Blum Tandem Half Open_350",
+      "insertionPoint": "0, 0, 0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "fbe32530-6846-4af2-9074-d1c18b2ce29f"
+    },
+    {
+      "name": "Blum Tandem Half Open_400",
+      "insertionPoint": "0, 0, 0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "e2d846b3-2c34-4b65-b519-fb8d173f1463"
+    },
+    {
+      "name": "Blum Tandem Half Open_450",
+      "insertionPoint": "0, 0, 0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "1f02f146-82e8-4bca-bb87-bb28d4be2abc"
+    },
+    {
+      "name": "Blum Tandem Half Open_500",
+      "insertionPoint": "0, 0, 0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "014c9c13-0d80-431b-ad7a-37e90dfb2040"
+    },
+    {
+      "name": "Blum Tandem Half Open_550",
+      "insertionPoint": "0, 0, 0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "71c617b1-601c-4e97-8406-0ebefcb607d8"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "23be55d3-d82f-43e5-be45-c42744eb6d9b"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "woodside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "totalSideMargin-drawerPT",
+    "bottomMargin": "totalbottomMargin-grooveBeginning",
+    "topMargin": "0",
+    "rearMargin": "10",
+    "frontMargin": "-2",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelSideMargin": "0.0",
+    "backPanelSideMargin": "0.0",
+    "backPanelTopMargin": "0.0",
+    "grooveBeginning": "10",
+    "totalSideMargin": "24.5",
+    "totalbottomMargin": "24.2",
+    "backPanelOffset": "0.0",
+    "securityGap": "10",
+    "loadCapacity": "50.0"
+  }
+}

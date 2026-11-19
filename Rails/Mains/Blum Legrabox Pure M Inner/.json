@@ -1,0 +1,94 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Blum Legrabox Pure M Inner_270",
+      "insertionPoint": "0,0,0",
+      "depth": "270",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "47a445d7-442a-49f9-ab60-d3563c374593"
+    },
+    {
+      "name": "Blum Legrabox Pure M Inner_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "9eecc2c6-194f-4471-a3c6-5294e27b37fe"
+    },
+    {
+      "name": "Blum Legrabox Pure M Inner_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "445223f4-32f3-41bb-9e57-03186b927737"
+    },
+    {
+      "name": "Blum Legrabox Pure M Inner_400",
+      "insertionPoint": "0,0,0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "99b1c14c-391f-477a-97ef-c924ee102d36"
+    },
+    {
+      "name": "Blum Legrabox Pure M Inner_450",
+      "insertionPoint": "0,0,0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "8cf0ecbe-472a-423b-baf6-253e4d593e6a"
+    },
+    {
+      "name": "Blum Legrabox Pure M Inner_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "c7973a73-9760-47bf-bb0e-a0b2396bc03e"
+    },
+    {
+      "name": "Blum Legrabox Pure M Inner_550",
+      "insertionPoint": "0, 0, 0",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "bc196919-ef27-46bc-ac06-dadf7da32449"
+    }
+  ],
+  "middle": {
+    "name": "Blum Legrabox Pure M Inner middle",
+    "insertionPoint": "0, 0, 0",
+    "enabled": true,
+    "isFixed": false,
+    "dataId": "4110db32-41ed-46d6-b01f-ad36608ee49e"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "metalside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "7",
+    "frontMargin": "0",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "3",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "17.5",
+    "backPanelSideMargin": "19",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "62",
+    "grooveBeginning": "10",
+    "totalSideMargin": "22",
+    "backPanelOffset": "16-drawerPT",
+    "totalbottomMargin": "40.1",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "103"
+  }
+}

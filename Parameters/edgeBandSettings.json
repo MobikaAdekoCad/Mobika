@@ -1,0 +1,182 @@
+{
+    "ColumnHeaders": ["Attr1", "Attr2", "Attr3", "Attr4"],
+    "EdgeBandSettings": [{
+            "Layer": "EB GROUP_01",
+            "Thickness": "0.8",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "Front"
+        }, {
+            "Layer": "EB GROUP_02",
+            "Thickness": "0.4",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "Back"
+        }, {
+            "Layer": "EB GROUP_03",
+            "Thickness": "0.4",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "Top"
+        }, {
+            "Layer": "EB GROUP_04",
+            "Thickness": "0.4",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "Bottom"
+        }, {
+            "Layer": "EB GROUP_05",
+            "Thickness": "0.4",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "Side"
+        }, {
+            "Layer": "EB GROUP_06",
+            "Thickness": "0.4",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "AdjShelf"
+        }, {
+            "Layer": "EB GROUP_07",
+            "Thickness": "0.8",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "DrawerTop"
+        }, {
+            "Layer": "EB GROUP_08",
+            "Thickness": "0.0",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "DrawerBottom"
+        }, {
+            "Layer": "EB GROUP_09",
+            "Thickness": "0.4",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "PlinthTop"
+        }, {
+            "Layer": "EB GROUP_10",
+            "Thickness": "0.4",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "PlinthBottom"
+        }, {
+            "Layer": "EB GROUP_11",
+            "Thickness": "0.4",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "Nailer"
+        }, {
+            "Layer": "EB GROUP_12",
+            "Thickness": "0.0",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "DrawerFrontBack"
+        }, 
+		{
+            "Layer": "EB GROUP_13",
+            "Thickness": "1.0",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": ""
+        },{
+            "Layer": "EB GROUP_14",
+            "Thickness": "0.4",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": ""
+        },{
+            "Layer": "EB GROUP_15",
+            "Thickness": "0.8",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": ""
+        },{
+            "Layer": "EB GROUP_16",
+            "Thickness": "2.0",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": ""
+        },{
+            "Layer": "EB DOORS_01",
+            "Thickness": "0.8",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": ""
+        }, {
+            "Layer": "EB DOORS_02",
+            "Thickness": "0.8",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": ""
+        }, {
+            "Layer": "EB DOORS_03",
+            "Thickness": "0.8",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": ""
+        }, {
+            "Layer": "EB DOORS_04",
+            "Thickness": "0.8",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": ""
+        }, {
+            "Layer": "EB REST",
+            "Thickness": "0.0",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "Unassigned edges"
+        }, {
+            "Layer": "EB INVISIBLE",
+            "Thickness": "0.0",
+            "Attr1": "",
+            "Attr2": "",
+            "Attr3": "",
+            "Attr4": "",
+            "Description": "Invisible Edges"
+        }
+    ]
+}

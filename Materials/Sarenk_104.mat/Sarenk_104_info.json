@@ -1,0 +1,20 @@
+{
+  "name": "Sarenk_104",
+  "searchTags": "",
+  "grainDirection": -1.0,
+  "code": "",
+  "localTextureFileName": "Sarenk_104_color.png",
+  "localThumbnailFileName": "Sarenk_104_thumb.png",
+  "specularColor": "Yellow",
+  "reflectanceColor": "Yellow",
+  "diffuseColor": "Yellow",
+  "shininess": 0.4840182648401826,
+  "transparency": 255,
+  "textureLength": 70,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

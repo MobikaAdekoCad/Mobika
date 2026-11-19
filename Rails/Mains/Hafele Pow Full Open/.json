@@ -1,0 +1,76 @@
+{
+  "kitCode": "",
+  "tag": "woodside",
+  "used": 2,
+  "middle": {
+    "isExpanded": false,
+    "dataId": "74ad01cb-68cf-4a41-8b7a-7933ad49d595",
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false
+  },
+  "sideBlocks": [
+    {
+      "name": "Hafele Pow FullOpen_550",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "cef3407e-40ae-45ca-b18a-a7d221462b06",
+      "depth": "550",
+      "enabled": false
+    },
+    {
+      "name": "Hafele Pow FullOpen_500",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "c14439f7-3aa0-450f-abf4-68db2845c800",
+      "depth": "500",
+      "enabled": true
+    },
+    {
+      "name": "Hafele Pow FullOpen_450",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "6953754d-f7a7-4d1f-a3da-2cfbb4f336f6",
+      "depth": "450",
+      "enabled": false
+    },
+    {
+      "name": "Hafele Pow FullOpen_400",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "2e4b9b5e-cc6b-4fc2-8400-27dbda7196c2",
+      "depth": "400",
+      "enabled": false
+    },
+    {
+      "name": "Hafele Pow FullOpen_350",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "731c5d32-a04b-4896-9af2-410d318dbb11",
+      "depth": "350",
+      "enabled": false
+    }
+  ],
+  "parameters": {
+    "sideMargin": "30.0",
+    "bottomMargin": "10.0",
+    "topMargin": "30.0",
+    "rearMargin": "50.0",
+    "frontMargin": "0.0",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelSideMargin": "0.0",
+    "backPanelSideMargin": "0.0",
+    "backPanelTopMargin": "0.0",
+    "grooveBeginning": "0.0",
+    "totalSideMargin": "0.0",
+    "backPanelOffset": "0.0",
+    "securityGap": "50.0",
+    "loadCapacity": "50.0"
+  },
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": []
+}

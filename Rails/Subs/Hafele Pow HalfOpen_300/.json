@@ -1,0 +1,36 @@
+{
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,37,33.5",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "7e032d4a-c323-4e27-ace1-f21f9f3ec3d7"
+    },
+    {
+      "center": "0,165,33.5",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "11e28d90-8b8c-44b1-b725-b8be4300f9f9"
+    }
+  ],
+  "cuboids": [],
+  "subrails": [
+    [
+      {
+        "name": "433.02.931.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "b1ab59df-8bb0-40d6-880b-cf4da23578a7"
+      }
+    ]
+  ],
+  "side": 0
+}

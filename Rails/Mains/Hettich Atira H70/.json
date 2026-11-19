@@ -1,0 +1,78 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Hettich Atira H70_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "7d132984-a321-4faa-90bc-bdeeaf8e8f60"
+    },
+    {
+      "name": "Hettich Atira H70_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "ff262e46-1f02-4f1d-88ba-4dedea03c07f"
+    },
+    {
+      "name": "Hettich Atira H70_420",
+      "insertionPoint": "0,0,0",
+      "depth": "420",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "fc8a9893-e246-4a23-bf60-bb81592e1d4b"
+    },
+    {
+      "name": "Hettich Atira H70_470",
+      "insertionPoint": "0,0,0",
+      "depth": "470",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "0d8ab0dd-a594-4b89-a4b3-b191c00fcd0c"
+    },
+    {
+      "name": "Hettich Atira H70_520",
+      "insertionPoint": "0,0,0",
+      "depth": "520",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "6af15b1d-43ce-4992-b21d-bb966f83e975"
+    }
+  ],
+  "middle": {
+    "name": "Hettich Atira H70 Inner middle",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "40757866-5042-4422-832b-ce62eeac1d4d"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "metalside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "-10",
+    "frontMargin": "-2",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "36.0",
+    "backPanelSideMargin": "42",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "67",
+    "grooveBeginning": "10",
+    "totalSideMargin": "0",
+    "totalbottomMargin": "26",
+    "backPanelOffset": "0.0",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "94"
+  }
+}

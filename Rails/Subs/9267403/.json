@@ -1,0 +1,55 @@
+{
+  "side": 0,
+  "leftCode": "9267403",
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightCode": "9267404",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "material": "metal",
+  "holes": [
+    {
+      "center": "0,37.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "d1ea03dc-3011-4ad9-93f7-233243048090"
+    },
+    {
+      "center": "0,69.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "f2d348fc-3c91-48e4-aac4-1ab29b7ea183"
+    },
+    {
+      "center": "0,197.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "08a672f6-d67d-495c-b633-4383168422aa"
+    },
+    {
+      "center": "0,229.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "7b855c1d-4e7e-43ec-a422-be05a7366957"
+    },
+    {
+      "center": "30,349,35.55",
+      "diameter": "8",
+      "depth": "12",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "e5e11a74-3749-4ec8-8ce6-e3efe5c9dbe4"
+    }
+  ],
+  "cuboids": [],
+  "subrails": [],
+  "parameters": {}
+}

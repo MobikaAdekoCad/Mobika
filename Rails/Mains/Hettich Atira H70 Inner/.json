@@ -1,0 +1,78 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Hettich Atira H70 Inner_300",
+      "insertionPoint": "0, 7, 0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "0316b4f3-48b5-4274-8733-0d9b179a2310"
+    },
+    {
+      "name": "Hettich Atira H70 Inner_350",
+      "insertionPoint": "0, 7, 0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "18f383b9-3ab3-4eb2-a317-115888c454bf"
+    },
+    {
+      "name": "Hettich Atira H70 Inner_420",
+      "insertionPoint": "0, 7, 0",
+      "depth": "420",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "b1bfe563-7e2e-44ca-a664-1923e7e39331"
+    },
+    {
+      "name": "Hettich Atira H70 Inner_470",
+      "insertionPoint": "0, 7, 0",
+      "depth": "470",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "9a90bd4b-8917-41f0-9812-e886f80f5ff3"
+    },
+    {
+      "name": "Hettich Atira H70 Inner_520",
+      "insertionPoint": "0, 7, 0",
+      "depth": "520",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "9b1b2c9c-9c85-452c-9f8c-ae66e61887b4"
+    }
+  ],
+  "middle": {
+    "name": "Hettich Atira H70 Inner middle",
+    "insertionPoint": "0, 7, 0",
+    "enabled": true,
+    "isFixed": false,
+    "dataId": "3a4cd08b-ef09-4ed8-a932-513e5c18c962"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "metalside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "-10",
+    "frontMargin": "0",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "36.0",
+    "backPanelSideMargin": "42",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "67",
+    "grooveBeginning": "10",
+    "totalSideMargin": "0",
+    "totalbottomMargin": "26",
+    "backPanelOffset": "0.0",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "94"
+  }
+}

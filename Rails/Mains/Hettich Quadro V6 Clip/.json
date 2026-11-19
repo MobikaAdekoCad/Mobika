@@ -1,0 +1,74 @@
+{
+  "sideBlocks": [
+    {
+      "name": "Hettich Quadro V6 Clip_300",
+      "insertionPoint": "0,0,0",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "00b91a3f-50a0-45a7-a637-fe73e8574f2c"
+    },
+    {
+      "name": "Hettich Quadro V6 Clip_350",
+      "insertionPoint": "0,0,0",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "b9a2c23a-c7cc-4624-9a19-d20c7ff7f8e4"
+    },
+    {
+      "name": "Hettich Quadro V6 Clip_400",
+      "insertionPoint": "0,0,0",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "5bd32e0d-cfa5-4122-b621-1c02da89d46c"
+    },
+    {
+      "name": "Hettich Quadro V6 Clip_450",
+      "insertionPoint": "0,0,0",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "29af53a3-4f70-44a3-aadc-e34c65d91947"
+    },
+    {
+      "name": "Hettich Quadro V6 Clip_500",
+      "insertionPoint": "0,0,0",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "7e37b3d0-08d8-4389-9640-2ae46d71eea6"
+    }
+  ],
+  "middle": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "enabled": false,
+    "isFixed": false,
+    "dataId": "e9ea3e91-8077-4cd6-8376-f42ad6ba8fb0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "woodside",
+  "used": 2,
+  "parameters": {
+    "sideMargin": "totalSideMargin-drawerPT",
+    "bottomMargin": "totalbottomMargin-grooveBeginning",
+    "topMargin": "0",
+    "rearMargin": "0",
+    "frontMargin": "0",
+    "drawerPT": "PT",
+    "bottomPanelFrontMargin": "0.0",
+    "bottomPanelSideMargin": "0.0",
+    "backPanelSideMargin": "0.0",
+    "backPanelTopMargin": "0.0",
+    "grooveBeginning": "10",
+    "totalSideMargin": "23",
+    "totalbottomMargin": "27.5",
+    "backPanelOffset": "0.0",
+    "securityGap": "10",
+    "loadCapacity": "50.0"
+  }
+}

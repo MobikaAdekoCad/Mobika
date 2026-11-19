@@ -1,0 +1,52 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [
+    {
+      "center": "-16.30,16.30,0",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "0, 0, 1",
+      "enabled": true,
+      "dataId": "85442d39-0a2c-4f9f-af25-9ad5851b535f"
+    },
+    {
+      "center": "16.30,16.30,0",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "0, 0, 1",
+      "enabled": true,
+      "dataId": "9a573b32-3031-46c1-8f04-be489dcbb298"
+    },
+    {
+      "center": "-16.30,-16.30,0",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "0, 0, 1",
+      "enabled": true,
+      "dataId": "29c6ee1f-c7c2-4d7c-868a-b9a6368a470f"
+    },
+    {
+      "center": "16.30,-16.30,0",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "0, 0, 1",
+      "enabled": true,
+      "dataId": "2b13e0e0-6af7-40f7-b21b-cfca50e9331c"
+    }
+  ],
+  "cuboids": [],
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "isSideHole": false,
+      "enabled": true
+    }
+  ],
+  "subplinths": [],
+  "plinthRole": 0,
+  "items": []
+}

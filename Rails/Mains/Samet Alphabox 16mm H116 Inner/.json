@@ -1,0 +1,106 @@
+{
+  "kitCode": "",
+  "used": 2,
+  "tag": "metalside",
+  "middle": {
+    "isExpanded": false,
+    "dataId": "0b3360cd-843a-48af-ba39-ca0d2ea72315",
+    "name": "Samet Alphabox 16mm H116 InnerMiddle",
+    "insertionPoint": "0, 0, 0",
+    "enabled": true,
+    "isFixed": false
+  },
+  "sideBlocks": [
+    {
+      "name": "Samet Alphabox 16mm H116 Inner_270",
+      "insertionPoint": "0, 0, 2",
+      "depth": "270",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "ef7c3410-7979-484e-b7f5-e4bd377c6eee"
+    },
+    {
+      "name": "Samet Alphabox 16mm H116 Inner_300",
+      "insertionPoint": "0, 0, 2",
+      "depth": "300",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "90a9fc06-ee7d-4a86-96d7-bf5ef192af01"
+    },
+    {
+      "name": "Samet Alphabox 16mm H116 Inner_350",
+      "insertionPoint": "0, 0, 2",
+      "depth": "350",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "54b81fc8-105a-4a7d-8665-69927ea44fca"
+    },
+    {
+      "name": "Samet Alphabox 16mm H116 Inner_400",
+      "insertionPoint": "0, 0, 2",
+      "depth": "400",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "dc2346cf-7aed-4a2b-b255-0df7bdd0d49d"
+    },
+    {
+      "name": "Samet Alphabox 16mm H116 Inner_450",
+      "insertionPoint": "0, 0, 2",
+      "depth": "450",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "fc179125-a6d7-43b8-aa4c-d94dfd542b29"
+    },
+    {
+      "name": "Samet Alphabox 16mm H116 Inner_500",
+      "insertionPoint": "0, 0, 2",
+      "depth": "500",
+      "enabled": true,
+      "isFixed": false,
+      "dataId": "8702b1e1-4b6d-42c4-8dd6-967d4b1fe498"
+    },
+    {
+      "name": "Samet Alphabox 16mm H116 Inner_550",
+      "insertionPoint": "0, 0, 2",
+      "depth": "550",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "61da2bdd-5186-4311-822c-c686e4370a6a"
+    },
+    {
+      "name": "Samet Alphabox 16mm H116 Inner_600",
+      "insertionPoint": "0, 0, 2",
+      "depth": "600",
+      "enabled": false,
+      "isFixed": false,
+      "dataId": "efbd861d-43c7-4819-a5bc-c97698d5c18f"
+    }
+  ],
+  "parameters": {
+    "sideMargin": "0",
+    "bottomMargin": "totalbottomMargin-drawerPT",
+    "topMargin": "0",
+    "rearMargin": "12",
+    "frontMargin": "-2",
+    "drawerPT": "16",
+    "bottomPanelFrontMargin": "0",
+    "bottomPanelYOfset": "0",
+    "bottomPanelBackMargin": "0",
+    "bottomPanelSideMargin": "15",
+    "backPanelSideMargin": "21.5",
+    "backPanelTopMargin": "0",
+    "backPanelHeight": "63",
+    "grooveBeginning": "0",
+    "totalSideMargin": "0",
+    "backPanelOffset": "-3",
+    "totalbottomMargin": "51.65",
+    "securityGap": "10",
+    "loadCapacity": "50.0",
+    "backPanelBottomMargin": "0",
+    "systemBoxHeight": "121"
+  },
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": []
+}

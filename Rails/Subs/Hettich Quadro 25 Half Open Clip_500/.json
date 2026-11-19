@@ -1,0 +1,74 @@
+{
+  "side": 0,
+  "leftCode": "",
+  "leftQuantity": "",
+  "leftUnit": "",
+  "rightCode": "",
+  "rightQuantity": "",
+  "rightUnit": "",
+  "material": "",
+  "holes": [
+    {
+      "center": "0,37.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "bd675432-d65d-4c1b-8c56-d1de1e52ef0b"
+    },
+    {
+      "center": "0,69.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "de61df45-3179-4b0d-a73c-cf59cad45897"
+    },
+    {
+      "center": "0,293.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "a6152de3-a0b0-46c3-8489-bac94b31311f"
+    },
+    {
+      "center": "0,325.00,34.00",
+      "diameter": "markerDia",
+      "depth": "markerDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "e7b696f6-7409-4e00-b577-90fe64710f7b"
+    },
+    {
+      "center": "30,499,35.55",
+      "diameter": "8",
+      "depth": "12",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "0edb0184-6910-4d7f-9dfc-fee40c1f9751"
+    }
+  ],
+  "cuboids": [],
+  "subrails": [
+    [
+      {
+        "name": "9267410.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "6d26cf52-c5ac-489f-841e-2ee89ed9054d"
+      }
+    ],
+    [
+      {
+        "name": "9148842.dwg",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "d3b11474-e4f9-42b3-a080-8e13d11963ce"
+      }
+    ]
+  ],
+  "parameters": {}
+}
