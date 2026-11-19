@@ -1,0 +1,20 @@
+{
+  "name": "Exotic 01 flat",
+  "searchTags": "",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Exotic 01 flat_color.png",
+  "localThumbnailFileName": "Exotic 01 flat_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 3210,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

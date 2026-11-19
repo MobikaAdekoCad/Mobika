@@ -1,0 +1,20 @@
+{
+  "name": "Naturel Alman Ceviz Decodoor",
+  "searchTags": "DecoDoor Parlak",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Naturel Alman Ceviz Decodoor_color.jpg",
+  "localThumbnailFileName": "Naturel Alman Ceviz Decodoor_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 600,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

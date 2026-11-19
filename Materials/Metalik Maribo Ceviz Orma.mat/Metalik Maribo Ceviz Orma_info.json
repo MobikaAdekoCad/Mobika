@@ -1,0 +1,20 @@
+{
+  "name": "Metalik Maribo Ceviz Orma",
+  "searchTags": "Orma",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Metalik Maribo Ceviz Orma_color.jpg",
+  "localThumbnailFileName": "Metalik Maribo Ceviz Orma_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1727,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

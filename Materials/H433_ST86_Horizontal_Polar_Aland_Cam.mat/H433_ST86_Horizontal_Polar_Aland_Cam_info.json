@@ -1,0 +1,20 @@
+{
+  "name": "H433_ST86_Horizontal_Polar_Aland_Cam",
+  "searchTags": "EGGER ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "H433_ST86_Horizontal_Polar_Aland_Cam_color.jpg",
+  "localThumbnailFileName": "H433_ST86_Horizontal_Polar_Aland_Cam_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1300,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

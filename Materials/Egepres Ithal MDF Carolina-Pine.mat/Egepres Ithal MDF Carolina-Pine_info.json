@@ -1,0 +1,20 @@
+{
+  "name": "Egepres Ithal MDF Carolina-Pine",
+  "searchTags": "EGEPRES ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Egepres Ithal MDF Carolina-Pine_color.jpg",
+  "localThumbnailFileName": "Egepres Ithal MDF Carolina-Pine_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1519,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

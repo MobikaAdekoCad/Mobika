@@ -1,0 +1,20 @@
+{
+  "name": "Lake Asil Ceviz Decodoor",
+  "searchTags": "DecoDoor Mat",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Lake Asil Ceviz Decodoor_color.jpg",
+  "localThumbnailFileName": "Lake Asil Ceviz Decodoor_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 600,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

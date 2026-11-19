@@ -1,0 +1,20 @@
+{
+  "name": "Madera Vm219",
+  "searchTags": "GIZIR_MADERA ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Madera Vm219_color.jpg",
+  "localThumbnailFileName": "Madera Vm219_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1005,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

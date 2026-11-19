@@ -1,0 +1,20 @@
+{
+  "name": "Patine Kahverengi Decodoor",
+  "searchTags": "DecoDoor Mat",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Patine Kahverengi Decodoor_color.jpg",
+  "localThumbnailFileName": "Patine Kahverengi Decodoor_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1200,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

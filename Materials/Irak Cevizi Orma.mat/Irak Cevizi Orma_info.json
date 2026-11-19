@@ -1,0 +1,20 @@
+{
+  "name": "Irak Cevizi Orma",
+  "searchTags": "Orma",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Irak Cevizi Orma_color.jpg",
+  "localThumbnailFileName": "Irak Cevizi Orma_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1741,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Polylac 9150",
+  "searchTags": "GIZIR_POLYAC ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Polylac 9150_color.jpg",
+  "localThumbnailFileName": "Polylac 9150_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1171,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

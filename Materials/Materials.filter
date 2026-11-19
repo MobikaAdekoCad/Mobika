@@ -1,0 +1,259 @@
+[
+  {
+    "Id": "055303ef-76ef-42ce-a7be-e3426229be4a",
+    "Name": {
+      "tr": "AHŞAP"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "ea692c25-4c2b-42d5-b326-fc014164e641",
+    "Name": {
+      "tr": "ADEKO AHŞAP"
+    },
+    "SearchKey": "ADeko_Ahşap",
+    "IsHeader": false
+  },
+  {
+    "Id": "38fef6e0-48da-4f45-8897-64f3f08a556d",
+    "Name": {
+      "en": "AGT"
+    },
+    "SearchKey": "AGT",
+    "IsHeader": false
+  },
+  {
+    "Id": "3b0327b3-99c9-41b1-8be6-8bfeafa41318",
+    "Name": {
+      "tr": "RAL"
+    },
+    "SearchKey": "Ral_Kartela",
+    "IsHeader": false
+  },
+  {
+    "Id": "40ec8ccf-d6c4-4110-804f-e3fda667c460",
+    "Name": {
+      "en": "KASTAMONU ENTEGRE"
+    },
+    "SearchKey": "KASTAMONU ENTEGRE",
+    "IsHeader": false
+  },
+  {
+    "Id": "0e07362c-acae-404a-85ac-206609bb7337",
+    "Name": {
+      "en": "STARWOOD"
+    },
+    "SearchKey": "STARWOOD",
+    "IsHeader": false
+  },
+  {
+    "Id": "0c0d2dea-2c74-47eb-84eb-8fc618fccdce",
+    "Name": {
+      "tr": "ORMA AHŞAP"
+    },
+    "SearchKey": "Orma_Ahşap",
+    "IsHeader": false
+  },
+  {
+    "Id": "0e61877d-c16b-4eb7-9fb8-9f9dd7064071",
+    "Name": {
+      "en": "EGGER"
+    },
+    "SearchKey": "EGGER",
+    "IsHeader": false
+  },
+  {
+    "Id": "89c3b60f-5f32-4438-b849-89482fd9f202",
+    "Name": {
+      "en": "YILDIZ ENTEGRE"
+    },
+    "SearchKey": "YILDIZ ENTEGRE",
+    "IsHeader": false
+  },
+  {
+    "Id": "0d4db8fc-88f7-4063-b199-f56f02c2044d",
+    "Name": {
+      "tr": "TEZGAH"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "1128c133-3875-4300-b0f0-2d079b3bcfdb",
+    "Name": {
+      "tr": "ABK STONE"
+    },
+    "SearchKey": "ABK_STONE",
+    "IsHeader": false
+  },
+  {
+    "Id": "6621fff9-22b4-49e8-a87a-740ecb10162d",
+    "Name": {
+      "tr": "EGGER_WORKTOP"
+    },
+    "SearchKey": "EGGER_WORKTOP",
+    "IsHeader": false
+  },
+  {
+    "Id": "067b633b-81e3-4a85-88b5-109106146868",
+    "Name": {
+      "tr": "LAMAR TEZGAH"
+    },
+    "SearchKey": "Lamar_Tezgah",
+    "IsHeader": false
+  },
+  {
+    "Id": "164cee64-e6f2-40b5-ae40-501a81a26c26",
+    "Name": {
+      "tr": "Belenco"
+    },
+    "SearchKey": "Belenco_Tezgah",
+    "IsHeader": false
+  },
+  {
+    "Id": "2fc56919-0888-44da-9c0b-b38c6b96b653",
+    "Name": {
+      "en": "COANTE",
+      "tr": "COANTE"
+    },
+    "SearchKey": "Coante_Tezgah",
+    "IsHeader": false
+  },
+  {
+    "Id": "129aa987-4565-46ab-9b58-465f462a3a4c",
+    "Name": {
+      "tr": "SİLESTONE"
+    },
+    "SearchKey": "Silestone_Tezgah",
+    "IsHeader": false
+  },
+  {
+    "Id": "1ef89e39-1169-4c65-8135-a95e496a0763",
+    "Name": {
+      "tr": "LG TEZGAH"
+    },
+    "SearchKey": "LG_Tezgah",
+    "IsHeader": false
+  },
+  {
+    "Id": "db2d1868-b882-421c-8853-cba628092253",
+    "Name": {
+      "tr": "DEKTON"
+    },
+    "SearchKey": "Dekton_Tezgah",
+    "IsHeader": false
+  },
+  {
+    "Id": "59902e47-35a9-4cd7-bf73-e5318dbdc5f2",
+    "Name": {
+      "tr": "NEOLITH"
+    },
+    "SearchKey": "Neolith_Tezgah",
+    "IsHeader": false
+  },
+  {
+    "Id": "df42eb94-d6ce-4a4b-b30f-12fc02ae0939",
+    "Name": {
+      "tr": "DUVAR"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "1b524ce4-93cc-4705-a1c6-85d6382161f1",
+    "Name": {
+      "tr": "DUVAR SIVA"
+    },
+    "SearchKey": "Duvar_Sıva",
+    "IsHeader": false
+  },
+  {
+    "Id": "4e224d83-1219-47b3-b627-06264257944d",
+    "Name": {
+      "tr": "JOTUN"
+    },
+    "SearchKey": "Jotun_Interior_Colors",
+    "IsHeader": false
+  },
+  {
+    "Id": "b03f1788-a53b-4443-94ea-d4c53cf52fba",
+    "Name": {
+      "tr": "DUVAR KAĞIDI"
+    },
+    "SearchKey": "DuvarKağıdı",
+    "IsHeader": false
+  },
+  {
+    "Id": "49d072ac-55e0-4281-9b1e-44cdd4c51253",
+    "Name": {
+      "tr": "DUVAR KAPLAMA"
+    },
+    "SearchKey": "Duvar_Kaplama",
+    "IsHeader": false
+  },
+  {
+    "Id": "fd21ee67-3907-4d05-a9ca-7c6350beb95b",
+    "Name": {
+      "tr": "DUVAR SERAMİK"
+    },
+    "SearchKey": "Duvar_Sermik",
+    "IsHeader": false
+  },
+  {
+    "Id": "dbe2b499-a91f-4986-a51a-90ad4be52703",
+    "Name": {
+      "tr": "ZEMİN"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "e60d2f3b-64a7-425f-8122-150a59869f78",
+    "Name": {
+      "tr": "YER DÖŞEME"
+    },
+    "SearchKey": "Yer_Döşeme",
+    "IsHeader": false
+  },
+  {
+    "Id": "c7043d38-d77d-4034-9935-c799ba24636b",
+    "Name": {
+      "tr": "TEKSTİL"
+    },
+    "SearchKey": "Tekstil",
+    "IsHeader": false
+  },
+  {
+    "Id": "df696c19-969f-48c8-a381-0c344b0f5c24",
+    "Name": {
+      "tr": "DİĞER"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "beae847e-8315-4e4b-9e6c-d9452f2e3086",
+    "Name": {
+      "tr": "CAM"
+    },
+    "SearchKey": "cam glass",
+    "IsHeader": false
+  },
+  {
+    "Id": "93fbdd5a-c131-4c81-8d55-16de6dde8cd3",
+    "Name": {
+      "tr": "METAL"
+    },
+    "SearchKey": "Metal_Maden",
+    "IsHeader": false
+  },
+  {
+    "Id": "7104ac12-9d38-47dc-a046-0bdbdebc34d2",
+    "Name": {
+      "tr": "SMEG"
+    },
+    "SearchKey": "SMEG",
+    "IsHeader": false
+  }
+]

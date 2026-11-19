@@ -1,0 +1,20 @@
+{
+  "name": "H36 Imperia Isik Ahsap",
+  "searchTags": "Işık Ahşap",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "H36 Imperia Isik Ahsap_color.jpg",
+  "localThumbnailFileName": "H36 Imperia Isik Ahsap_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 806,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

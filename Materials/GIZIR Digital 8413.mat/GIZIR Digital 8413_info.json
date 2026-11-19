@@ -1,0 +1,20 @@
+{
+  "name": "GIZIR Digital 8413",
+  "searchTags": "GIZIR_DIGITAL ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "GIZIR Digital 8413_color.jpg",
+  "localThumbnailFileName": "GIZIR Digital 8413_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1004,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

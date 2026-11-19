@@ -1,0 +1,20 @@
+{
+  "name": "H45 Safir Isik Ahsap",
+  "searchTags": "Işık Ahşap",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "H45 Safir Isik Ahsap_color.jpg",
+  "localThumbnailFileName": "H45 Safir Isik Ahsap_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 824,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

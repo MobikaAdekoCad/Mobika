@@ -1,0 +1,20 @@
+{
+  "name": "L143_Giza",
+  "searchTags": "AGT PARLAK ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "L143_Giza_color.jpg",
+  "localThumbnailFileName": "L143_Giza_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1180,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

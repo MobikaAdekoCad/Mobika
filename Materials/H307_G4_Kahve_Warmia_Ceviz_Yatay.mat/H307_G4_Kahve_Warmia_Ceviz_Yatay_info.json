@@ -1,0 +1,20 @@
+{
+  "name": "H307_G4_Kahve_Warmia_Ceviz_Yatay",
+  "searchTags": "EGGER ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "H307_G4_Kahve_Warmia_Ceviz_Yatay_color.jpg",
+  "localThumbnailFileName": "H307_G4_Kahve_Warmia_Ceviz_Yatay_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1300,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

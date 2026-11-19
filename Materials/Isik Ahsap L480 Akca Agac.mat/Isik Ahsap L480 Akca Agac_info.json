@@ -1,0 +1,20 @@
+{
+  "name": "Isik Ahsap L480 Akca Agac",
+  "searchTags": "ISIK_AHSAP ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Isik Ahsap L480 Akca Agac_color.jpg",
+  "localThumbnailFileName": "Isik Ahsap L480 Akca Agac_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 480,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

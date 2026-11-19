@@ -1,0 +1,20 @@
+{
+  "name": "Egepres Yerli MDF Atlantik Cam",
+  "searchTags": "EGEPRES ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Egepres Yerli MDF Atlantik Cam_color.jpg",
+  "localThumbnailFileName": "Egepres Yerli MDF Atlantik Cam_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 599,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}
