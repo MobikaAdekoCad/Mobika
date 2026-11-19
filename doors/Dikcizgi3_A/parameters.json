@@ -1,0 +1,28 @@
+{
+  "parameters": [
+    {
+      "name": "xMin",
+      "value": 140.0
+    },
+    {
+      "name": "yMin",
+      "value": 140.0
+    },
+    {
+      "name": "grooveWidth",
+      "value": 15.0
+    },
+    {
+      "name": "ad",
+      "value": 6.0
+    },
+    {
+      "name": "gaps",
+      "value": 16
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Hood;victoria_KTR110PE_krem110;Smeg victoria cream110",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  1100,
+    "Height":  1100,
+	"CoverWithBacksplash": true
+}
+

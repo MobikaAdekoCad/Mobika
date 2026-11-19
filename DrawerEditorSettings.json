@@ -1,0 +1,20 @@
+{
+  "presets": {
+    "default": {
+      "drawerCount": 1,
+      "zValues": [
+        "4"
+      ],
+      "depthOrders": [
+        2
+      ],
+      "railModels": [
+        "Samet Smartslide Half Open Clip"
+      ],
+      "boxModels": [
+        "DrwBox 5PV1"
+      ]
+    }
+  },
+  "lastUsedPreset": "default"
+}

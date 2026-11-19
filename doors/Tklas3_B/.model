@@ -1,0 +1,7 @@
+[Attributes]
+Form=TKlas3_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=TKlas3_A,TKlas2_A
+tags=Classic

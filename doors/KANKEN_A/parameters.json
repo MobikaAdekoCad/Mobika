@@ -1,0 +1,376 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "extEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    },
+    {
+      "name": "K1Off",
+      "value": 81.5
+    },
+    {
+      "name": "K1Opr",
+      "value": 2.0
+    },
+    {
+      "name": "K1Depth",
+      "value": 8.0
+    },
+    {
+      "name": "K1DiaAngle",
+      "value": 31.0
+    },
+    {
+      "name": "K1Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K2Off",
+      "value": 75.0
+    },
+    {
+      "name": "K2Opr",
+      "value": 1.0
+    },
+    {
+      "name": "K2Depth",
+      "value": 8.0
+    },
+    {
+      "name": "K2DiaAngle",
+      "value": 20.0
+    },
+    {
+      "name": "K2Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K3Off",
+      "value": 62.5
+    },
+    {
+      "name": "K3Opr",
+      "value": 0.0
+    },
+    {
+      "name": "K3Depth",
+      "value": 8.0
+    },
+    {
+      "name": "K3DiaAngle",
+      "value": 90.0
+    },
+    {
+      "name": "K3Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K4Off",
+      "value": 64.5
+    },
+    {
+      "name": "K4Opr",
+      "value": 3.0
+    },
+    {
+      "name": "K4Depth",
+      "value": 3.0
+    },
+    {
+      "name": "K4DiaAngle",
+      "value": 12.0
+    },
+    {
+      "name": "K4Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K5Off",
+      "value": 53.0
+    },
+    {
+      "name": "K5Opr",
+      "value": 3.0
+    },
+    {
+      "name": "K5Depth",
+      "value": 3.0
+    },
+    {
+      "name": "K5DiaAngle",
+      "value": 12.0
+    },
+    {
+      "name": "K5Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K6Off",
+      "value": 41.0
+    },
+    {
+      "name": "K6Opr",
+      "value": 1.0
+    },
+    {
+      "name": "K6Depth",
+      "value": 3.0
+    },
+    {
+      "name": "K6DiaAngle",
+      "value": 20.0
+    },
+    {
+      "name": "K6Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K7Off",
+      "value": 29.0
+    },
+    {
+      "name": "K7Opr",
+      "value": 3.0
+    },
+    {
+      "name": "K7Depth",
+      "value": 3.0
+    },
+    {
+      "name": "K7DiaAngle",
+      "value": 12.0
+    },
+    {
+      "name": "K7Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K8Off",
+      "value": 20.0
+    },
+    {
+      "name": "K8Opr",
+      "value": 5.0
+    },
+    {
+      "name": "K8Depth",
+      "value": 1.5
+    },
+    {
+      "name": "K8DiaAngle",
+      "value": 90.0
+    },
+    {
+      "name": "K8Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K9Off",
+      "value": 0.0
+    },
+    {
+      "name": "K9Opr",
+      "value": 0.0
+    },
+    {
+      "name": "K9Depth",
+      "value": 5.0
+    },
+    {
+      "name": "K9DiaAngle",
+      "value": 5.0
+    },
+    {
+      "name": "K9Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K10Off",
+      "value": 70.0
+    },
+    {
+      "name": "K10Opr",
+      "value": 0.0
+    },
+    {
+      "name": "K10Depth",
+      "value": 5.0
+    },
+    {
+      "name": "K10DiaAngle",
+      "value": 5.0
+    },
+    {
+      "name": "K10Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K11Off",
+      "value": 70.0
+    },
+    {
+      "name": "K11Opr",
+      "value": 0.0
+    },
+    {
+      "name": "K11Depth",
+      "value": 5.0
+    },
+    {
+      "name": "K11DiaAngle",
+      "value": 5.0
+    },
+    {
+      "name": "K11Radius",
+      "value": 0.0
+    },
+    {
+      "name": "K12Off",
+      "value": 70.0
+    },
+    {
+      "name": "K12Opr",
+      "value": 0.0
+    },
+    {
+      "name": "K12Depth",
+      "value": 5.0
+    },
+    {
+      "name": "K12DiaAngle",
+      "value": 5.0
+    },
+    {
+      "name": "K12Radius",
+      "value": 0.0
+    },
+    {
+      "name": "CC_FirstToolDia",
+      "value": 20.0
+    },
+    {
+      "name": "CC_CleanerToolDia",
+      "value": 5.0
+    },
+    {
+      "name": "CC_Off",
+      "value": 75.0
+    },
+    {
+      "name": "CC_Dep",
+      "value": 8.0
+    },
+    {
+      "name": "KLineAvailable",
+      "value": 0.0
+    },
+    {
+      "name": "KLineRotation",
+      "value": 1.0
+    },
+    {
+      "name": "KLineOffset",
+      "value": 50.0
+    },
+    {
+      "name": "KLineDepth",
+      "value": 5.0
+    },
+    {
+      "name": "K_VerHor_LName",
+      "value": 0.0
+    },
+    {
+      "name": "K_VerHor_DiaAng",
+      "value": 5.0
+    },
+    {
+      "name": "K_VerHor_Off",
+      "value": 50.0
+    },
+    {
+      "name": "K_VerHor_Depth",
+      "value": 2.0
+    },
+    {
+      "name": "K_VerHor_Rot",
+      "value": 0.0
+    },
+    {
+      "name": "K_VerHor_Gaps",
+      "value": 20.0
+    },
+    {
+      "name": "K_VerHor_OnEdge",
+      "value": 0.0
+    },
+    {
+      "name": "KB1Off",
+      "value": 50.0
+    },
+    {
+      "name": "KB1Opr",
+      "value": 0.0
+    },
+    {
+      "name": "KB1Depth",
+      "value": 5.0
+    },
+    {
+      "name": "KB1DiaAngle",
+      "value": 20.0
+    },
+    {
+      "name": "KB1Radius",
+      "value": 0.0
+    },
+    {
+      "name": "KB2Off",
+      "value": 65.0
+    },
+    {
+      "name": "KB2Opr",
+      "value": 0.0
+    },
+    {
+      "name": "KB2Depth",
+      "value": 6.0
+    },
+    {
+      "name": "KB2DiaAngle",
+      "value": 10.0
+    },
+    {
+      "name": "KB2Radius",
+      "value": 0.0
+    },
+    {
+      "name": "KB3Off",
+      "value": 65.0
+    },
+    {
+      "name": "KB3Opr",
+      "value": 0.0
+    },
+    {
+      "name": "KB3Depth",
+      "value": 6.0
+    },
+    {
+      "name": "KB3DiaAngle",
+      "value": 6.0
+    },
+    {
+      "name": "KB3Radius",
+      "value": 0.0
+    }
+  ]
+}

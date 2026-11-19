@@ -1,0 +1,60 @@
+{
+  "parameters": [
+    {
+      "name": "xLimit",
+      "value": 247.0
+    },
+    {
+      "name": "yLimit",
+      "value": 247.0
+    },
+    {
+      "name": "xMin",
+      "value": 140.0
+    },
+    {
+      "name": "yMin",
+      "value": 140.0
+    },
+    {
+      "name": "formTool",
+      "value": 0.0
+    },
+    {
+      "name": "g",
+      "value": 60.0
+    },
+    {
+      "name": "notchDepth",
+      "value": 1.0
+    },
+    {
+      "name": "sunkenDepth",
+      "value": 1.0
+    },
+    {
+      "name": "notchWidth",
+      "value": 1.5
+    },
+    {
+      "name": "cThinDiameter",
+      "value": 5.0
+    },
+    {
+      "name": "vMidAngle",
+      "value": 90.0
+    },
+    {
+      "name": "vMidDiameter",
+      "value": 40.0
+    },
+    {
+      "name": "windowDepthFront",
+      "value": 14.0
+    },
+    {
+      "name": "windowDepthBack",
+      "value": 6.0
+    }
+  ]
+}

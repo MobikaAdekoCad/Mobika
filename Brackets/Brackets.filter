@@ -1,0 +1,47 @@
+[
+  {
+    "Id": "3eb904dd-47db-4a0b-a76a-e4f593c84b08",
+    "Name": {
+      "en": "Inside Brackets",
+      "tr": "İç Yan Askı Aparatı"
+    },
+    "SearchKey": "Inside",
+    "IsHeader": false
+  },
+  {
+    "Id": "48de827a-ac4d-41b5-9528-60b1c5d8f672",
+    "Name": {
+      "en": "Backside Brackets",
+      "tr": "Dış Yan Askı Aparatı"
+    },
+    "SearchKey": "Backside",
+    "IsHeader": false
+  },
+  {
+    "Id": "e8743144-6879-4229-85a1-20ec7a1567c5",
+    "Name": {
+      "en": "L Type Side Brackets",
+      "tr": "L Yan Tipi Askı Aparatı"
+    },
+    "SearchKey": "L Type Side",
+    "IsHeader": false
+  },
+  {
+    "Id": "f73af8bc-f92b-4a09-926a-9926c7f6bd6a",
+    "Name": {
+      "en": "Hidden Side Brackets",
+      "tr": "Gizli Yan Askı Aparatı"
+    },
+    "SearchKey": "Hidden Side",
+    "IsHeader": false
+  },
+  {
+    "Id": "7e8667ee-c6a1-4056-9d60-e80de1df1c7e",
+    "Name": {
+      "en": "Large Side Brackets",
+      "tr": "Büyük Yan Askı Aparatı"
+    },
+    "SearchKey": "Large Side",
+    "IsHeader": false
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 250.0
+    },
+    {
+      "name": "th",
+      "value": 300.0
+    },
+    {
+      "name": "d",
+      "value": 0.0
+    },
+    {
+      "name": "a",
+      "value": 70.0
+    },
+    {
+      "name": "aa",
+      "value": 30.0
+    },
+    {
+      "name": "b",
+      "value": 50.0
+    },
+    {
+      "name": "cW",
+      "value": 20.0
+    },
+    {
+      "name": "cT",
+      "value": 5.0
+    },
+    {
+      "name": "step",
+      "value": 0.7
+    },
+    {
+      "name": "startingDepth",
+      "value": 0.0
+    },
+    {
+      "name": "finalDepth",
+      "value": 8.0
+    },
+    {
+      "name": "extEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,-9",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "d65dc0b3-30ef-4956-aa59-07bb1b5d619e",
+      "isSideHole": false
+    },
+    {
+      "center": "9.5,0,0",
+      "diameter": "20",
+      "depth": "13.5",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "8ab0ef5f-9cee-4500-b016-21a65d5d9b93",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": [],
+  "parameters": {},
+  "dwgLayers": [
+    {
+      "name": "POCKET_COMBINE_",
+      "insertionPoint": "0,0,0",
+      "depth": "13.5",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

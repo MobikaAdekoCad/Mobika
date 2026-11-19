@@ -1,0 +1,7 @@
+[Attributes]
+Form=AluK2_B
+UpReverse=0
+SelfHandle=0
+Related=Citali_A,DuzKpk_A
+tags=Classic
+FixedHandleModel=AluK2

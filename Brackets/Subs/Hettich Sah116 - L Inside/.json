@@ -1,0 +1,36 @@
+{
+  "parameters": {
+    "loadCapacity": "0"
+  },
+  "vendor": "HETTICH",
+  "model": "SAH116",
+  "holes": [
+    {
+      "center": "1.20, -38.50, -40",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "fc0c49c7-d6ea-4686-bff8-852f59cf7896"
+    },
+    {
+      "center": "1.20, -6.50, -40",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "fe77d802-8252-4c2e-a8fa-4e7e5c971b49"
+    }
+  ],
+  "cuboids": [
+    {
+      "insertionPoint": "1, 0, -1",
+      "width": "20",
+      "height": "27",
+      "depth": "bpt+1",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "bc98d2a4-524e-47ac-8568-371f2276b84f"
+    }
+  ]
+}

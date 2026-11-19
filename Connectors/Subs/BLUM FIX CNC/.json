@@ -1,0 +1,44 @@
+{
+  "vendor": "BLUM",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,3",
+      "diameter": "25",
+      "depth": "12",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "accdbd10-1f44-409d-98ad-80f8b96c835b",
+      "isSideHole": false
+    },
+    {
+      "center": "9.8,0,0",
+      "diameter": "25",
+      "depth": "12",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "452703fb-9375-43d8-9d8a-5b8560353c26",
+      "isSideHole": false
+    },
+    {
+      "center": "41.8,0,0",
+      "diameter": "10",
+      "depth": "5",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "4e4c6932-9e1c-4c0c-aed8-4ba0dcc1a727",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": [],
+  "parameters": {},
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

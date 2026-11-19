@@ -1,0 +1,60 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 250.0
+    },
+    {
+      "name": "a",
+      "value": 65.0
+    },
+    {
+      "name": "aa",
+      "value": 40.0
+    },
+    {
+      "name": "b",
+      "value": 50.0
+    },
+    {
+      "name": "panjurVToolExist",
+      "value": 0.0
+    },
+    {
+      "name": "cW",
+      "value": 6.0
+    },
+    {
+      "name": "cT",
+      "value": 0.0
+    },
+    {
+      "name": "sideGroove",
+      "value": 1.0
+    },
+    {
+      "name": "step",
+      "value": 0.8
+    },
+    {
+      "name": "startingDepth",
+      "value": 2.0
+    },
+    {
+      "name": "finalDepth",
+      "value": 8.0
+    },
+    {
+      "name": "extEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

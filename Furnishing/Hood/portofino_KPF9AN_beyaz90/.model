@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Hood;portofino_KPF9AN_beyaz90;Smeg portofino white90",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  900,
+    "Height":  1000,
+	"CoverWithBacksplash": true
+}
+

@@ -1,0 +1,36 @@
+{
+  "parameters": [
+    {
+      "name": "offset",
+      "value": 50.0
+    },
+    {
+      "name": "offset2",
+      "value": 30.0
+    },
+	{
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "depthGR",
+      "value": 1.5
+    },
+    {
+      "name": "depthSV",
+      "value": 5.0
+    },
+    {
+      "name": "distance1",
+      "value": 0.1
+    },
+    {
+      "name": "frameThickness",
+      "value": 6.0
+    },
+    {
+      "name": "sunkenWidth",
+      "value": 15.0
+    }
+  ]
+}

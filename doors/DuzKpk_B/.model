@@ -1,0 +1,6 @@
+[Attributes]
+Form=DuzKpk_B
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=DuzKpk_A,Dikcizgi1_A,Dikcizgi2_A,Ytcz_A
+tags=Plain

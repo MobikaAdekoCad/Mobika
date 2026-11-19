@@ -1,0 +1,7 @@
+[Attributes]
+Form=Karya_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=Karya_A,Kod134_A
+tags=Classic

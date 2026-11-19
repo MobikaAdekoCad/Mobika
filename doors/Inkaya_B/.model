@@ -1,0 +1,7 @@
+[Attributes]
+Form=Inkaya_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=Inkaya_A
+tags=Classic

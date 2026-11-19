@@ -1,0 +1,38 @@
+{
+  "parameters": {},
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "-PT,0,-PT/2",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ],
+  "vendor": "",
+  "model": "",
+  "stretchableX": "false",
+  "stretchableY": "false",
+  "stretchableZ": "false",
+  "holes": [
+    {
+      "center": "-PT,0,-9.00",
+      "diameter": "3",
+      "depth": "PT",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "7ef4c023-c98b-4d67-ad65-3bdc2c9fd841",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-9.00",
+      "diameter": "markerdia",
+      "depth": "markerdep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "8752dded-698c-4d32-934c-74e9da0a58e6",
+      "isSideHole": true
+    }
+  ],
+  "cuboids": []
+}

@@ -1,0 +1,7 @@
+[Attributes]
+Form=CKlas1_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=CKlas1_A,CKlas2_A,CKlas3_A,CKlas4_A,CKlas5_A,CKlas6_A,CKlas7_A,CKlas8_A,CKlas9_A,CKlas10_A,No3_A
+tags=Classic

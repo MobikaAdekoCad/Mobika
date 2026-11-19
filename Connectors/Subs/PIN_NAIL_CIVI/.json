@@ -1,0 +1,26 @@
+{
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,4",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "3d71f40b-07de-4a93-bf3d-de71ab2eac52",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": [],
+  "parameters": {},
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

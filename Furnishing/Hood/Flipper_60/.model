@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Hood;Flipper_60;FLIPPER 60cm",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  600,
+    "Height":  950,
+	"CoverWithBacksplash": true
+}
+

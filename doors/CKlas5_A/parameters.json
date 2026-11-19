@@ -1,0 +1,52 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 250.0
+    },
+    {
+      "name": "a",
+      "value": 65.0
+    },
+    {
+      "name": "aa",
+      "value": 40.0
+    },
+    {
+      "name": "ad",
+      "value": 6.0
+    },
+    {
+      "name": "d",
+      "value": -3.0
+    },
+    {
+      "name": "aV",
+      "value": 140.0
+    },
+    {
+      "name": "gaps",
+      "value": 65.0
+    },
+    {
+      "name": "sbt",
+      "value": 0.0
+    },
+    {
+      "name": "cT",
+      "value": 6.0
+    },
+    {
+      "name": "intGrooveExist",
+      "value": 2.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

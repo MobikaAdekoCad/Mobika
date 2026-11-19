@@ -1,0 +1,29 @@
+{
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": [
+    {
+      "insertionPoint": "6,5,0.00",
+      "width": "6",
+      "height": "10",
+      "depth": "10",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "d834e625-f172-483a-8628-10c8bc5824ff"
+    }
+  ],
+  "parameters": {},
+  "lightAreas": [
+    {
+      "dataId": "8bbbde66-7211-4985-81cb-fe5d3f60e393",
+      "x": "-2.00",
+      "y": "4.00",
+      "z": "10.00",
+      "width": "8",
+      "height": "10",
+      "direction": "-x",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "-PT,0,-9",
+      "diameter": "3.1",
+      "depth": "PT",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "6b3a3bd3-5baf-42f4-b526-853fd32de3fa",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-9",
+      "diameter": "3",
+      "depth": "50-PT",
+      "direction": "1, 0, 0",
+      "enabled": false,
+      "dataId": "4ec9bb06-67c0-47db-842b-c57e881e3f0c",
+      "isSideHole": true
+    }
+  ],
+  "cuboids": [],
+  "parameters": {},
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

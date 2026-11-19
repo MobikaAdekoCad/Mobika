@@ -1,0 +1,55 @@
+{
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,-0.5*d2d,20",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "041ed10e-a74e-4b97-9c15-0a4b623580f8",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0.5*d2d,20",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "6a39a6e8-5a3d-4b35-b036-66124f527ed7",
+      "isSideHole": false
+    },
+    {
+      "center": "20,-0.5*d2d,0",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "96e79c97-2098-410c-a140-38d25a8eadaf",
+      "isSideHole": false
+    },
+    {
+      "center": "20,0.5*d2d,0",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "7d43a72f-f6a5-47a8-899d-f7c96a676c8a",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": [],
+  "parameters": {
+    "d2d": "25"
+  },
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

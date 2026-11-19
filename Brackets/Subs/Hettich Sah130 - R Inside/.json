@@ -1,0 +1,36 @@
+{
+  "parameters": {
+    "loadCapacity": "0"
+  },
+  "vendor": "HETTICH",
+  "model": "SAH230",
+  "holes": [
+    {
+      "center": "0, -20.50, -23.70",
+      "diameter": "10",
+      "depth": "12",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "819ebd6f-6fb8-4c9e-8fed-4bfde70d4076"
+    },
+    {
+      "center": "0, -52.50, -23.70",
+      "diameter": "10",
+      "depth": "12",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "48a2825a-e31a-4a92-81bd-b2f36ea33252"
+    }
+  ],
+  "cuboids": [
+    {
+      "insertionPoint": "-17, 0, 0",
+      "width": "16",
+      "height": "25",
+      "depth": "bpt+1",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "4da0e4d6-7c4f-4a59-9ac1-e8f0e88be7fb"
+    }
+  ]
+}

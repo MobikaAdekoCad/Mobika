@@ -1,0 +1,80 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 350.0
+    },
+    {
+      "name": "a",
+      "value": 40.0
+    },
+    {
+      "name": "aa",
+      "value": 20.0
+    },
+    {
+      "name": "ad",
+      "value": 6.0
+    },
+    {
+      "name": "cT",
+      "value": 6.0
+    },
+    {
+      "name": "cD",
+      "value": 15.0
+    },
+    {
+      "name": "cR",
+      "value": 4.0
+    },
+    {
+      "name": "extEdgeRtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    },
+    {
+      "name": "b",
+      "value": 15.0
+    },
+    {
+      "name": "aV",
+      "value": 120.0
+    },
+    {
+      "name": "d",
+      "value": 20.0
+    },
+    {
+      "name": "h",
+      "value": 0.0
+    },
+    {
+      "name": "cW",
+      "value": 20.0
+    },
+    {
+      "name": "extGrooveExist",
+      "value": 0.0
+    },
+    {
+      "name": "intGrooveExist",
+      "value": 0.0
+    },
+    {
+      "name": "shapeToolExist",
+      "value": 0.0
+    },
+    {
+      "name": "cabCoreExist",
+      "value": 0.0
+    }
+  ]
+}

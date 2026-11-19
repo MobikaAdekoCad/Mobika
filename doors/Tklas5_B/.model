@@ -1,0 +1,7 @@
+[Attributes]
+Form=TKlas5_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=TKlas5_A,KKlas1_A,KKlas2_A,KKlas4_A,KKlas5_A,KKlas6_A,Panjur1_A,Svrn_A,TKlas1_A,TKlas4_A
+tags=Classic

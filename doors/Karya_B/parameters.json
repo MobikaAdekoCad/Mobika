@@ -1,0 +1,64 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 250.0
+    },
+    {
+      "name": "a",
+      "value": 50.0
+    },
+    {
+      "name": "aa",
+      "value": 40.0
+    },
+    {
+      "name": "aV",
+      "value": 90.0
+    },
+    {
+      "name": "c",
+      "value": 5.0
+    },
+    {
+      "name": "blockNoX",
+      "value": 2.0
+    },
+    {
+      "name": "blockNoY",
+      "value": 3.0
+    },
+    {
+      "name": "cT",
+      "value": 6.0
+    },
+    {
+      "name": "cW",
+      "value": 20.0
+    },
+    {
+      "name": "windowDepthFront",
+      "value": 11.0
+    },
+    {
+      "name": "windowDepthBack",
+      "value": 8.0
+    },
+    {
+      "name": "intEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "extEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

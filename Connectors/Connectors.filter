@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "00c8eee9-9647-4bfb-ba7b-a090d86884c1",
+    "Name": {
+      "tr": "DOWEL"
+    },
+    "SearchKey": "DOWEL",
+    "IsHeader": false
+  },
+  {
+    "Id": "09ed4783-0551-450c-8ae0-a38b716c8a11",
+    "Name": {
+      "tr": "SCREW"
+    },
+    "SearchKey": "SCREW",
+    "IsHeader": false
+  },
+  {
+    "Id": "e0575d37-1222-42af-81f9-d2c194147a8d",
+    "Name": {
+      "tr": "PIN"
+    },
+    "SearchKey": "PIN",
+    "IsHeader": false
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "parameters": {
+    "loadCapacity": "0"
+  },
+  "vendor": "HETTICH",
+  "model": "SAH15",
+  "holes": [
+    {
+      "center": "0.00, -54.00, -14",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "bda51220-dfb3-4ac6-9156-2762dc29a306"
+    },
+    {
+      "center": "0.00, -22.00, -14",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "a6dff378-1336-48f7-bf33-6d685e482e9a"
+    }
+  ],
+  "cuboids": [
+    {
+      "insertionPoint": "-15, 0, -3",
+      "width": "20",
+      "height": "32",
+      "depth": "BPT+1",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "0f83b9d7-9aad-449a-9755-b3f51c6d4e8c"
+    }
+  ]
+}

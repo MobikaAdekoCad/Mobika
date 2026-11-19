@@ -1,0 +1,52 @@
+{
+  "parameters": [
+    {
+      "name": "xMin",
+      "value": 200.0
+    },
+    {
+      "name": "yMin",
+      "value": 200.0
+    },
+    {
+      "name": "a",
+      "value": 30.0
+    },
+    {
+      "name": "b",
+      "value": 30.0
+    },
+    {
+      "name": "c",
+      "value": 30.0
+    },
+    {
+      "name": "y",
+      "value": 30.0
+    },
+    {
+      "name": "z",
+      "value": 5.0
+    },
+    {
+      "name": "d",
+      "value": 0.0
+    },
+    {
+      "name": "extEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "intEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    },
+    {
+      "name": "vToolAngle",
+      "value": 90.0
+    }
+  ]
+}

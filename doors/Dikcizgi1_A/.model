@@ -1,0 +1,7 @@
+[Attributes]
+Form=Dikcizgi1_A
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=DuzKpk_B
+tags=Classic FUGA CNC

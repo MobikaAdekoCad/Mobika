@@ -1,0 +1,103 @@
+{
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "6.5,0,0",
+      "diameter": "15",
+      "depth": "12.5",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "05c90c56-a258-486f-953c-d03eb9decb19",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-8",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "b30cf651-fc8d-40be-bceb-d7d8421955ce",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-8+32",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "50b1ba27-218c-4223-b079-cf5dc1f61e3f",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-8-32",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "d5f50656-2d2a-4d0c-9851-6c8fdf73a02f",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-8+64",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "0fdd9586-1b44-48c6-acb0-768a32a7f365",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-8-64",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "8d0e064c-d06c-4a96-9cee-c6611b605449",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-8+96",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "bf24b56c-be69-4a64-a6b2-4c68251918db",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-8-96",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "b8bbc337-26f3-408d-9258-98d42e8bc6f0",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": [],
+  "parameters": {},
+  "dwgLayers": [
+    {
+      "name": "POCKET_COMBINE_",
+      "insertionPoint": "0,0,0",
+      "depth": "12.5",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "0",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

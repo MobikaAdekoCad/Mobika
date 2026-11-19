@@ -1,0 +1,7 @@
+[Attributes]
+Form=Misia_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+tags=Classic
+Related=Misia_A

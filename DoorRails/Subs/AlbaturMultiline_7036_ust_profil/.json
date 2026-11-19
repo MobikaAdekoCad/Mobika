@@ -1,0 +1,14 @@
+{
+  "parameters": {
+    "loadCapacity": "50.0",
+    "distanceFront": "0",
+    "firstSeatPosition": "0",
+    "secondSeatPosition": "0",
+    "verticalDistanceFromSeats": "42",
+    "horizontalDistanceFromSeats": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "holes": [],
+  "cuboids": []
+}

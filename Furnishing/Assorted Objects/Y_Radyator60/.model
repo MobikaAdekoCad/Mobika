@@ -1,0 +1,11 @@
+{
+    "Type":   "DWGFURNISHING",
+    "Tags":   "Assorted Objects;Y_Radyator60;RADIATOR 60",
+    "Code":   "Y_Radyator60",
+    "Width":   600,
+    "Depth":   100,
+    "Height":   600,
+    "Mode":   0,
+    "RotationOffset":   0,
+    "Elevation":   0
+}

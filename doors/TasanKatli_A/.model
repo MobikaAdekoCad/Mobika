@@ -1,0 +1,7 @@
+[Attributes]
+Form=TasanKatli_A
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=TasanKatli_B
+tags=Classic

@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Smeg;Smeg_KAT600HXE_60cm_celik;Smeg KAT600HXE steel60",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  600,
+    "Height":  862,
+	"CoverWithBacksplash": true
+}
+

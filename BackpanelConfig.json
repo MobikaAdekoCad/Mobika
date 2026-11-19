@@ -1,0 +1,70 @@
+{
+  "backpanelTypes": [
+    {
+      "type": "rabbed",
+      "lastSelection": "Rabbed Default",
+      "sets": [
+        {
+          "name": "Rabbed Default",
+          "settings": [
+            {
+              "offset": "10.0",
+              "thickness": "8.0",
+              "loose": "0.5",
+              "zDist": "18.0",
+              "grooveW": "0.0",
+              "grooveD": "10.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "grooved",
+      "lastSelection": "Grooved Default",
+      "sets": [
+        {
+          "name": "Grooved Default",
+          "settings": [
+            {
+              "offset": "10.0",
+              "thickness": "BPT",
+              "loose": "BPLoss",
+              "zDist": "BPGrooveFinish",
+              "grooveW": "BPT\u002BBPLoss\u002BBPLoss",
+              "grooveD": "BPDep\u002BBPLoss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "battaned",
+      "lastSelection": "Battaned Default",
+      "sets": [
+        {
+          "name": "Battaned Default",
+          "settings": [
+            {
+              "offset": "0.5",
+              "thickness": "8.0",
+              "loose": "0.0",
+              "zDist": "0.0",
+              "grooveW": "0.0",
+              "grooveD": "0.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "defaultSelection": {
+    "type": "grooved",
+    "offset": "10.0",
+    "thickness": "BPT",
+    "loose": "BPLoss",
+    "zDist": "BPGrooveFinish",
+    "grooveW": "BPT\u002BBPLoss\u002BBPLoss",
+    "grooveD": "BPDep\u002BBPLoss"
+  }
+}

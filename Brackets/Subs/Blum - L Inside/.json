@@ -1,0 +1,36 @@
+{
+  "parameters": {
+    "loadCapacity": "0"
+  },
+  "vendor": "BLUM",
+  "model": "48N0510.03",
+  "holes": [
+    {
+      "center": "0.00, -14.00, -33",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "2aace17d-6c57-4e59-a8c2-716e22b2e691"
+    },
+    {
+      "center": "0.00, -46.00, -33",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "b1e5bf22-9435-4c5c-9611-98b6730826a8"
+    }
+  ],
+  "cuboids": [
+    {
+      "insertionPoint": "1, 0, -1",
+      "width": "22",
+      "height": "32",
+      "depth": "BPT+1",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "0e0bfaad-0ea9-4d11-8960-64e68ae3ef51"
+    }
+  ]
+}

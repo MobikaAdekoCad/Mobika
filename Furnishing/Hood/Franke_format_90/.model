@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Hood;Franke_format_90;FRANKE FORMAT 90cm",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  900,
+    "Height":  850,
+	"CoverWithBacksplash": true
+}
+

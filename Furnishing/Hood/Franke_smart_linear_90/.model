@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Hood;Franke_smart_linear_90;FRANKE SMART LINEAR 90cm",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  898,
+    "Height":  900,
+	"CoverWithBacksplash": true
+}
+

@@ -1,0 +1,10 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Appliance;BULSK3_60;Dishwasher3 60cm",
+    "IsCompatibleWithWorktop": true,
+    "RotationOffset":  0,
+    "Mode":  0,
+    "Elevation":  0,
+    "Width":  600
+}
+

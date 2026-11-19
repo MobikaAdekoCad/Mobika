@@ -1,0 +1,32 @@
+{
+  "parameters": [
+    {
+      "name": "offset",
+      "value": 50.0
+    },
+    {
+      "name": "offset2",
+      "value": 30.0
+    },
+	{
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 250.0
+    },
+    {
+      "name": "depth",
+      "value": 3.0
+    },
+    {
+      "name": "distance1",
+      "value": 20.0
+    },
+    {
+      "name": "frameThickness",
+      "value": 6.0
+    }
+  ]
+}

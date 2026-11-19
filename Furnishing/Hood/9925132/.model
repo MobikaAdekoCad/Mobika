@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Hood;9925132;Franke Country Scotland 90",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  900,
+    "Height":  850,
+	"CoverWithBacksplash": true
+}
+

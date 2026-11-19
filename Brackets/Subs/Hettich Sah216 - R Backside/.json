@@ -1,0 +1,50 @@
+{
+  "parameters": {
+    "loadCapacity": "0"
+  },
+  "vendor": "HETTICH",
+  "model": "SAH216",
+  "holes": [
+    {
+      "center": "0, 5.00, -69.00",
+      "diameter": "10",
+      "depth": "13",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "d35ad88c-e85f-44ce-bf3a-9de078d0bcf2"
+    },
+    {
+      "center": "0, 5.00, -101.00",
+      "diameter": "10",
+      "depth": "13",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "6b023821-153d-4ae9-a971-df3183589004"
+    },
+    {
+      "center": "0, 5.00, -133.00",
+      "diameter": "10",
+      "depth": "13",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "0f0461a6-5061-4ca7-b3a7-8c3e25aa4daf"
+    },
+    {
+      "center": "-19.30, 0, -73",
+      "diameter": "15",
+      "depth": "bpt+1",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "493486e6-ad80-4de7-a3a3-0a1a5e4058aa"
+    },
+    {
+      "center": "-19.30, 0.00, -123",
+      "diameter": "15",
+      "depth": "bpt+1",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "401c5697-642c-43bd-a459-fcb9c35171d0"
+    }
+  ],
+  "cuboids": []
+}

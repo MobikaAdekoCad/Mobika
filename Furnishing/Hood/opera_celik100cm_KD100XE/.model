@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Hood;opera_celik100cm_KD100XE;Smeg opera steel100",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  1000,
+    "Height":  1000,
+	"CoverWithBacksplash": true
+}
+

@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Teka;DVT_68660_TBS_WHITE;DVT 68660 TBS 60cm WHITE",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  600,
+    "Height":  900,
+	"CoverWithBacksplash": true
+}
+

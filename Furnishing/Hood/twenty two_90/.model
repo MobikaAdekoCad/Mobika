@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Hood;twenty two_90;TWENTY2 90cm",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  900,
+    "Height":  900,
+	"CoverWithBacksplash": true
+}
+

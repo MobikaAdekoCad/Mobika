@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Smeg;Smeg_KSED95AE_90cm_antrasit;Smeg KSED95AE antrasit90",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  900,
+    "Height":  900,
+	"CoverWithBacksplash": true
+}
+

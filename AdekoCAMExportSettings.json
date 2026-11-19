@@ -1,0 +1,56 @@
+{
+  "useGeneratedNames": false,
+  "includeJson": false,
+  "layers": [
+    {
+      "name": "PANEL_NET",
+      "excluded": false,
+      "isCustom": false
+    },
+    {
+      "name": "PANEL",
+      "excluded": false,
+      "isCustom": false
+    },
+    {
+      "name": "NOTCH",
+      "excluded": false,
+      "isCustom": false
+    },
+    {
+      "name": "NOTCH_EDGE",
+      "excluded": false,
+      "isCustom": false
+    },
+    {
+      "name": "POCKET",
+      "excluded": false,
+      "isCustom": false
+    },
+    {
+      "name": "GROOVE",
+      "excluded": false,
+      "isCustom": false
+    },
+    {
+      "name": "HOLE",
+      "excluded": false,
+      "isCustom": false
+    },
+    {
+      "name": "SCENEHOLE",
+      "excluded": false,
+      "isCustom": false
+    },
+    {
+      "name": "SCENEGROOVE",
+      "excluded": false,
+      "isCustom": false
+    },
+    {
+      "name": "SUBTRACT",
+      "excluded": false,
+      "isCustom": false
+    }
+  ]
+}

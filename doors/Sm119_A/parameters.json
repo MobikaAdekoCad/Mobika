@@ -1,0 +1,11 @@
+{
+  "parameters": [
+    { "name": "minimum", "value": 150.0 },
+    { "name": "a", "value": 30.0 },
+    { "name": "ad", "value": 3.0 },
+    { "name": "b", "value": 100.0 },
+    { "name": "toolDiameter", "value": 8.0 },
+    { "name": "extEdgeVtoolExist", "value": 0.0 },
+    { "name": "edgeCornerRExist", "value": 0.0 }
+  ]
+}

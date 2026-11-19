@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Fridge;DEEPFREZE1;60x86 DeepFreezer",
+    "IsCompatibleWithWorktop": true,
+    "RotationOffset":  0,
+    "Mode":  0,
+    "Elevation":  0,
+    "Width":  600,
+    "Height":  860
+}
+

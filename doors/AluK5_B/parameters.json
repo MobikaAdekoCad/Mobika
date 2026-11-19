@@ -1,0 +1,41 @@
+{
+  "parameters": [
+    {
+      "name": "offset",
+      "value": 22.0
+    },
+	 {
+      "name": "isProfile",
+      "value": 1
+    },
+	{
+      "name": "bottomCode",
+      "svalue": "AluK5_Profile"
+    },
+	{
+      "name": "rightCode",
+      "svalue": "AluK5_Profile"
+    },
+	{
+      "name": "topCode",
+      "svalue": "AluK5_Profile"
+    },
+	{
+      "name": "leftCode",
+      "svalue": "AluK5_Profile"
+    },
+    {
+      "name": "sunkenWidth",
+      "value": 8.0
+    },
+    {
+      "name": "hasGlass",
+      "value": 0.0
+    },
+    {
+      "name": "glassLayer",
+      "value": 0.0,
+      "svalue": "GLASS"
+    }
+  ]
+}

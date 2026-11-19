@@ -1,0 +1,23 @@
+﻿{
+  "vendor": "",
+  "model": "",
+  "applianceType": "",
+  "holes": [
+    {
+      "center": "-1.47, 0, 13.76",
+      "diameter": "2.0",
+      "depth": "5.0",
+      "direction": "1, 0, 0",
+      "enabled": true
+    },
+    {
+      "center": "-1.47, 0, -13.76",
+      "diameter": "2.0",
+      "depth": "5.0",
+      "direction": "1, 0, 0",
+      "enabled": true
+    }
+  ],
+  "cuboids": [],
+  "parameters": {}
+}

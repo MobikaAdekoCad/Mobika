@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Smeg;Smeg_victoria_KT90BE_beyaz90;Smeg victoria white90",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  900,
+    "Height":  1000,
+	"CoverWithBacksplash": true
+}
+

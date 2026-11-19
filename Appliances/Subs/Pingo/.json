@@ -1,0 +1,19 @@
+{
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,0",
+      "diameter": "8",
+      "depth": "25",
+      "direction": "0, 0, 1",
+      "enabled": true,
+      "dataId": "986df730-e6c3-413c-81d5-4073b47dea17"
+    }
+  ],
+  "cuboids": [],
+  "parameters": {},
+  "stretchableX": false,
+  "stretchableY": false,
+  "stretchableZ": false
+}

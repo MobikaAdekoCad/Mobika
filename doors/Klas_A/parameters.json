@@ -1,0 +1,40 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 350.0
+    },
+    {
+      "name": "g",
+      "value": 40.0
+    },
+    {
+      "name": "h",
+      "value": 40.0
+    },
+    {
+      "name": "aV",
+      "value": 90.0
+    },
+    {
+      "name": "cW",
+      "value": 10.0
+    },
+    {
+      "name": "cT",
+      "value": 5.0
+    },
+    {
+      "name": "extEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

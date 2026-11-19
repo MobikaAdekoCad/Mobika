@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Smeg;SMEGKC16POE;Smeg cortina cream60",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  600,
+    "Height":  900,
+	"CoverWithBacksplash": true
+}
+

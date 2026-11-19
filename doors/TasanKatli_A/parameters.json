@@ -1,0 +1,72 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 250.0
+    },
+    {
+      "name": "a",
+      "value": 60.0
+    },
+    {
+      "name": "aa",
+      "value": 30.0
+    },
+    {
+      "name": "t",
+      "value": 2.0
+    },
+    {
+      "name": "c1",
+      "value": 3.0
+    },
+    {
+      "name": "c2",
+      "value": 10.0
+    },
+    {
+      "name": "d1",
+      "value": 8.0
+    },
+    {
+      "name": "d2",
+      "value": 3.0
+    },
+    {
+      "name": "d3",
+      "value": 5.0
+    },
+    {
+      "name": "g",
+      "value": 30.0
+    },
+    {
+      "name": "vToolAngle",
+      "value": 120.0
+    },
+    {
+      "name": "vToolDiameter",
+      "value": 60.0
+    },
+    {
+      "name": "cToolDiameter1",
+      "value": 5.0
+    },
+    {
+      "name": "cToolDiameter2",
+      "value": 30.0
+    },
+    {
+      "name": "cToolDiameter3",
+      "value": 20.0
+    },
+    {
+      "name": "cToolDiameter4",
+      "value": 35.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "parameters": {
+    "loadCapacity": "0"
+  },
+  "vendor": "SAMET",
+  "model": "DASET",
+  "holes": [
+    {
+      "center": "0.00, -21.00, -30",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "a1de9bc9-f8eb-4c65-aca1-f7a008f6e5c2"
+    },
+    {
+      "center": "0.00, -53.40, -30",
+      "diameter": "3",
+      "depth": "2",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "14423c63-c049-4d52-9a02-fbb1ceb2a799"
+    }
+  ],
+  "cuboids": [
+    {
+      "insertionPoint": "-18, 0, -2",
+      "width": "18",
+      "height": "28",
+      "depth": "BPT+1",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "a978094c-41d9-46c5-848b-cbf9b9aca70d"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 240.0
+    },
+    {
+      "name": "a",
+      "value": 50.0
+    },
+    {
+      "name": "aa",
+      "value": 25.0
+    },
+    {
+      "name": "ad",
+      "value": 5.0
+    },
+    {
+      "name": "aV",
+      "value": 120.0
+    },
+    {
+      "name": "h",
+      "value": 10.0
+    },
+    {
+      "name": "cT",
+      "value": 10.0
+    },
+    {
+      "name": "topGrooveExist",
+      "value": 2.0
+    },
+    {
+      "name": "topGrvExtExist",
+      "value": 1.0
+    },
+    {
+      "name": "extEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Hood;linea_KCV80BE2_beyaz80;Smeg linea white80",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  800,
+    "Height":  915,
+	"CoverWithBacksplash": true
+}
+

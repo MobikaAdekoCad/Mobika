@@ -1,0 +1,7 @@
+[Attributes]
+Form=KlsFug_A
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=KlsFug_B
+tags=Classic FUGA

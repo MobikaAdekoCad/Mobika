@@ -1,0 +1,44 @@
+{
+  "parameters": {
+    "fdep": "1",
+    "dep": "11.2",
+    "cekme": "0"
+  },
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,1-fdep",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "CONTOUR_COMBINE_",
+      "insertionPoint": "cekme,0,0",
+      "depth": "dep+fdep",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "FLANGE_",
+      "insertionPoint": "cekme,0,0",
+      "depth": "fdep",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ],
+  "vendor": "MOPARSA",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,-5-fdep",
+      "diameter": "8",
+      "depth": "14",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "f19ec5eb-7d5f-4325-a674-10427d0c37e8",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": []
+}

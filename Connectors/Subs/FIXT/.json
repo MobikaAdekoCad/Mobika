@@ -1,0 +1,42 @@
+{
+  "parameters": {
+    "fdep": "1"
+  },
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,-fdep",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "POCKET_",
+      "insertionPoint": "0,0,0",
+      "depth": "13+fdep",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "FLANGE_",
+      "insertionPoint": "0,0,0",
+      "depth": "fdep",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ],
+  "vendor": "",
+  "model": "MOPARSA",
+  "holes": [
+    {
+      "center": "0,0,-9-fdep",
+      "diameter": "8",
+      "depth": "14",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "d7272da9-bf1c-498a-8325-03aec603752c",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": []
+}

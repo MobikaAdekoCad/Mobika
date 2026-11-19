@@ -1,0 +1,89 @@
+{
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,-4",
+      "diameter": "12",
+      "depth": "14",
+      "direction": "1,0,0",
+      "enabled": true,
+      "dataId": "92dc15d0-f965-474b-affa-76a101270578",
+      "isSideHole": true
+    },
+    {
+      "center": "0,0,-4",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "7b5d45a8-720c-4750-b344-110fa5dc4d49",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-4+32",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "3fe75782-80b5-4e35-8aca-3342b77d29c2",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-4-32",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "56ae362d-1dd9-416a-a6ef-3178cbb34ce3",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-4+64",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "2de441b2-f04b-41e3-9e28-a88ec0a12766",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-4-64",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "2dd3b969-b163-41d3-b6de-2f56b74e5dbc",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-4+96",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "11e96bc9-20da-42fd-aa84-f151653741fd",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-4-96",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "a9df3743-431e-404b-8bb4-3555355afb61",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": [],
+  "parameters": {},
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

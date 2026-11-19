@@ -1,0 +1,72 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 250.0
+    },
+    {
+      "name": "a",
+      "value": 30.0
+    },
+    {
+      "name": "aa",
+      "value": 30.0
+    },
+    {
+      "name": "en",
+      "value": 2.0
+    },
+    {
+      "name": "boy",
+      "value": 3.0
+    },
+    {
+      "name": "vToolAngle",
+      "value": 120.0
+    },
+    {
+      "name": "d",
+      "value": 6.0
+    },
+    {
+      "name": "k",
+      "value": 1.0
+    },
+    {
+      "name": "g",
+      "value": 10.0
+    },
+    {
+      "name": "c",
+      "value": 2.5
+    },
+    {
+      "name": "t",
+      "value": 2.0
+    },
+    {
+      "name": "p",
+      "value": 14.0
+    },
+    {
+      "name": "cToolDiameter",
+      "value": 5.0
+    },
+    {
+      "name": "cToolThick",
+      "value": 30.0
+    },
+    {
+      "name": "glassRearDepth",
+      "value": 8.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

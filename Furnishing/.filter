@@ -1,0 +1,290 @@
+[
+  {
+    "Id": "5b827b69-b09f-4c5c-baa4-03d88bfddfd8",
+    "Name": {
+      "en": "FURNISHING",
+      "tr": "TEFRİŞ"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "883faf97-6607-42ae-bf40-b21a9254615b",
+    "Name": {
+      "en": "Appliance",
+      "tr": "Cihazlar"
+    },
+    "SearchKey": "Appliance",
+    "IsHeader": false
+  },
+  {
+    "Id": "53659e99-4e19-424e-8e39-dbca14c0bb4a",
+    "Name": {
+      "en": "Assorted Objects",
+      "tr": "Muhtelif"
+    },
+    "SearchKey": "Assorted Objects",
+    "IsHeader": false
+  },
+  {
+    "Id": "9e582d35-8c08-4365-9468-66496b0f9211",
+    "Name": {
+      "en": "Carpet and Rug",
+      "tr": "Halı ve Kilim"
+    },
+    "SearchKey": "Carpet and Rug",
+    "IsHeader": false
+  },
+  {
+    "Id": "69f1da23-ff4d-42f0-85db-cbe85b46fc6e",
+    "Name": {
+      "en": "Classic complementary",
+      "tr": "Klasik Tamamlayıcılar"
+    },
+    "SearchKey": "Classic complementary",
+    "IsHeader": false
+  },
+  {
+    "Id": "06059f49-c504-4abe-8f15-a004dc59a8bb",
+    "Name": {
+      "en": "Extras",
+      "tr": "Ekstralar"
+    },
+    "SearchKey": "Extras",
+    "IsHeader": false
+  },
+  {
+    "Id": "25d06109-53c6-40d4-8c43-852420161400",
+    "Name": {
+      "en": "Fridge",
+      "tr": "Buzdolabı"
+    },
+    "SearchKey": "Fridge",
+    "IsHeader": false
+  },
+  {
+    "Id": "5cfcbd8c-2535-476c-b54c-6ed4d9883c1d",
+    "Name": {
+      "en": "Hood",
+      "tr": "Davlumbazlar"
+    },
+    "SearchKey": "Hood",
+    "IsHeader": false
+  },
+  {
+    "Id": "33ae3c0a-0e16-43c5-9c0e-3a7ab67543cb",
+    "Name": {
+      "en": "Kitchen",
+      "tr": "Mutfak"
+    },
+    "SearchKey": "Kitchen",
+    "IsHeader": false
+  },
+  {
+    "Id": "5709b916-3920-4b18-aa79-916879ca3578",
+    "Name": {
+      "en": "Lights",
+      "tr": "Işıklandırma"
+    },
+    "SearchKey": "Lights",
+    "IsHeader": false
+  },
+  {
+    "Id": "c4156c2b-d7b6-47bf-8d71-329a1871f93a",
+    "Name": {
+      "en": "Mirror",
+      "tr": "Ayna"
+    },
+    "SearchKey": "Mirror",
+    "IsHeader": false
+  },
+  {
+    "Id": "a270eb81-46d5-4a0e-aad3-bd469bce7486",
+    "Name": {
+      "en": "Office Furniture",
+      "tr": "Ofis Mobilyaları"
+    },
+    "SearchKey": "Office Furniture",
+    "IsHeader": false
+  },
+  {
+    "Id": "6cdbbb26-dabb-4ebd-83b0-be9cf35c81a9",
+    "Name": {
+      "en": "Oven",
+      "tr": "Fırın"
+    },
+    "SearchKey": "Oven",
+    "IsHeader": false
+  },
+  {
+    "Id": "3b386d75-7ccd-43e7-9ee8-a1f2b3c695e5",
+    "Name": {
+      "en": "RailHolders",
+      "tr": "Raylı Tutucular"
+    },
+    "SearchKey": "RailHolders",
+    "IsHeader": false
+  },
+  {
+    "Id": "0591b327-975f-43b6-b668-347027b1c79e",
+    "Name": {
+      "en": "Kitchen Sink",
+      "tr": "Eviye"
+    },
+    "SearchKey": "Kitchen Sink",
+    "IsHeader": false
+  },
+  {
+    "Id": "ec000639-e4ef-4af4-a698-ff1a37715252",
+    "Name": {
+      "en": "Kitchen Faucets",
+      "tr": "Eviye Batarya"
+    },
+    "SearchKey": "Sink Faucets",
+    "IsHeader": false
+  },
+  {
+    "Id": "8a213d02-52c4-4d2d-9e2f-2ae07c8107e7",
+    "Name": {
+      "en": "Smeg",
+      "tr": "Smeg"
+    },
+    "SearchKey": "Smeg",
+    "IsHeader": false
+  },
+  {
+    "Id": "4a7a4c28-fe66-4513-bbfd-d354b4bbd21f",
+    "Name": {
+      "en": "Sofas and Coffee tables",
+      "tr": "Koltuk ve Kafe Masaları"
+    },
+    "SearchKey": "Sofas and Coffee tables",
+    "IsHeader": false
+  },
+  {
+    "Id": "d7fb60f8-c8ad-45fc-80eb-a7eb053e8d84",
+    "Name": {
+      "en": "Tables and Chairs",
+      "tr": "Masa ve Sandalyeler"
+    },
+    "SearchKey": "Tables and Chairs",
+    "IsHeader": false
+  },
+  {
+    "Id": "c3a1c254-f6ac-4572-8975-40eb6715caf8",
+    "Name": {
+      "en": "Teka",
+      "tr": "Teka"
+    },
+    "SearchKey": "Teka",
+    "IsHeader": false
+  },
+  {
+    "Id": "ad8462fb-778b-45bf-8bd8-4e8d79657f05",
+    "Name": {
+      "en": "TV and Wall Unit",
+      "tr": "TV ve Duvar Ünitesi"
+    },
+    "SearchKey": "TV and Wall Unit",
+    "IsHeader": false
+  },
+  {
+    "Id": "afba0cb6-28fb-47a7-b950-4b14004b987d",
+    "Name": {
+      "en": "Wall Accessories",
+      "tr": "Duvar Aksesuarları"
+    },
+    "SearchKey": "Wall Accessories",
+    "IsHeader": false
+  },
+  {
+    "Id": "d5e6545d-6001-48e4-954e-f90d59eaafea",
+    "Name": {
+      "en": "Wardrobe",
+      "tr": "Raydolap Aksesuarları"
+    },
+    "SearchKey": "Wardrobe",
+    "IsHeader": false
+  },
+  {
+    "Id": "bb4edc67-f56c-4835-9502-8f9b3a778043",
+    "Name": {
+      "en": "BATHROOM",
+      "tr": "BANYO"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "e4813e60-52d7-4e6f-8bd5-b1d8c0dfc39a",
+    "Name": {
+      "en": "Bathroom Accessories",
+      "tr": "Banyo Aksesuarları"
+    },
+    "SearchKey": "Bathroom Accessories",
+    "IsHeader": false
+  },
+  {
+    "Id": "0dc13224-ee1c-4195-b9eb-2b324fe66ae3",
+    "Name": {
+      "en": "Bathroom Bathtubs",
+      "tr": "Küvetler"
+    },
+    "SearchKey": "Bathroom Bathtubs",
+    "IsHeader": false
+  },
+  {
+    "Id": "0a90309c-2fc1-4729-92e9-e3e7192a5cbb",
+    "Name": {
+      "en": "Bathroom Cabins",
+      "tr": "Duşakabinler"
+    },
+    "SearchKey": "Bathroom Cabins",
+    "IsHeader": false
+  },
+  {
+    "Id": "706e17ee-08cb-45c9-ad9f-9c6e5966eacc",
+    "Name": {
+      "en": "Bathroom Closets",
+      "tr": "Klozetler"
+    },
+    "SearchKey": "Bathroom Closets",
+    "IsHeader": false
+  },
+  {
+    "Id": "1d998a18-7844-4d65-9d85-f5f174bdc979",
+    "Name": {
+      "en": "Shower Systems",
+      "tr": "Duş Bataryaları"
+    },
+    "SearchKey": "Bathroom Faucets and Shower Systems",
+    "IsHeader": false
+  },
+  {
+    "Id": "6e60e071-0bdf-489c-97b2-ca648c99fcbc",
+    "Name": {
+      "en": "Bathroom Installation Tools",
+      "tr": "Banyo Kurulum Gereçleri"
+    },
+    "SearchKey": "Bathroom Installation Tools",
+    "IsHeader": false
+  },
+  {
+    "Id": "56a1b819-53fe-49e9-b90a-53913041ce23",
+    "Name": {
+      "en": "Bathroom Faucets",
+      "tr": "Lavabo Bataryaları"
+    },
+    "SearchKey": "Bathroom Faucets",
+    "IsHeader": false
+  },
+  {
+    "Id": "7d7a89f6-a312-44cd-8afb-2417fff3a2d6",
+    "Name": {
+      "en": "Bathroom Sinks",
+      "tr": "Lavabolar"
+    },
+    "SearchKey": "Bathroom Sinks",
+    "IsHeader": false
+  }
+]

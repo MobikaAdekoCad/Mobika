@@ -1,0 +1,7 @@
+[Attributes]
+Form=Cizgili_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=Cizgili_A
+tags=Classic

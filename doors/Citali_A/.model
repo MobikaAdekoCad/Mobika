@@ -1,0 +1,7 @@
+[Attributes]
+Form=Citali_A
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=AluK1_B,AluK2_B,AluK3_B,AluK4_B,AluK5_B
+tags=Classic CNC

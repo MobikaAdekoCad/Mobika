@@ -1,0 +1,12 @@
+{
+  "parameters": [
+    {
+      "name": "offset",
+      "value": 50.0
+    },
+    {
+      "name": "lineWidth",
+      "value": 6.0
+    }
+  ]
+}

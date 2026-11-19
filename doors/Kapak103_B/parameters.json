@@ -1,0 +1,56 @@
+{
+  "parameters": [
+    {
+      "name": "g",
+      "value": 70.0
+    },
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 250.0
+    },
+    {
+      "name": "formTool",
+      "value": 0.0
+    },
+    {
+      "name": "aV",
+      "value": 90.0
+    },
+    {
+      "name": "ad",
+      "value": 7.0
+    },
+    {
+      "name": "cW",
+      "value": 10.0
+    },
+    {
+      "name": "cT",
+      "value": 5.0
+    },
+    {
+      "name": "windowDepthFront",
+      "value": 14.0
+    },
+    {
+      "name": "windowDepthBack",
+      "value": 6.0
+    },
+    {
+      "name": "extGrooveExist",
+      "value": 2.5
+    },
+    {
+      "name": "extEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

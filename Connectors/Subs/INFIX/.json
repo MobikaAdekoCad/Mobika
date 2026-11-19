@@ -1,0 +1,37 @@
+{
+  "parameters": {
+    "dep": "14.3"
+  },
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "POCKET_",
+      "insertionPoint": "0,0,0",
+      "depth": "dep",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ],
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,-9",
+      "diameter": "8",
+      "depth": "12",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "0eba64fa-0077-4a4c-a882-de4f89d4a8b8",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": [],
+  "lightAreas": [],
+  "customData": {}
+}

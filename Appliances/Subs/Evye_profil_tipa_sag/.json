@@ -1,0 +1,26 @@
+{
+  "vendor": "",
+  "model": "",
+  "applianceType": "",
+  "used": 2,
+  "holes": [
+    {
+      "center": "0,15.5,-9",
+      "diameter": "8",
+      "depth": "13",
+      "direction": "1,0,0",
+      "enabled": true,
+      "dataId": "cefa566b-d228-49ee-ab58-4042be1656d6"
+    },
+    {
+      "center": "0,39,-9",
+      "diameter": "markerdia",
+      "depth": "markerdep",
+      "direction": "1,0,0",
+      "enabled": true,
+      "dataId": "0e206aa5-c0e7-4358-99f3-8b351435d11a"
+    }
+  ],
+  "cuboids": [],
+  "parameters": {}
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "Id": "73d367ea-dd03-463e-a928-62968f5ce286",
+    "Name": {
+      "en": "STANDARD DOOR",
+      "tr": "STANDART KAPAK"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "e3cf75e9-5c8c-449a-97de-bd01f2530ad0",
+    "Name": {
+      "en": "PLAIN",
+      "tr": "DUZ"
+    },
+    "SearchKey": "PLAIN",
+    "IsHeader": false
+  },
+  {
+    "Id": "e95b5e28-2ae2-48de-9165-cc3afb7beb0f",
+    "Name": {
+      "en": "FUGA GROOVE",
+      "tr": "FUGA KANAL"
+    },
+    "SearchKey": "FUGA",
+    "IsHeader": false
+  },
+  {
+    "Id": "ac13e8d9-32c2-4d64-b617-899bb191a1fb",
+    "Name": {
+      "en": "CLASSIC",
+      "tr": "KLASIK"
+    },
+    "SearchKey": "CLASSIC",
+    "IsHeader": false
+  },
+  {
+    "Id": "794031e7-888d-4663-a14d-8cf4cf66efc8",
+    "Name": {
+      "en": "TRUETYPE PARTCAM MODEL",
+      "tr": "TRUTYPE PARTCAM MODEL"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "9d706dc3-8a3d-4969-beab-5164adac86ec",
+    "Name": {
+      "en": "GROOVE",
+      "tr": "KANAL"
+    },
+    "SearchKey": "GROOVE",
+    "IsHeader": false
+  },
+  {
+    "Id": "fbc219d0-7b63-4e41-8e82-a640834599ad",
+    "Name": {
+      "en": "SUNKEN",
+      "tr": "SUNKEN"
+    },
+    "SearchKey": "SUNKEN",
+    "IsHeader": false
+  },
+  {
+    "Id": "91d01db3-4b62-4adc-86d7-84f27aa43b19",
+    "Name": {
+      "en": "ADEKOCAM MODEL",
+      "tr": "ADEKOCAM MODEL"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "77fee410-fc56-4f14-9c5e-d46170604184",
+    "Name": {
+      "en": "CNC",
+      "tr": "CNC"
+    },
+    "SearchKey": "CNC",
+    "IsHeader": false
+  }
+]

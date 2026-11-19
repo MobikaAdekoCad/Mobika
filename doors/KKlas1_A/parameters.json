@@ -1,0 +1,48 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 350.0
+    },
+    {
+      "name": "a",
+      "value": 50.0
+    },
+    {
+      "name": "aa",
+      "value": 30.0
+    },
+    {
+      "name": "b",
+      "value": 15.0
+    },
+    {
+      "name": "h",
+      "value": 25.0
+    },
+    {
+      "name": "ad",
+      "value": 4.0
+    },
+    {
+      "name": "cW",
+      "value": 20.0
+    },
+    {
+      "name": "cT",
+      "value": 6.0
+    },
+    {
+      "name": "extGrooveExist",
+      "value": 1.5
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

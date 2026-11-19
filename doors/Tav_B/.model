@@ -1,0 +1,7 @@
+[Attributes]
+Form=Tav_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=Tav_A
+tags=Classic

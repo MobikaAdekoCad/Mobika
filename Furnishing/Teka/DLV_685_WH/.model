@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Teka;DLV_685_WH;DLV 685 WH 60cm WHITE",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  600,
+    "Height":  900,
+	"CoverWithBacksplash": true
+}
+

@@ -1,0 +1,80 @@
+{
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,5",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "4c5bbc89-7129-4c2d-badc-4ea66806bfb1",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,5+32",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "4fb7ada4-c674-4fe7-a19a-4aba8bdb97d4",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,5-32",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "198d1cdf-3039-4015-a62f-0b093d2b15b7",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,5+64",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "e61fd847-712f-41cf-9288-086ef65e3730",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,5-64",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "ac994660-623c-499c-a253-a17652e21f2d",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,5+96",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "407b3299-9c69-441c-9624-5ad3914515fb",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,5-96",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "bf835f62-9c50-4aab-9c73-2df062ccf944",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": [],
+  "parameters": {},
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

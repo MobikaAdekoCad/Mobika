@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Hood;Franke_trendline_70cm;FRANKE TRENDLINE 70cm",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  698,
+    "Height":  900,
+	"CoverWithBacksplash": true
+}
+

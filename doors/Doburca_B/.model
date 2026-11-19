@@ -1,0 +1,7 @@
+[Attributes]
+Form=Doburca_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=Doburca_A
+tags=Classic

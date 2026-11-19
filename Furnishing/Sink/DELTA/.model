@@ -1,0 +1,7 @@
+﻿{
+    "Type":  "SINK",
+    "Tags":  "Kitchen Sink;DELTA",
+    "CanFlip":  true,
+    "isCorner":  true,
+    "Supplier":  "DELTA Supplier"
+}

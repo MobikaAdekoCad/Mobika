@@ -1,0 +1,7 @@
+[Attributes]
+Form=Kapak101_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=Kapak101_A,Marcdik_A,MarcYatay_A
+tags=Classic

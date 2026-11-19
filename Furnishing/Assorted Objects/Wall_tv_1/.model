@@ -1,0 +1,11 @@
+{
+    "Type":   "DWGFURNISHING",
+    "Tags":   "Assorted Objects;Wall_tv_1;WALL TV",
+    "Code":   "Wall_tv_1",
+    "Width":   1400,
+    "Depth":   100,
+    "Height":   810,
+    "Mode":   0,
+    "RotationOffset":   0,
+    "Elevation":   600
+}

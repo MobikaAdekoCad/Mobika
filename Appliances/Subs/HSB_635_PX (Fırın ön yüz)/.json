@@ -1,0 +1,17 @@
+{
+  "vendor": "",
+  "model": "",
+  "applianceType": "commercial",
+  "holes": [
+    {
+      "center": "0,0,0",
+      "diameter": "1.0",
+      "depth": "1.0",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "08aa76db-d2f6-4a81-8dcb-adca6e3229e0"
+    }
+  ],
+  "parameters": {},
+  "cuboids": []
+}

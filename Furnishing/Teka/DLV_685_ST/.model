@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Teka;DLV_685_ST;DLV 685 ST 60cm GREY",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  600,
+    "Height":  900,
+	"CoverWithBacksplash": true
+}
+

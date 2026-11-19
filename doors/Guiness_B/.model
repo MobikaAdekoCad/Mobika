@@ -1,0 +1,7 @@
+[Attributes]
+Form=Guiness_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=Guiness_A
+tags=Classic

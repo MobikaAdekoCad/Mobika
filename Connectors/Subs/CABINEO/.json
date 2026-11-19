@@ -1,0 +1,69 @@
+{
+  "parameters": {
+    "fdep": "0.8"
+  },
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,-fdep",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "POCKET_",
+      "insertionPoint": "0,0,0",
+      "depth": "12.2+fdep",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "FLANGE_",
+      "insertionPoint": "0,0,0",
+      "depth": "fdep",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ],
+  "vendor": "LAMELLO",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,-5-fdep",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "d6bc4747-37e5-4d9b-8d4a-bed2c9759858",
+      "isSideHole": false
+    },
+    {
+      "center": "26,0,0",
+      "diameter": "15",
+      "depth": "12.2+fdep",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "72beebe0-caac-47d7-9851-712d1e7f3680",
+      "isSideHole": false
+    },
+    {
+      "center": "14.8,0,0",
+      "diameter": "15",
+      "depth": "12.2+fdep",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "2c5923b9-e344-408b-ab46-5bbed1ca0392",
+      "isSideHole": false
+    },
+    {
+      "center": "3.6,0,0",
+      "diameter": "15",
+      "depth": "12.2+fdep",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "7db0e90f-d42d-4947-826a-b7b9e891b083",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": []
+}

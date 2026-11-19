@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Teka;DLV_985_ST;DLV 985 ST 90cm GREY",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  900,
+    "Height":  900,
+	"CoverWithBacksplash": true
+}
+

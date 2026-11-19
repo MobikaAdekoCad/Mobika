@@ -1,0 +1,35 @@
+{
+  "vendor": "MESAN",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,3",
+      "diameter": "25",
+      "depth": "12",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "45f6b0b6-070a-4e44-ae7c-ee10d6761310",
+      "isSideHole": false
+    },
+    {
+      "center": "0,0,-5",
+      "diameter": "5",
+      "depth": "27",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "d589f75b-9e37-4d8b-948f-c7e96a5cb6f0",
+      "isSideHole": true
+    }
+  ],
+  "cuboids": [],
+  "parameters": {},
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

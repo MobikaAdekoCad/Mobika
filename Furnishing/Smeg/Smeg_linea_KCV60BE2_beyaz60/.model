@@ -1,0 +1,11 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Smeg;Smeg_linea_KCV60BE2_beyaz60;Smeg linea white60",
+    "RotationOffset":  0,
+    "Mode":  1,
+    "Elevation":  0,
+    "Width":  600,
+    "Height":  915,
+	"CoverWithBacksplash": true
+}
+

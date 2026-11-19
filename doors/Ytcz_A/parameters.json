@@ -1,0 +1,48 @@
+{
+  "parameters": [
+    {
+      "name": "xMin",
+      "value": 140.0
+    },
+    {
+      "name": "yMin",
+      "value": 140.0
+    },
+    {
+      "name": "a",
+      "value": -5.0
+    },
+    {
+      "name": "toolDiameter",
+      "value": 16.0
+    },
+    {
+      "name": "ad",
+      "value": 5.0
+    },
+    {
+      "name": "gaps",
+      "value": 60.0
+    },
+    {
+      "name": "extEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeChamferExist",
+      "value": 0.0
+    },
+    {
+      "name": "vToolAngle",
+      "value": 90.0
+    },
+    {
+      "name": "tipWidth",
+      "value": 16.0
+    }
+  ]
+}

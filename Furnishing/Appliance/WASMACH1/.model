@@ -1,0 +1,10 @@
+{
+    "Type":  "STANDARTFURNISHING",
+    "Tags":  "Appliance;WASMACH1;Washing Machine1",
+    "IsCompatibleWithWorktop": true,
+    "RotationOffset":  0,
+    "Mode":  0,
+    "Elevation":  0,
+    "Width":  600
+}
+

@@ -1,0 +1,44 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 250.0
+    },
+    {
+      "name": "a",
+      "value": 70.0
+    },
+    {
+      "name": "aa",
+      "value": 30.0
+    },
+    {
+      "name": "ad",
+      "value": 8.0
+    },
+    {
+      "name": "spacing",
+      "value": 70.0
+    },
+    {
+      "name": "cT",
+      "value": 5.0
+    },
+    {
+      "name": "cW",
+      "value": 10.0
+    },
+    {
+      "name": "extEdgeVtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

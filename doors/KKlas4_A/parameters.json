@@ -1,0 +1,56 @@
+{
+  "parameters": [
+    {
+      "name": "minimum",
+      "value": 150.0
+    },
+    {
+      "name": "limit",
+      "value": 350.0
+    },
+    {
+      "name": "a",
+      "value": 50.0
+    },
+    {
+      "name": "aa",
+      "value": 20.0
+    },
+    {
+      "name": "b",
+      "value": 10.0
+    },
+    {
+      "name": "d",
+      "value": 10.0
+    },
+    {
+      "name": "ad",
+      "value": 6.0
+    },
+    {
+      "name": "aV",
+      "value": 120.0
+    },
+    {
+      "name": "cT",
+      "value": 6.0
+    },
+    {
+      "name": "extEdgeRtoolExist",
+      "value": 0.0
+    },
+    {
+      "name": "extGrooveExist",
+      "value": 3.0
+    },
+    {
+      "name": "intGrooveExist",
+      "value": 2.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    }
+  ]
+}

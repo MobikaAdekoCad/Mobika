@@ -1,0 +1,7 @@
+[Attributes]
+Form=KemerDc_B
+UpReverse=0
+SelfHandle=0
+EdgeBands=EB DOORS_01,EB DOORS_01,EB DOORS_01,EB DOORS_01
+Related=KemerDc_A
+tags=Classic

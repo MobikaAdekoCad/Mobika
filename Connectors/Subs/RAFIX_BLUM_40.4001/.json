@@ -1,0 +1,42 @@
+{
+  "vendor": "BLUM",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,-6",
+      "diameter": "5",
+      "depth": "14",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "ef018551-05d6-4714-b173-ec3cf5b1ce65",
+      "isSideHole": false
+    },
+    {
+      "center": "11,0,0",
+      "diameter": "28",
+      "depth": "12",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "b820749a-781d-40be-8af6-68b6a3a86144",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": [],
+  "parameters": {},
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "POCKET_COMBINE_",
+      "insertionPoint": "0,0,0",
+      "depth": "12",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

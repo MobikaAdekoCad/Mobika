@@ -1,0 +1,69 @@
+{
+  "vendor": "MESAN",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,0,-8-fdep",
+      "diameter": "8",
+      "depth": "13.5+fdep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "4a1c31a1-4aae-4301-b77e-66ae86abb895",
+      "isSideHole": false
+    },
+    {
+      "center": "6,0,0",
+      "diameter": "18",
+      "depth": "13.5+fdep",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "6fbda309-5af6-4de9-99c2-42ee5006c1ec",
+      "isSideHole": false
+    },
+    {
+      "center": "20,0,0",
+      "diameter": "18",
+      "depth": "13.5+fdep",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "9572b380-2c05-4d31-99d0-c83c532a5cb0",
+      "isSideHole": false
+    },
+    {
+      "center": "34,0,0",
+      "diameter": "18",
+      "depth": "13.5+fdep",
+      "direction": "0, 0, -1",
+      "enabled": true,
+      "dataId": "2793bcf1-74cc-4a64-a008-5fd182c66dc3",
+      "isSideHole": false
+    }
+  ],
+  "cuboids": [],
+  "parameters": {
+    "fdep": "1"
+  },
+  "dwgLayers": [
+    {
+      "name": "MODEL",
+      "insertionPoint": "0,0,1-fdep",
+      "depth": "0",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "POCKET_COMBINE_",
+      "insertionPoint": "0,0,0",
+      "depth": "13+fdep",
+      "enabled": true,
+      "isSideHole": false
+    },
+    {
+      "name": "CONTOUR_FLANGE_",
+      "insertionPoint": "0,0,0",
+      "depth": "fdep",
+      "enabled": true,
+      "isSideHole": false
+    }
+  ]
+}

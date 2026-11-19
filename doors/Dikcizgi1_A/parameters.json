@@ -1,0 +1,40 @@
+{
+  "parameters": [
+    {
+      "name": "xMin",
+      "value": 140.0
+    },
+    {
+      "name": "yMin",
+      "value": 140.0
+    },
+    {
+      "name": "a",
+      "value": -5.0
+    },
+    {
+      "name": "toolDiameter",
+      "value": 15.0
+    },
+    {
+      "name": "ad",
+      "value": 3.0
+    },
+    {
+      "name": "gaps",
+      "value": 30.0
+    },
+    {
+      "name": "edgeCornerRExist",
+      "value": 0.0
+    },
+    {
+      "name": "edgeChmfExist",
+      "value": 0.0
+    },
+    {
+      "name": "tipWidth",
+      "value": 15.0
+    }
+  ]
+}
