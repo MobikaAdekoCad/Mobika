@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "HETTICH_ROBOT_165_OVERLAY_BOSS_SOFTCLOSE",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "a29a2602-63e1-4e6a-8707-33dd5694bac2",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "HETTICH_MP_ROF",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "3e8774d6-dde3-47c8-8f29-d2723a26faf3",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "HETTICH_MP_D_ROF",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "78d8b5b9-24ae-49fb-b925-5fc99e572d02",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

@@ -1,0 +1,351 @@
+[
+  {
+    "Id": "dfa71d5b-f61f-457e-8980-09455a50a141",
+    "Name": {
+      "en": "Blum",
+      "tr": "Blum"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "b5a20c8a-3017-40e0-91b8-492026eb0664",
+    "Name": {
+      "en": "Blum Overlay",
+      "tr": "Blum Binme"
+    },
+    "SearchKey": "BLUM OVERLAY",
+    "IsHeader": false
+  },
+  {
+    "Id": "256c1af5-d57e-42b9-b917-1fe41b307d64",
+    "Name": {
+      "en": "Blum Inset",
+      "tr": "Blum İçerlek"
+    },
+    "SearchKey": "BLUM INSET",
+    "IsHeader": false
+  },
+  {
+    "Id": "79de800b-b870-4fb7-a1af-f931cf8b8989",
+    "Name": {
+      "en": "Blum Shared",
+      "tr": "Blum Yarı Bini"
+    },
+    "SearchKey": "BLUM SHARED",
+    "IsHeader": false
+  },
+  {
+    "Id": "ad449ab5-8df2-4848-bd41-ccad2233e3af",
+    "Name": {
+      "en": "Blum 45",
+      "tr": "Blum 45 Derece"
+    },
+    "SearchKey": "BLUM 45",
+    "IsHeader": false
+  },
+  {
+    "Id": "c360ff13-0b76-41cb-91b7-6180a84d72ff",
+    "Name": {
+      "en": "Blum 155",
+      "tr": "Blum 155 Derece"
+    },
+    "SearchKey": "BLUM 155",
+    "IsHeader": false
+  },
+  {
+    "Id": "72dedae2-8eb0-45f6-a210-8263d7b596d0",
+    "Name": {
+      "en": "Blum 125",
+      "tr": "Blum 125 Derece"
+    },
+    "SearchKey": "BLUM 125",
+    "IsHeader": false
+  },
+  {
+    "Id": "5acad8c6-6722-4662-9eeb-b18ea3fd66ae",
+    "Name": {
+      "en": "Blum Blind",
+      "tr": "Blum Kör"
+    },
+    "SearchKey": "BLUM BLIND",
+    "IsHeader": false
+  },
+  {
+    "Id": "963a0915-6dc0-4b41-9e90-8e14eff3a390",
+    "Name": {
+      "en": "Blum Bifold Door",
+      "tr": "Blum Katlanır Kapak"
+    },
+    "SearchKey": "BLUM BIFOLD",
+    "IsHeader": false
+  },
+  {
+    "Id": "89de6b5c-f40d-4304-a0d3-be2ed3bd8442",
+    "Name": {
+      "en": "Blum LiftUp",
+      "tr": "Blum Kalkar Kapak"
+    },
+    "SearchKey": "BLUM AVENTOS",
+    "IsHeader": false
+  },
+  {
+    "Id": "854b0541-2db6-4361-9a77-6dafe59b5c6d",
+    "Name": {
+      "en": "Samet",
+      "tr": "Samet"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "ce06d2fb-6b4c-472f-8660-322ed064b207",
+    "Name": {
+      "en": "Samet Overlay",
+      "tr": "Samet Binme"
+    },
+    "SearchKey": "SAMET_OVERLAY",
+    "IsHeader": false
+  },
+  {
+    "Id": "268ac079-64b2-4c7a-acb2-8a4c6811bf78",
+    "Name": {
+      "en": "Samet Inset",
+      "tr": "Samet İçerlek"
+    },
+    "SearchKey": "SAMET_INSET",
+    "IsHeader": false
+  },
+  {
+    "Id": "67ff9e7e-200c-4085-b817-0d587ef68662",
+    "Name": {
+      "en": "Samet Shared",
+      "tr": "Samet Yarı Bini"
+    },
+    "SearchKey": "SAMET_SHARED",
+    "IsHeader": false
+  },
+  {
+    "Id": "ad449ab5-8df2-4848-bd41-ccad2233e312",
+    "Name": {
+      "en": "Samet 45",
+      "tr": "Samet 45 Derece"
+    },
+    "SearchKey": "SAMET 45",
+    "IsHeader": false
+  },
+  {
+    "Id": "c360ff13-0b76-41cb-91b7-6180a84d7212",
+    "Name": {
+      "en": "Samet 165",
+      "tr": "Samet 165 Derece"
+    },
+    "SearchKey": "SAMET 165",
+    "IsHeader": false
+  },
+  {
+    "Id": "5acad8c6-6722-4662-9eeb-b18ea3fd6612",
+    "Name": {
+      "en": "Samet Blind",
+      "tr": "Samet Kör"
+    },
+    "SearchKey": "SAMET 90",
+    "IsHeader": false
+  },
+  {
+    "Id": "963a0915-6dc0-4b41-9e90-8e14eff3a312",
+    "Name": {
+      "en": "Samet Bifold Door",
+      "tr": "Samet Katlanır Kapak"
+    },
+    "SearchKey": "SAMET BIFOLD",
+    "IsHeader": false
+  },
+  {
+    "Id": "89de6b5c-f40d-4304-a0d3-be2ed3bd8412",
+    "Name": {
+      "en": "Samet LiftUp",
+      "tr": "Samet Kalkar Kapak"
+    },
+    "SearchKey": "SAMET_LIFTUP",
+    "IsHeader": false
+  },
+  {
+    "Id": "75c146a7-1cc4-4281-b859-5b0a0d5d5437",
+    "Name": {
+      "tr": "Hettich",
+      "en": "Hettich"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "43ab502b-2774-4b7b-b1f4-2df5298278b1",
+    "Name": {
+      "en": "Hettich Overlay",
+      "tr": "Hettich Binme"
+    },
+    "SearchKey": "HETTICH OVERLAY",
+    "IsHeader": false
+  },
+  {
+    "Id": "699aaf42-8583-4db3-be40-8be3933eefac",
+    "Name": {
+      "en": "Hettich Inset",
+      "tr": "Hettich İçerlek"
+    },
+    "SearchKey": "HETTICH INSET",
+    "IsHeader": false
+  },
+  {
+    "Id": "caeda3fe-aeec-4804-8a16-5c4d667a51e8",
+    "Name": {
+      "en": "Hettich Shared",
+      "tr": "Hettich Yarı Bini"
+    },
+    "SearchKey": "HETTICH SHARED",
+    "IsHeader": false
+  },
+  {
+    "Id": "1c5609de-7f30-4f96-a992-268d837c1604",
+    "Name": {
+      "en": "Hettich 45",
+      "tr": "Hettich 45 Derece"
+    },
+    "SearchKey": "HETTICH 45",
+    "IsHeader": false
+  },
+  {
+    "Id": "6b7f63de-8ddf-4ef8-a1b2-e515ee8bcb73",
+    "Name": {
+      "en": "Hettich 165",
+      "tr": "Hettich 155 Derece"
+    },
+    "SearchKey": "HETTICH 165",
+    "IsHeader": false
+  },
+  {
+    "Id": "1c5dbbbc-0d90-4dbd-a9c6-6cbca965156c",
+    "Name": {
+      "en": "Hettich Blind",
+      "tr": "Hettich Kör"
+    },
+    "SearchKey": "HETTICH_BLIND",
+    "IsHeader": false
+  },
+  {
+    "Id": "14c2ce2a-502a-48be-9d76-4071348d509a",
+    "Name": {
+      "tr": "AD_HINGE",
+      "en": "AD_Hinge"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "08d55d7d-3862-4be5-acdb-f38a83202ae7",
+    "Name": {
+      "tr": "AD_HINGE Overlay",
+      "en": "AD_HINGE Overlay"
+    },
+    "SearchKey": "AD_HINGE Overlay",
+    "IsHeader": false
+  },
+  {
+    "Id": "0a5b457e-368c-4641-8b47-f7767c55d736",
+    "Name": {
+      "en": "AD_HINGE Inset"
+    },
+    "SearchKey": "AD_HINGE Inset",
+    "IsHeader": false
+  },
+  {
+    "Id": "a4dc74fe-8188-42af-b628-21e5fb9cc2ce",
+    "Name": {
+      "en": "AD_HINGE Shared"
+    },
+    "SearchKey": "AD_HINGE Shared",
+    "IsHeader": false
+  },
+  {
+    "Id": "98b6c5a8-5601-40af-aa07-c8b669bbe438",
+    "Name": {
+      "en": "AD_HINGE Blind",
+      "tr": "AD_HINGE Blind"
+    },
+    "SearchKey": "AD_HINGE BLIND",
+    "IsHeader": false
+  },
+  {
+    "Id": "e6b9630d-c44b-46aa-9a75-0ed7ce78815a",
+    "Name": {
+      "en": "AD_HINGE BiFold",
+      "tr": "AD_HINGE BiFold"
+    },
+    "SearchKey": "AD_HINGE BIFOLD",
+    "IsHeader": false
+  },
+  {
+    "Id": "a9287bd2-3103-4492-9e12-8c774e3be995",
+    "Name": {
+      "en": "AD_HINGE Liftup",
+      "tr": "AD_HINGE Liftup"
+    },
+    "SearchKey": "AD_HINGE LIFTUP",
+    "IsHeader": false
+  },
+  {
+    "Id": "5bf077ed-990b-493d-9868-586666fd02a5",
+    "Name": {
+      "en": "AD_Reverse_Hinge",
+      "tr": "AD_Reverse_Hinge"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "4f9f5ec6-8f15-48b6-9bd4-cbf725afe51b",
+    "Name": {
+      "en": "AD_Reverse_HINGE Overlay",
+      "tr": "AD_Reverse_HINGE Overlay"
+    },
+    "SearchKey": "AD_R_HINGE_OVERLAY",
+    "IsHeader": false
+  },
+  {
+    "Id": "87c97665-8f4c-49af-abbc-0b2ede4ea863",
+    "Name": {
+      "en": "AD_Reverse_HINGE Inset",
+      "tr": "AD_Reverse_HINGE Inset"
+    },
+    "SearchKey": "AD_R_HINGE INSET",
+    "IsHeader": false
+  },
+  {
+    "Id": "ec6e5084-850f-431d-87a5-fa81601c46f6",
+    "Name": {
+      "en": "AD_Reverse_HINGE Shared",
+      "tr": "AD_Reverse_HINGE_Shared"
+    },
+    "SearchKey": "AD_R_HINGE_SHARED",
+    "IsHeader": false
+  },
+  {
+    "Id": "560a78bb-809d-41a0-a66b-1fb58c6adcf1",
+    "Name": {
+      "en": "AD_Reverse_HINGE Blind",
+      "tr": "AD_Reverse_HINGE Blind"
+    },
+    "SearchKey": "AD_R_HINGE BLIND",
+    "IsHeader": false
+  },
+  {
+    "Id": "1da40f44-6a22-4971-8d32-5e8bcb16796d",
+    "Name": {
+      "en": "AD_Reverse_HINGE BiFold",
+      "tr": "AD_Reverse_HINGE BiFold"
+    },
+    "SearchKey": "AD_R_HINGE  BIFOLD",
+    "IsHeader": false
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "26f9481e-8710-4c93-850a-c3c4a5f5ea68",
+      "name": "HETTICH_INSET_SOFTCLOSE",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "parameters": {},
+  "leftCode": "22F2501",
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightCode": "22F2501",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,86,-26.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "5fcc9220-af05-423b-a2b2-5040c66298aa"
+    },
+    {
+      "center": "0,97.00,-26.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "688ee980-aade-4906-b580-3b58dac744c5"
+    },
+    {
+      "center": "0,210.00,-89.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "d1938208-f90a-4f4c-b4a6-adbaf5fa53a6"
+    },
+    {
+      "center": "0,221.00,-89.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "f65f5b65-828c-4658-bf19-fa56514ba81e"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Arusha Wenge Decodoor",
+  "searchTags": "DecoDoor Mat",
+  "grainDirection": -1.0,
+  "code": "",
+  "localTextureFileName": "Arusha Wenge Decodoor_color.jpg",
+  "localThumbnailFileName": "Arusha Wenge Decodoor_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 600,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

@@ -1,0 +1,20 @@
+{
+  "name": "353 Koyu Bambu Bakis",
+  "searchTags": "Baki�",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "353 Koyu Bambu Bakis_color.jpg",
+  "localThumbnailFileName": "353 Koyu Bambu Bakis_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1161,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

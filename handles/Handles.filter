@@ -1,0 +1,82 @@
+[
+  {
+    "Id": "5926154a-9622-4360-872e-b722d15064b4",
+    "Name": {
+      "tr": "KULPLAR"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "def55087-7a2c-4d3d-9450-3f299132c3d4",
+    "Name": {
+      "tr": "TAKMA KLASIK KULPLAR"
+    },
+    "SearchKey": "TAKMA KLASIK",
+    "IsHeader": false
+  },
+  {
+    "Id": "9218d372-669d-4093-b38f-616a449b4cf4",
+    "Name": {
+      "tr": "TAKMA MODERN KULPLAR"
+    },
+    "SearchKey": "TAKMA MODERN",
+    "IsHeader": false
+  },
+  {
+    "Id": "c3bb82d5-850b-4f14-b891-b9148c757613",
+    "Name": {
+      "tr": "DUGME KULPLAR"
+    },
+    "SearchKey": "DUGME",
+    "IsHeader": false
+  },
+  {
+    "Id": "6c104e5d-cc69-4b50-9e85-0b572886d43f",
+    "Name": {
+      "tr": "SERI KULPLAR"
+    },
+    "SearchKey": "SERI",
+    "IsHeader": false
+  },
+  {
+    "Id": "73ded809-cc77-4d1f-acad-b57c94dc23d9",
+    "Name": {
+      "tr": "OYMA KULPLAR"
+    },
+    "SearchKey": "OYMA",
+    "IsHeader": false
+  },
+  {
+    "Id": "80c49bcf-c94c-4390-8d27-0670d637fe53",
+    "Name": {
+      "tr": "PROFIL KULPLAR"
+    },
+    "SearchKey": "PROFIL",
+    "IsHeader": false
+  },
+  {
+    "Id": "96d56f1d-4bc3-42b8-833e-d4737abd5604",
+    "Name": {
+      "tr": "TERS KULPLAR"
+    },
+    "SearchKey": "TERS",
+    "IsHeader": false
+  },
+  {
+    "Id": "082e3f16-2d77-46c2-a763-18ce045d4675",
+    "Name": {
+      "tr": "GOMME KULPLAR"
+    },
+    "SearchKey": "GOMME",
+    "IsHeader": false
+  },
+  {
+    "Id": "7f2a1028-554c-4099-8d0a-eb8f1ad6a79c",
+    "Name": {
+      "tr": "DELİK AKS OP."
+    },
+    "SearchKey": "DELIK",
+    "IsHeader": false
+  }
+]

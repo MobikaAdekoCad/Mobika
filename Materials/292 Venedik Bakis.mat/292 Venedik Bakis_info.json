@@ -1,0 +1,20 @@
+{
+  "name": "292 Venedik Bakis",
+  "searchTags": "Baki�",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "292 Venedik Bakis_color.jpg",
+  "localThumbnailFileName": "292 Venedik Bakis_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 826,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

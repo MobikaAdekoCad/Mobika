@@ -1,0 +1,42 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [
+    {
+      "center": "12,0,24.00",
+      "diameter": "8",
+      "depth": "12",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "4765e379-5085-46ad-acc2-6c358560d9b7"
+    },
+    {
+      "center": "12,0,-24.00",
+      "diameter": "8",
+      "depth": "12",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "5445fea8-bcb3-41e0-affc-df9660322d2f"
+    },
+    {
+      "center": "6,0,0.00",
+      "diameter": "MarkerCapDia",
+      "depth": "MarkerCapDep",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "d294e3a5-2c33-4407-a246-73e1a3e13bdd"
+    }
+  ],
+  "cuboids": [],
+  "dwgLayers": [
+    {
+      "name": "0",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "isSideHole": false,
+      "enabled": true
+    }
+  ],
+  "items": []
+}

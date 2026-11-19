@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "AD_HINGE_LIFTUP_BOSS",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "e40b28ed-58ae-4635-9910-6a539976885a",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_HS",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "ca9d908a-f4a7-4512-93c8-890abe91f7b5",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_D_HS",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "9aaa04e8-a6ea-444a-9ae5-2b05ee77144d",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

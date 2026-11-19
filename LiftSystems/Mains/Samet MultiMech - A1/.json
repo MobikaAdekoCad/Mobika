@@ -1,0 +1,61 @@
+{
+  "sideBlocks": [
+    {
+      "name": "12408161000101",
+      "insertionPoint": "0, 0, -182",
+      "isFixed": true,
+      "dataId": "68766924-afd1-4071-8d93-7e97956d353c",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "12408161000101_Kol_Ust",
+      "insertionPoint": "0, 0, -182",
+      "isFixed": true,
+      "dataId": "3ad87b2e-d0c7-40b2-a9ee-3fa3457852d7",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "12408161000101_Kol_Alt",
+      "insertionPoint": "0, 0, -128",
+      "isFixed": true,
+      "dataId": "aa8439ea-a237-4a46-8eda-b6ba476bf6ef",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "90319f7e-b339-4a77-bb00-844ecf0d170b",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 6
+}

@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "HETTICH_BIFOLD_BOSS",
+        "insertionPoint": "-9,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "900dadc3-130d-44c4-bcc1-77abfb42e00d",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "HETTICH_MP_BI",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "0cfbbcdf-ca52-40f1-9fcb-3055e69f94d7",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "HETTICH_MP_D_BI",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "7fc088d3-bd02-4f88-995b-fe14fdae7078",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

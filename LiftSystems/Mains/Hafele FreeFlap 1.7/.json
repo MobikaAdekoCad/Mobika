@@ -1,0 +1,52 @@
+{
+  "sideBlocks": [
+    {
+      "name": "HAFELE FREE FLAP 1.7",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "325013a0-76c0-4e39-a40d-987a96a8d1c1",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "HAFELE FREE FLAP 1.7_KAPAK",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "44aabd18-a9ab-4d59-ad27-bb44ea100c09",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "184de1cc-2ea9-4711-b451-1a1e58e82649",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

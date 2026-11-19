@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "70T5550_120_3",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "96c3f20a-0e94-4de7-b8c3-7bb6d337188c",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "173L6100_120MP0_3_O",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "0158d610-a8ab-4ea8-a938-194512f35f05",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "175H3100_120MP0_3D_O",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "56d152d2-07f1-4403-813a-40adba148976",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "71B9550_THICK95_O_3",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "e0081b12-c786-45fd-b65c-9e05406bbd08",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "173L6100_MP0_3",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "2bb74987-9c24-4e9a-be4f-e502c1ff3b16",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "175H3100_MP0_3D",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "84ea9527-b7ca-4e80-866b-f3ccf844e830",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

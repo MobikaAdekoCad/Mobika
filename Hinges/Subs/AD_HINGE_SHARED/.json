@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "AD_HINGE_SHARED_BOSS",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "a759ded3-7ea4-4783-a929-9a196d5f8c09",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_S",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "8b296734-0cb2-4107-8a98-2a473de53d9d",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_D_S",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "f5a3243a-8bd0-4a61-985f-a7f5eaca4a76",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

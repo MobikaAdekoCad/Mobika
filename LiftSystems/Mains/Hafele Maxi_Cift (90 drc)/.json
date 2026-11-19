@@ -1,0 +1,52 @@
+{
+  "sideBlocks": [
+    {
+      "name": "GÖVDE_HAFELE MAXI MAKAS",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "055ec6ca-51a2-4bb9-b001-c2628a5362a4",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "KAPAK_HAFELE MAXI MAKAS",
+      "insertionPoint": "7.5, 0, -25",
+      "isFixed": false,
+      "dataId": "780253c7-5908-40cf-8e8f-31423e23ba3b",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "20e41db2-60ab-4cb8-bd3c-9448732cfb4c",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

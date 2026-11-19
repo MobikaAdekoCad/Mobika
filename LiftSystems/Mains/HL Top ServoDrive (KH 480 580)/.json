@@ -1,0 +1,124 @@
+{
+  "sideBlocks": [
+    {
+      "name": "HL_22L2501_GUC UNITESI",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "42809320-807a-4f74-8b3c-d1c4cfc6863c",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "HL_22L3900_KOL SETI",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "20203681-ad53-4462-8c10-bc8a29317a9e",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "HL_23.8000_SERVO KORUMA KAPAGI",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "e2585444-b867-4848-aa1d-611870379f1c",
+      "useOriginal": true,
+      "useMirrored": false,
+      "followDoor": false
+    },
+    {
+      "name": "HL_23.A000_SERVO-DRIVE",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "72e6904c-9997-4c67-b778-3b7d7ec1b203",
+      "useOriginal": true,
+      "useMirrored": false,
+      "followDoor": false
+    },
+    {
+      "name": "HL_22.8001_KORUMA KAPAGI",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "0e4eb0f8-cce5-4f73-a9c4-9e17129d4993",
+      "useOriginal": false,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "HL_20S4200_KAPAK BAGL",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "3485a4fb-fe82-408d-953a-6dc3deab0318",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    },
+    {
+      "name": "HL_22Q1076U_STBL. CUBUGU",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "77c5fef7-cf30-4498-b9f5-fb01d0352c7e",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "23.800_DOORHOLE",
+      "insertionPoint": "0, 0, -8",
+      "isFixed": true,
+      "dataId": "8d75414b-c921-4758-9673-e3fb1b12bda7",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    },
+    {
+      "name": "23.800_DOORHOLE_topdoor_bottom",
+      "insertionPoint": "0, 0, +8",
+      "isFixed": true,
+      "dataId": "1752f164-ba95-44a0-8d19-0aa4ffc29f0c",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    },
+    {
+      "name": "23.8000 ABD+ZUT V1HGIG Conditional",
+      "insertionPoint": "0, 0, +80",
+      "isFixed": true,
+      "dataId": "bbc10347-1695-4f75-be0b-1dd9d53b7fea",
+      "useOriginal": true,
+      "useMirrored": false,
+      "followDoor": false
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "cb833e2b-aa17-45b3-9164-217e574ab24e",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

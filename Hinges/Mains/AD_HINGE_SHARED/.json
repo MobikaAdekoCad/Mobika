@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "16",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "CapDia": "35.00",
+    "CapDep": "MarkerCapDep",
+    "MarkDoorDia": "MarkerHDoorDia",
+    "MarkDoorDep": "MarkerHDoorDep",
+    "MarkSideDia": "MarkerHSideDia",
+    "MarkSideDep": "MarkerHSideDep"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "1425b520-18a1-4c87-a95e-fa033bd8559a",
+      "name": "AD_HINGE_SHARED",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

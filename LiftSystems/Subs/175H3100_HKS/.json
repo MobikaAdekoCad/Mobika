@@ -1,0 +1,32 @@
+{
+  "parameters": {},
+  "leftCode": "175H3100",
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightCode": "175H3100",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "12.5,-0.00,-53.63",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "0774821c-94f6-4b0b-9f8f-18e05118379b"
+    },
+    {
+      "center": "12.5,-0.00,-85.63",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "36346b49-4146-4059-b896-8528908780c3"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12
+}

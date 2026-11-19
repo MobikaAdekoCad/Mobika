@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "a4e42151-db34-43bb-a2c1-8b84a0feea60",
+      "name": "HETTICH_SHARED",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

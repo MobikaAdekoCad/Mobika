@@ -1,0 +1,20 @@
+{
+  "name": "Colonial_mikro_cam",
+  "searchTags": "",
+  "grainDirection": -1,
+  "code": "",
+  "attribute1": "",
+  "attribute2": "",
+  "attribute3": "",
+  "attribute4": "",
+  "localTextureFileName": "glass.jpg",
+  "localThumbnailFileName": null,
+  "specularColor": "White",
+  "reflectanceColor": "182, 255, 249",
+  "diffuseColor": "206, 236, 255",
+  "shininess": 1.0,
+  "transparency": 217,
+  "textureLength": 700,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

@@ -1,0 +1,48 @@
+{
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "15.5,0,-218.5",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "0c979729-20a4-4af7-ba8a-8449d688e470"
+    },
+    {
+      "center": "15.5,0,-250.5",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "21aa9d0f-9bf9-4f39-b445-129a858d80da"
+    },
+    {
+      "center": "15.5,0,-282.5",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "1e5d54d9-46a4-4670-aefa-ee01445a00ad"
+    },
+    {
+      "center": "15.5,0,-314.5",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "8dbc94bc-e750-484b-b322-092e42a9ce7e"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 0,
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "leftCode": "372.34.511",
+  "rightCode": "372.34.511"
+}

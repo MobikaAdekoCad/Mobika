@@ -1,0 +1,20 @@
+{
+  "name": "453 Parlak Koyu Bambu Bakis",
+  "searchTags": "Bakiş",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "453 Parlak Koyu Bambu Bakis_color.jpg",
+  "localThumbnailFileName": "453 Parlak Koyu Bambu Bakis_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1395,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

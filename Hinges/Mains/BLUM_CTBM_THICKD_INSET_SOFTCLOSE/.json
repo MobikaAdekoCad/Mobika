@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "336adb5d-f902-4923-a4d7-a067f8869b98",
+      "name": "BLUM_CTBM_THICKD_INSET_SOFTCLOSE",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

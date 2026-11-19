@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "247bb69c-56a5-4868-9563-478834d8086a",
+      "name": "BLUM_CTBM_BLIND_INSET_SOFTCLOSE",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

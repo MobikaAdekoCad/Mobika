@@ -1,0 +1,52 @@
+{
+  "sideBlocks": [
+    {
+      "name": "12417610001001",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "3842b9db-45df-4060-a89d-078cd73097ab",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "12417610001001_KAPAK",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "387a7134-f16e-407e-8889-8559333f5ab0",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "48fc4b13-ccf0-4197-b5d0-4fd9c1ac5df0",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

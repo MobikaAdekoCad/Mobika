@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "a2e11900-6e20-49c3-ac58-9220f59d997a",
+      "name": "BLUM_CTBM_OVERLAY_SOFTCLOSE",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

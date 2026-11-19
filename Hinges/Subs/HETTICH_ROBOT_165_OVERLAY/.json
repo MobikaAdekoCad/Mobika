@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "HETTICH_ROBOT_165_OVERLAY_BOSS",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "039db57e-3f58-48a7-8d08-0bac017e75b7",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "HETTICH_MP_RO",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "29045aff-40e2-4a9f-b50a-c50d38c3a3e1",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "HETTICH_MP_D_RO",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "e15ccb5f-90cf-45d0-80f1-2ee3a237c84f",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

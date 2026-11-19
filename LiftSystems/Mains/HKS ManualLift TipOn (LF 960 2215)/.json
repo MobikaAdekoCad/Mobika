@@ -1,0 +1,70 @@
+{
+  "sideBlocks": [
+    {
+      "name": "175H3100_HKS",
+      "insertionPoint": "0, 0, -37+ (PT + 12.63)",
+      "isFixed": true,
+      "dataId": "ed8a1486-80d9-4790-b690-064c589669e7",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    },
+    {
+      "name": "ABD.1009.BL_HKS",
+      "insertionPoint": "0, 2, -37+ (PT + 12.63)",
+      "isFixed": true,
+      "dataId": "712496b2-f0c1-4e1c-88d4-55aee7504dd0",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "20K2E00T06_HKS",
+      "insertionPoint": "0, 2, -37+ (PT + 12.63)",
+      "isFixed": true,
+      "dataId": "258cebc8-2fbf-4b56-954c-da9521f73ecc",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "20K2E00T06_COVER",
+      "insertionPoint": "0, 2, -37+ (PT + 12.63)",
+      "isFixed": true,
+      "dataId": "0be4a9b5-e6c4-43fd-b4e0-a3276f996adc",
+      "useOriginal": true,
+      "useMirrored": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "066e43e0-beb7-40a4-a85f-106b54176171",
+    "useOriginal": true,
+    "useMirrored": false
+  },
+  "parameters": {
+    "topMargin": "0",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "cabinetBROuterCorner": "0.0",
+    "cabinetBLOuterCorner": "0.0",
+    "cabinetTROuterCorner": "0.0",
+    "cabinetTLOuterCorner": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

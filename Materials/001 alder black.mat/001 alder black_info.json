@@ -1,0 +1,20 @@
+{
+  "name": "001 alder black",
+  "searchTags": "wood ahşap",
+  "grainDirection": -1.0,
+  "code": "",
+  "localTextureFileName": "001 alder black_color.jpg",
+  "localThumbnailFileName": "001 alder black_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "255, 255, 255",
+  "diffuseColor": "255, 255, 255",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1000,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

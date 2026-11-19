@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "AD_HINGE_ROBOT_OVERLAY_BOSS_SOFTCLOSE",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "674b2b37-95e9-4478-97ac-b9679cf640b1",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_ROF",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "0b241700-aa02-44c8-a774-84256a98ae21",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_D_ROF",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "3e2d9ef7-f53f-4698-bf1a-dc6d20763bfd",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

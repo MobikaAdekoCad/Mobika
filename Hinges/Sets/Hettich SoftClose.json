@@ -1,0 +1,12 @@
+{
+  "Name": "Hettich SoftClose",
+  "OutsetHinge": "HETTICH_OVERLAY_SOFTCLOSE",
+  "InsetHinge": "HETTICH_INSET_SOFCLOSE",
+  "SharedOutsetHinge": "HETTICH_SHARED_SOFCLOSE",
+  "BlindCornerHinge": "HETTICH_BLIND_SOFTCLOSE",
+  "BenderDoorHinge": "HETTICH_BIFOLD_SOFTCLOSE",
+  "AngledHinge": "HETTICH_INSET_SOFCLOSE",
+  "RobotOutsetHinge": "HETTICH_ROBOT_165_OVERLAY_SOFTCLOSE",
+  "RobotInsetHinge": "HETTICH_INSET_SOFCLOSE",
+  "RobotSharedHinge": "HETTICH_ROBOT_165_SHARED_SOFTCLOSE"
+}

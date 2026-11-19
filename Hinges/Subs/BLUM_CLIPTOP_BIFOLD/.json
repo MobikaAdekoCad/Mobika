@@ -1,0 +1,48 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "79T8500_60_Arm_3",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "db12c896-f6e3-49bb-86a4-8264073df956",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "79T8500_60_Boss_3",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "3577cb0a-4042-47ef-9f7c-2e819445b4cd",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "173L6100_MP0_3_BFS",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "63443d95-9d53-49b4-98fc-db6d492bf6e8",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "175H3100_MP0_3D_BFS",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "ace09385-a803-4857-a4bf-aa088cbe4021",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

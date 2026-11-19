@@ -1,0 +1,48 @@
+{
+  "parameters": {},
+  "leftCode": "20S4200",
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightCode": "20S4200",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "12.50,0,0",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "203e2ca8-13f7-40c8-8dcd-bb65190bd5de"
+    },
+    {
+      "center": "12.50,0,-32.00",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "389678b2-c094-4be0-b5e3-09acfcf72640"
+    },
+    {
+      "center": "12.50,0,-64.00",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "66f9db7c-06d4-42e8-97f5-0164f15fecce"
+    },
+    {
+      "center": "12.50,0,-96.00",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "977365fc-05c9-44ad-8a16-13a99ace1f71"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12
+}

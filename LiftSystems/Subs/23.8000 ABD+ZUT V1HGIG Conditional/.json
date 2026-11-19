@@ -1,0 +1,21 @@
+{
+  "parameters": {},
+  "Code": "23.800",
+  "Quantity": "1",
+  "Unit": "tk",
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,12.00,0.00",
+      "diameter": "35",
+      "depth": "11",
+      "direction": "-1,0,0",
+      "enabled": false,
+      "dataId": "7b0f0cfd-3e47-4362-9da9-5c770001ebc1"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 10
+}

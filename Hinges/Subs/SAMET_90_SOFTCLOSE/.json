@@ -1,0 +1,75 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "10100462_STF90_48_3",
+        "insertionPoint": "1.5,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "afeb7a5e-85e5-4cbb-b743-18bb7856fb0b",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_10265871_MP7_3_90",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "2ff50969-93c2-4c1c-83bc-3c1015a623ec",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_10265861_MP7_3_4_90",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "df0157a7-0441-4dff-a1b2-445735139a40",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_10265873_MP7_10_90",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "333939ad-040a-4395-ac1c-a9b92c879eec",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_10265863_MP7_10_4_90",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "1aad1ab6-6325-4b8e-ae32-01f501c2e96a",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_10262671_MP7_3D_90",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "a3621ecf-e657-4d6c-87c1-ea21387a5513",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "101004622_STF90_48_10",
+        "insertionPoint": "1.5,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "c66aa647-4c43-4e87-8c03-8f70d822baff",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

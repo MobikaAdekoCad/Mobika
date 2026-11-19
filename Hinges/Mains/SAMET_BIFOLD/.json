@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "e60286ad-336a-47eb-a54c-4e501fe430d0",
+      "name": "SAMET_BIFOLD",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "25.5",
+    "DoorMarkX": "5.5",
+    "DoorMarkY": "52",
+    "CapDia": "35.00",
+    "CapDep": "14",
+    "MarkDoorDia": "3.00",
+    "MarkDoorDep": "2.00",
+    "MarkSideDia": "3.00",
+    "MarkSideDep": "2"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "05f0311e-41e0-41ee-ac44-6ad1faa8d1c9",
+      "name": "HETTICH_BLIND",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "6.5",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "CapDia": "MarkerCapDia",
+    "CapDep": "MarkerCapDep",
+    "MarkDoorDia": "MarkerHDoorDia",
+    "MarkDoorDep": "MarkerHDoorDep",
+    "MarkSideDia": "MarkerHSideDia",
+    "MarkSideDep": "MarkerHSideDep"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "dbd3f34a-df69-42d1-a62e-3abedb233262",
+      "name": "AD_HINGE_OVERLAY_SOFTCLOSE",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

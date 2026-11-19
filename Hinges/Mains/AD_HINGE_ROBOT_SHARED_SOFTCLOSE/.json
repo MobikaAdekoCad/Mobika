@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "16",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "CapDia": "MarkerCapDia",
+    "CapDep": "MarkerCapDep",
+    "MarkDoorDia": "MarkerHDoorDia",
+    "MarkDoorDep": "MarkerHDoorDep",
+    "MarkSideDia": "MarkerHSideDia",
+    "MarkSideDep": "MarkerHSideDep"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "d3e005db-2074-4ba3-80f2-b7f32c064ecd",
+      "name": "AD_HINGE_ROBOT_SHARED_SOFTCLOSE",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

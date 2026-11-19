@@ -1,0 +1,96 @@
+{
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,37,-11.5",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "8553cf29-2c30-4c29-9882-ff89e6e56bd5"
+    },
+    {
+      "center": "0,69,-43.5",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "a18974fe-daf7-46f9-83df-c61f51fa5de0"
+    },
+    {
+      "center": "0,101,-11.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "bbad9322-949a-4d90-ac2b-093ec1a5595f"
+    },
+    {
+      "center": "0,117,-11.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "812e4873-a03c-4b97-b840-6f3fc0eeef33"
+    },
+    {
+      "center": "0,133,-11.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "bf397c8d-ff08-4b8d-8f43-058f49e06826"
+    },
+    {
+      "center": "0,149,-11.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "6a48a0e4-2523-44bd-90d2-acb46fdec9ba"
+    },
+    {
+      "center": "0,165,-11.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "c8071601-98fe-4e89-957f-66239bf25d19"
+    },
+    {
+      "center": "0,181,-11.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "05d355ee-17e6-4ef7-977f-f335594f31b7"
+    },
+    {
+      "center": "0,101,-27.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "59d3424a-8b52-463a-ae3d-64d8dc875b18"
+    },
+    {
+      "center": "0,197,-43.5",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "dbb58b2e-50bb-4e42-aaef-e01dc7a83384"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12,
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightCode": "12408161000101",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "leftCode": "12408161000101"
+}

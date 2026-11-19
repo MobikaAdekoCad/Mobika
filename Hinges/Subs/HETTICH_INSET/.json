@@ -1,0 +1,66 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "8645_SENSYS_TH58_3_I",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "7529b91a-708c-4a78-9cfc-6bd794242baf",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "8645_SENSYS_TH58_10_I",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "35aea75a-d85f-403c-8084-cc1e3f4f8b86",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "8675_SENSYS_TH58_3_I",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "1a1415ee-1134-4498-adbf-29f7bdc3a50e",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "8675_SENSYS_TH58_10_I",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "2c952413-a3bd-48ef-8074-177365e04976",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "8099_MP8_3_V1_IS",
+        "insertionPoint": "0,-18,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "0a765029-36ff-486c-b98a-8f10f8b84a08",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "8099_MP8_10_V1_IS",
+        "insertionPoint": "0,-18,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "b6a4c532-d66a-46ca-905a-fbb49ecd5c5a",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

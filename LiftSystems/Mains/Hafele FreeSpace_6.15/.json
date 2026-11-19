@@ -1,0 +1,52 @@
+{
+  "sideBlocks": [
+    {
+      "name": "GÖVDE_HAFELE FREE SPACE_6.15",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "30ac5b17-7634-4fbc-a8b4-d32873d2a096",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "KAPAK_HAFELE FREE SPACE_6.15",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "8eac5a73-d031-401d-8b30-2ff7679785a0",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "530c9287-a56d-47c6-b18a-e433cd098db8",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

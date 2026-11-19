@@ -1,0 +1,34 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [
+    {
+      "center": "0.08,21.50,-0.00",
+      "diameter": "MarkerHSideDia",
+      "depth": "MarkerHSideDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "4404d764-f3fa-4cd3-931c-44d143ee3a7d"
+    },
+    {
+      "center": "0.08,53.50,-0.00",
+      "diameter": "MarkerHSideDia",
+      "depth": "MarkerHSideDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "ff899b5a-b727-4b22-87b4-72a7a0d773d3"
+    }
+  ],
+  "cuboids": [],
+  "dwgLayers": [
+    {
+      "name": "MountingPlate_Horizontal",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "isSideHole": false,
+      "enabled": true
+    }
+  ],
+  "items": []
+}

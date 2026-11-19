@@ -1,0 +1,11 @@
+{
+  "OutsetHinge": "BLUM_CTBM_OVERLAY_SOFTCLOSE",
+  "InsetHinge": "BLUM_CTBM_INSET_SOFTCLOSE",
+  "SharedOutsetHinge": "BLUM_CTBM_SHARED_SOFTCLOSE",
+  "BlindCornerHinge": "BLUM_CTBM_BLIND_INSET_SOFTCLOSE",
+  "BenderDoorHinge": "BLUM_CLIPTOP_BIFOLD",
+  "AngledHinge": "BLUM_CLIPTOP_45_II",
+  "RobotOutsetHinge": "BLUM_CTBM_155_OVERLAY_SOFTCLOSE",
+  "RobotInsetHinge": "BLUM_CTBM_INSET_SOFTCLOSE",
+  "RobotSharedHinge": "BLUM_CTBM_155_SHARED_SOFTCLOSE"
+}

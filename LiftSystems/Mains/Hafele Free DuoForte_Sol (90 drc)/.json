@@ -1,0 +1,52 @@
+{
+  "sideBlocks": [
+    {
+      "name": "GÖVDE_HAFELE DUO FORTE MAKAS",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "4284e4a5-fa97-4473-b4af-d706c25ff520",
+      "useOriginal": true,
+      "useMirrored": false,
+      "followDoor": false
+    },
+    {
+      "name": "KAPAK_HAFELE DUO FORTE MAKAS",
+      "insertionPoint": "0, 0, -14",
+      "isFixed": false,
+      "dataId": "47924344-cfe5-4b2f-a36d-975c9099f114",
+      "useOriginal": true,
+      "useMirrored": false,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "4e1d6d32-1af3-41c7-85ff-67c4b1439cc8",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

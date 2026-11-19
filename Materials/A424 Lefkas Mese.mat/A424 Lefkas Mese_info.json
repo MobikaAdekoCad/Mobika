@@ -1,0 +1,20 @@
+{
+  "name": "A424 Lefkas Mese",
+  "searchTags": "KASTAMONU ",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "A424 Lefkas Mese_color.jpg",
+  "localThumbnailFileName": "A424 Lefkas Mese_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 699,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

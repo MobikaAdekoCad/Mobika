@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "AD_HINGE_ROBOT_SHARED_BOSS_F",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "793cf85d-a82d-46c0-a3cd-c2c215d747a2",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_RSF",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "287f9ab8-9d0f-4f68-991a-21da5c10f30d",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_D_RSF",
+        "insertionPoint": "0, 0, 0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "b864dcfa-3ca8-4eb1-aa8b-4ec71107f64f",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

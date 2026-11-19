@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "25.5",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "CapDia": "MarkerCapDia",
+    "CapDep": "MarkerCapDep",
+    "MarkDoorDia": "MarkerHDoorDia",
+    "MarkDoorDep": "MarkerHDoorDep",
+    "MarkSideDia": "MarkerHSideDia",
+    "MarkSideDep": "MarkerHSideDep"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "d731e187-5687-454f-abdd-2ff26f562be3",
+      "name": "AD_HINGE_BLIND",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

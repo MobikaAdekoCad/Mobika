@@ -1,0 +1,12 @@
+{
+  "Name": "AD_Hinge SoftClose",
+  "OutsetHinge": "AD_HINGE_OVERLAY_SOFTCLOSE",
+  "InsetHinge": "AD_HINGE_INSET_SOFTCLOSE",
+  "SharedOutsetHinge": "AD_HINGE_SHARED_SOFTCLOSE",
+  "BlindCornerHinge": "AD_HINGE_BLIND_SOFTCLOSE",
+  "BenderDoorHinge": "AD_HINGE_BIFOLD_SOFTCLOSE",
+  "AngledHinge": "AD_HINGE_INSET_SOFTCLOSE",
+  "RobotOutsetHinge": "AD_HINGE_ROBOT_OVERLAY_SOFTCLOSE",
+  "RobotInsetHinge": "AD_HINGE_INSET_SOFTCLOSE",
+  "RobotSharedHinge": "AD_HINGE_ROBOT_SHARED_SOFTCLOSE"
+}

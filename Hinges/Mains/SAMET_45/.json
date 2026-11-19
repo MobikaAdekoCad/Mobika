@@ -1,0 +1,26 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "1d0bc0ce-991a-41a3-a2b8-e208d0a141a1",
+      "name": "SAMET_STAR_45",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    },
+    {
+      "isExpanded": false,
+      "dataId": "53aad4f0-bbf5-4a90-a5f2-b1da0647c99b",
+      "name": "SAMET_45",
+      "insertionPoint": "0, 0, 0",
+      "enabled": false
+    }
+  ]
+}

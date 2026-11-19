@@ -1,0 +1,61 @@
+{
+  "sideBlocks": [
+    {
+      "name": "372_34_511_HAFELE FREE SWING EGIMLI_1",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "e8eab6e8-bec1-4539-9781-556c48061dd0",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "372_34_511_HAFELE FREE SWING EGIMLI_kapak",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "4fffcd62-f3f1-48c2-afc8-7da546dc524e",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    },
+    {
+      "name": "372_34_511_HAFELE FREE SWING EGIMLI_senk",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "93a59ad1-8f39-4050-ae3e-14ad537f4727",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "6f928e26-7ca1-43fa-8579-ff32f10a709f",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

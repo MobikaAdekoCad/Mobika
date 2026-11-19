@@ -1,0 +1,34 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [
+	{
+      "center": "0,37,16",
+      "diameter": "MarkSideDia",
+      "depth": "MarkSideDep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "63eee9bc-c791-463b-88bc-965eb273f898"
+    },
+    {
+      "center": "0,37,-16",
+      "diameter": "MarkSideDia",
+      "depth": "MarkSideDep",
+      "direction": "1, 0, 0",
+      "enabled": true,
+      "dataId": "884a256d-777a-4c78-96f9-5b4d80f10e98"
+    }
+  ],
+  "cuboids": [],
+  "dwgLayers": [
+    {
+      "name": "MountingPlate_Vertical",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "isSideHole": false,
+      "enabled": true
+    }
+  ],
+  "items": []
+}

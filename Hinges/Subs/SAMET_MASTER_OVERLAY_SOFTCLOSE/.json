@@ -1,0 +1,84 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "10100412_STMF_48_3_O",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "5b7db8fb-320c-4276-b436-36d1f05af769",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "101004122_STMF_48_10_O",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "cb300a29-4fd0-422b-b5f5-21ea83bc1f3a",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "101004127_STMF_48_EF_O",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "d624839c-c306-4a5e-bfb0-9a7abac0395b",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_10265871_MP7_3",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "1757b585-2922-4f90-8e02-f0b10889ffd1",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_10265861_MP7_3_4",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "ba2e782e-9452-42a1-8be3-214401e0367f",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_10265873_MP7_10",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "b6b2a747-1a3e-49e8-9212-2ff2ba13c715",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_10265863_MP7_10_4",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "dc050773-1ec8-4a39-998f-b8e214046a5a",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_10262671_MP7_3D",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "7e213e35-3775-483b-a850-6c06faa9abbc",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

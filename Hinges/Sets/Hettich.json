@@ -1,0 +1,12 @@
+{
+  "Name": "Hettich",
+  "OutsetHinge": "HETTICH_OVERLAY",
+  "InsetHinge": "HETTICH_INSET",
+  "SharedOutsetHinge": "HETTICH_SHARED",
+  "BlindCornerHinge": "HETTICH_BLIND",
+  "BenderDoorHinge": "HETTICH_BIFOLD",
+  "AngledHinge": "HETTICH_INSET",
+  "RobotOutsetHinge": "HETTICH_ROBOT_165_OVERLAY",
+  "RobotInsetHinge": "HETTICH_INSET",
+  "RobotSharedHinge": "HETTICH_ROBOT_165_SHARED"
+}

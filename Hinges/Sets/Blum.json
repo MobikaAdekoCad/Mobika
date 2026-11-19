@@ -1,0 +1,11 @@
+{
+  "OutsetHinge": "BLUM_CLIPTOP_OVERLAY",
+  "InsetHinge": "BLUM_CLIPTOP_INSET",
+  "SharedOutsetHinge": "BLUM_CLIPTOP_SHARED",
+  "BlindCornerHinge": "BLUM_CLIPTOP_BLIND_INSET",
+  "BenderDoorHinge": "BLUM_CLIPTOP_BIFOLD",
+  "AngledHinge": "BLUM_CLIPTOP_45_II",
+  "RobotOutsetHinge": "BLUM_CLIPTOP_155_OVERLAY",
+  "RobotInsetHinge": "BLUM_CLIPTOP_INSET",
+  "RobotSharedHinge": "BLUM_CLIPTOP_155_SHARED"
+}

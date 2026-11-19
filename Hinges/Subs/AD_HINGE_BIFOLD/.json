@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "AD_HINGE_BIFOLD_BOSS",
+        "insertionPoint": "-9,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "f2f9b846-dad5-4fcb-92cc-4613632df438",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_BI",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "e20505b5-fffe-4264-bdf0-3df1736ad51c",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_D_BI",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "2a88a6c6-a597-4f77-96b9-9fa6b1363074",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

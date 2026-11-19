@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "d3beb35d-a8d0-41e8-979f-ccbec58dfba1",
+      "name": "BLUM_CLIPTOP_BIFOLD",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

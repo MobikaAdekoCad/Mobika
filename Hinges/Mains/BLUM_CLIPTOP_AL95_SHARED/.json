@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "a5f88cec-824e-4d75-bc6f-ee71cda548dd",
+      "name": "BLUM_CLIPTOP_AL95_SHARED",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

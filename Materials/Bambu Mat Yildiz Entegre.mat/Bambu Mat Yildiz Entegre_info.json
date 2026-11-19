@@ -1,0 +1,20 @@
+{
+  "name": "Bambu Mat Yildiz Entegre",
+  "searchTags": "Yıldız Entegre Mat",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Bambu Mat Yildiz Entegre_color.jpg",
+  "localThumbnailFileName": "Bambu Mat Yildiz Entegre_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 824,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

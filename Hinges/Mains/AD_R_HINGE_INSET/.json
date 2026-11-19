@@ -1,0 +1,30 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "24.5",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "CapDia": "MarkerCapDia",
+    "CapDep": "MarkerCapDep",
+    "MarkDoorDia": "MarkerHDoorDia",
+    "MarkDoorDep": "MarkerHDoorDep",
+    "MarkSideDia": "MarkerHSideDia",
+    "MarkSideDep": "MarkerHSideDep"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "customData": {},
+      "isExpanded": false,
+      "dataId": "11b1e769-ce60-4cd1-a65d-3f46611e7f40",
+      "name": "AD_R_HINGE_INSET",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ],
+  "customData": {}
+}

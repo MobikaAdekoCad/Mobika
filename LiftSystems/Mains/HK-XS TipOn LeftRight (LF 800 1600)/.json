@@ -1,0 +1,62 @@
+{
+  "sideBlocks": [
+    {
+      "name": "20K1501T",
+      "insertionPoint": "15.5, 0, -125.5",
+      "isFixed": true,
+      "dataId": "033f9ef4-22dd-4829-a236-69bee8801a34",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "20K5101",
+      "insertionPoint": "15.5, -1.5, -125.5",
+      "isFixed": true,
+      "dataId": "514a1f9f-6ecc-434a-8cc0-05ff7abcaec1",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "20K4101",
+      "insertionPoint": "15.5, 0, -125.5",
+      "isFixed": true,
+      "dataId": "0f642a60-772d-46df-8003-4c030a462b7a",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "e510fb4d-b2b8-4309-bc26-b8a77610b3c3",
+    "useOriginal": true,
+    "useMirrored": true
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "cabinetBROuterCorner": "0.0",
+    "cabinetBLOuterCorner": "0.0",
+    "cabinetTROuterCorner": "0.0",
+    "cabinetTLOuterCorner": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

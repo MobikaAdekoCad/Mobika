@@ -1,0 +1,80 @@
+{
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "-0.00,91.50,-62.50",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "f0379f95-e6b7-41de-88b9-bc4229f69d18"
+    },
+    {
+      "center": "-0.00,102.50,-62.50",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "607fdd2a-c804-44a1-9cd1-c47d0b4901fe"
+    },
+    {
+      "center": "-0.00,215.50,-125.50",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "4320cce6-cf41-4a1e-b8bc-3bcd358c7023"
+    },
+    {
+      "center": "-0.00,226.50,-125.50",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "c960bc75-5769-42dd-876b-0010477e4bb2"
+    },
+    {
+      "center": "0,101,-63.00",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "-1, 0, 0",
+      "enabled": false,
+      "dataId": "01f626e5-c3d8-4cdf-9a1c-6e81e4b00440"
+    },
+    {
+      "center": "0,229,-63.00",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "-1, 0, 0",
+      "enabled": false,
+      "dataId": "e59d548b-bb4e-4dba-94e2-326a8b7845f2"
+    },
+    {
+      "center": "0,101,-127.00",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "-1, 0, 0",
+      "enabled": false,
+      "dataId": "4ba41db3-40df-43bc-8b62-6eb03a1e7110"
+    },
+    {
+      "center": "0,229,-127.00",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "-1, 0, 0",
+      "enabled": false,
+      "dataId": "4d5e0f9c-5c98-4796-bd3f-b3951c88cc03"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12,
+  "leftCode": "22L2501",
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightCode": "22L2501",
+  "rightQuantity": "1",
+  "rightUnit": "ad"
+}

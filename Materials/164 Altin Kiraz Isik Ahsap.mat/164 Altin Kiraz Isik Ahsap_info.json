@@ -1,0 +1,20 @@
+{
+  "name": "164 Altin Kiraz Isik Ahsap",
+  "searchTags": "Işık Ahşap",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "164 Altin Kiraz Isik Ahsap_color.jpg",
+  "localThumbnailFileName": "164 Altin Kiraz Isik Ahsap_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 824,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

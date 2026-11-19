@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "5023858b-cab8-446c-a79d-f6e0d3f15aba",
+      "name": "BLUM_CLIPTOP_45_II",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

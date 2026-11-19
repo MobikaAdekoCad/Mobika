@@ -1,0 +1,45 @@
+{
+  "parameters": {},
+  "Code": "22K2900T",
+  "Quantity": "1",
+  "Unit": "tk",
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,29.00,-32.50",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "a572dce1-6ae8-40eb-ab7d-88d1b1e6c720"
+    },
+    {
+      "center": "0,40.00,-32.50",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "32a3f91e-2b77-488c-9ecc-fcc3ab5fa452"
+    },
+    {
+      "center": "0,131.00,-43",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "8940e6bb-5fc0-4bad-a23c-4999ad3eafea"
+    },
+    {
+      "center": "0,142.00,-43",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "e7771e97-03a9-41d8-8e7f-bba3b1039302"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12
+}

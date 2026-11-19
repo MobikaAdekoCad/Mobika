@@ -1,0 +1,20 @@
+{
+  "name": "BackPanel",
+  "searchTags": "",
+  "grainDirection": -1,
+  "code": "",
+  "attribute1": "",
+  "attribute2": "",
+  "attribute3": "",
+  "attribute4": "",
+  "localTextureFileName": "arkalik.jpg",
+  "localThumbnailFileName": "BackPanel_thumb.png",
+  "specularColor": "0, 41, 13, 13",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1000,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

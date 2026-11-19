@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "a69c9b0e-3d75-471e-badd-7b2634bcc379",
+      "name": "BLUM_CLIPTOP_INSET",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

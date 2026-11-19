@@ -1,0 +1,9 @@
+[Attributes]
+Tk=0.0
+Sk=0.0
+LRMode=3
+IsProfile=1
+FixedOverhangLengthOfProfileHandle=200
+OverhangSubtructorOffsetFromDoorFrontOfProfileHandle=0
+tags=MANUEL ALUMINIUM PROFILE ENTEGRE KULP INTEGRATED
+ExcludeFromProjectExport = 1

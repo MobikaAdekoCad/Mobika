@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "523ea856-e5af-491c-ae26-80405086df96",
+      "name": "BLUM_CLIPTOP_155_SHARED",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

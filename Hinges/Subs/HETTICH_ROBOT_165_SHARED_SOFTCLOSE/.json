@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "HETTICH_ROBOT_165_SHARED_BOSS_F",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "a663dc4f-9067-4dc7-841e-2cbb9799c9db",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "HETTICH_MP_RSF",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "291f36a2-9b5b-459f-a119-fb4fdc57a5df",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "HETTICH_MP_D_RSF",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "33da5c2e-5bcd-453e-9a67-4df5359fc193",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

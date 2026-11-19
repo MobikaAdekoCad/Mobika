@@ -1,0 +1,12 @@
+{
+  "Name": "Samet SoftClose",
+  "OutsetHinge": "SAMET_OVERLAY_SOFTCLOSE",
+  "InsetHinge": "SAMET_INSET_SOFTCLOSE",
+  "SharedOutsetHinge": "SAMET_SHARED_SOFTCLOSE",
+  "BlindCornerHinge": "SAMET_90_SOFTCLOSE",
+  "BenderDoorHinge": "SAMET_BIFOLD",
+  "AngledHinge": "SAMET_45_SOFTCLOSE",
+  "RobotOutsetHinge": "SAMET_OVERLAY_SOFTCLOSE",
+  "RobotInsetHinge": "SAMET_INSET_SOFTCLOSE",
+  "RobotSharedHinge": "SAMET_SHARED_SOFTCLOSE"
+}

@@ -1,0 +1,12 @@
+{
+  "Name": "Samet",
+  "OutsetHinge": "SAMET_OVERLAY",
+  "InsetHinge": "SAMET_INSET",
+  "SharedOutsetHinge": "SAMET_SHARED",
+  "BlindCornerHinge": "SAMET_90",
+  "BenderDoorHinge": "SAMET_BIFOLD",
+  "AngledHinge": "SAMET_45",
+  "RobotOutsetHinge": "SAMET_OVERLAY",
+  "RobotInsetHinge": "SAMET_INSET",
+  "RobotSharedHinge": "SAMET_SHARED"
+}

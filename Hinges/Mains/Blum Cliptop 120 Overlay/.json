@@ -1,0 +1,21 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "customData": {},
+      "isExpanded": false,
+      "dataId": "41d1e366-f000-49cc-8037-35ecc162debc",
+      "name": "Blum Cliptop 120 Overlay",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ],
+  "customData": {}
+}

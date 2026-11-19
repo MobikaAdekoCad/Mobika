@@ -1,0 +1,64 @@
+{
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,31,-33",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "d87d2cb7-4a8c-4563-8b84-b41ed5daf845"
+    },
+    {
+      "center": "0,95,-33",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "aec6ac67-64b3-4c5b-8296-8cba7809a073"
+    },
+    {
+      "center": "0,191,-65",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "154e42b0-b1ea-4a4c-8885-d371f208efe7"
+    },
+    {
+      "center": "0,255,-65",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "b3764a85-9468-4e95-8457-1693e07bd7c9"
+    },
+    {
+      "center": "0,95,-97",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "bc509d4f-b22d-4d15-934d-b1cff67e12f8"
+    },
+    {
+      "center": "0,127,-97",
+      "diameter": "MarkerLiftDia",
+      "depth": "MarkerLiftDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "1584e613-479e-40f9-b837-0a9d5830bf48"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12,
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "leftCode": "372.34.511",
+  "rightCode": "372.34.511"
+}

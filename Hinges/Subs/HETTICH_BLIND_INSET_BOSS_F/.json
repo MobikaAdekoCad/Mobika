@@ -1,0 +1,42 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [
+  {
+      "center": "-0.00,-(DoorCapX+DoorMarkX),DoorMarkY/2",
+      "diameter": "MarkDoorDia",
+      "depth": "MarkDoorDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "d3a71d71-c804-4512-8bbb-adeb20465154"
+    },
+    {
+      "center": "-0.00,-(DoorCapX+DoorMarkX),-DoorMarkY/2",
+      "diameter": "MarkDoorDia",
+      "depth": "MarkDoorDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "589e4a35-47eb-47d2-a374-c935cbf45154"
+    },
+    {
+      "center": "0,-DoorCapX,0.00",
+      "diameter": "CapDia",
+      "depth": "CapDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "3021e645-5b25-4d5c-a07d-6e9797ff4154"
+    }
+  ],
+  "cuboids": [],
+  "dwgLayers": [
+    {
+      "name": "HingeArmBoss",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "isSideHole": false,
+      "enabled": true
+    }
+  ],
+  "items": []
+}

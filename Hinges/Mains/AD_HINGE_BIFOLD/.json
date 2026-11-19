@@ -1,0 +1,29 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "31.5",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "SideMarkX": "19",
+    "CapDia": "MarkerCapDia",
+    "CapDep": "MarkerCapDep",
+    "MarkDoorDia": "MarkerHDoorDia",
+    "MarkDoorDep": "MarkerHDoorDep",
+    "MarkSideDia": "MarkerHSideDia",
+    "MarkSideDep": "MarkerHSideDep"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "742f13cc-f9b5-422d-964c-7cff9f204720",
+      "name": "AD_HINGE_BIFOLD",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "371 Rajha Mese Isik Ahsap",
+  "searchTags": "Işık Ahşap",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "371 Rajha Mese Isik Ahsap_color.jpg",
+  "localThumbnailFileName": "371 Rajha Mese Isik Ahsap_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 889,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

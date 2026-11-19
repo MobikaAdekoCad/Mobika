@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "AD_HINGE_ROBOT_OVERLAY_BOSS",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "4d2248c3-f864-4d07-9ee9-1f26791443bb",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_RO",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "fde4af7a-efb3-4626-b51c-3645da4b10f7",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_D_RO",
+        "insertionPoint": "0, 0, 0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "080cd94b-1f5c-4afa-a066-eee55064e9df",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

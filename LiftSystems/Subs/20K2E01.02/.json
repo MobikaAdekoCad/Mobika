@@ -1,0 +1,32 @@
+{
+  "parameters": {},
+  "leftCode": "20K2E01.02",
+  "leftQuantity": "1",
+  "leftUnit": "ad",
+  "rightCode": "20K2E01.02",
+  "rightQuantity": "1",
+  "rightUnit": "ad",
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,38.50,-49.63",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "4cb389f9-90c7-430e-83f1-1101abeb11f9"
+    },
+    {
+      "center": "0,102.50,-49.63",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "eab05e7d-223a-4ab0-917e-777ac55cb66a"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12
+}

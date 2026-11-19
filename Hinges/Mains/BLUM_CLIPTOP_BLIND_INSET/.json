@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "b2bb85eb-f371-4503-bee5-b45b23886734",
+      "name": "BLUM_CLIPTOP_BLIND_INSET",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

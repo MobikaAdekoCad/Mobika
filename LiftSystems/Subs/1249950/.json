@@ -1,0 +1,29 @@
+{
+  "parameters": {},
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0.00,0.00,-0.00",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "7a243fe9-3e84-43cd-852a-608ed7aa5632"
+    },
+    {
+      "center": "0.00,0.00,-32.00",
+      "diameter": "MarkerLiftDep_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "688f83d0-d92a-42c6-b9bb-e953f80ffb52"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 0,
+  "leftCode": "1249950",
+  "leftQuantity": "1",
+  "leftUnit": "ad"
+}

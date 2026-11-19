@@ -1,0 +1,20 @@
+{
+  "name": "338 Parlak Elma Bakis",
+  "searchTags": "Bakiş",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "338 Parlak Elma Bakis_color.jpg",
+  "localThumbnailFileName": "338 Parlak Elma Bakis_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1653,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

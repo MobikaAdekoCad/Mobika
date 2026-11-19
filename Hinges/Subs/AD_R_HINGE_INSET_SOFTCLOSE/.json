@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "AD_R_HINGE_INSET_BOSS_F",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "b3b87259-37ce-4c9d-9def-c8584bafd266",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MPR_IF",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "735d0997-fb7f-4601-b87e-4353937bf253",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MPR_D_IF",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "d73586f6-b193-4bfa-9cde-cb005fe4726d",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

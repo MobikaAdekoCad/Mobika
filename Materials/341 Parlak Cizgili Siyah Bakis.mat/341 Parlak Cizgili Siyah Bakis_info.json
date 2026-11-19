@@ -1,0 +1,20 @@
+{
+  "name": "341 Parlak Cizgili Siyah Bakis",
+  "searchTags": "Bakiş Parlake",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "341 Parlak Cizgili Siyah Bakis_color.jpg",
+  "localThumbnailFileName": "341 Parlak Cizgili Siyah Bakis_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1910,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

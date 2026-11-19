@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "00b0f595-91e8-4c96-89ff-658bad48df5d",
+      "name": "BLUM_CLIPTOP_AL95_INSET",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

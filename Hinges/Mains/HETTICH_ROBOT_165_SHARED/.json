@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "15",
+    "DoorMarkX": "5.5",
+    "DoorMarkY": "52",
+    "CapDia": "35.00",
+    "CapDep": "14",
+    "MarkDoorDia": "3.00",
+    "MarkDoorDep": "2.00",
+    "MarkSideDia": "3.00",
+    "MarkSideDep": "2"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "0149bd2b-b415-4a9d-97a3-ddce5087bd67",
+      "name": "HETTICH_ROBOT_165_SHARED",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

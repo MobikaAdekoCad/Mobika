@@ -1,0 +1,79 @@
+{
+  "sideBlocks": [
+    {
+      "name": "HL_22L2501_GUC UNITESI",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "5b025ccc-3742-4011-a019-a9fc29da1ad8",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "HL_22L3800_KOL SETI",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "95bf6908-6ad5-46bb-98f9-f21f398a7c15",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "HL_22.8001_KORUMA KAPAGI",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "4a914ede-7b29-448d-934b-2d68cafd0844",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "HL_20S4200_KAPAK BAGL",
+      "insertionPoint": "0, 0, 53",
+      "isFixed": false,
+      "dataId": "c1adf893-1a13-41a2-a49b-94514178bc97",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    },
+    {
+      "name": "HL_22Q1076U_STBL. CUBUGU",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "c8f15cbc-36a4-4641-814f-5aa9146e139c",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "eb545d09-7e01-4a77-98f5-a27eac849d35",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

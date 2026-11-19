@@ -1,0 +1,20 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "da": "45"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "9bec3ae7-86d4-49ab-a94e-2aaa8adaffef",
+      "name": "BLUM_CLIPTOP_OVERLAY",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

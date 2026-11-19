@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "HETTICH_LIFTUP_BOSS_F",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "02e01d7e-a38f-4bb8-b0fe-5006bf5e4aaf",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "HETTICH_MP_HSF",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "c8b1a271-2177-42ee-a938-2b76b8135244",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "HETTICH_MP_D_HSF",
+        "insertionPoint": "0, 0, 0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "cb968a3a-5afd-4201-9ae4-3d25efff2a29",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

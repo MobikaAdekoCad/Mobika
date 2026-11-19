@@ -1,0 +1,45 @@
+{
+  "parameters": {},
+  "Code": "22S2501",
+  "Quantity": "1",
+  "Unit": "tk",
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,106.00,-111.60",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "50b049e3-a8fe-44ba-b4db-93304c2f7722"
+    },
+    {
+      "center": "0,117.00,-111.60",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "22323f90-aa15-4d44-8fd1-afc143f585bf"
+    },
+    {
+      "center": "0,228.00,-59.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "19ff9229-c123-4d39-9dd3-46db573d3ee6"
+    },
+    {
+      "center": "0,217.00,-59.5",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "d18105a1-a6a3-4213-a52d-9f3b4dbffea8"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12
+}

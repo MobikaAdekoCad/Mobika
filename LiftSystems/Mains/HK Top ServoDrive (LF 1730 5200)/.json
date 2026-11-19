@@ -1,0 +1,103 @@
+{
+  "sideBlocks": [
+    {
+      "name": "22K2701",
+      "insertionPoint": "0, -1, -0.5",
+      "isFixed": true,
+      "dataId": "f024fa22-1cad-4c8c-a21a-7c46145d6ccf",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "ABD.1009.BL",
+      "insertionPoint": "0, -1, -0.5",
+      "isFixed": true,
+      "dataId": "53b3a4d3-ee31-4544-adbd-12ba264193d2",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "20S4200",
+      "insertionPoint": "0, -2, -62",
+      "isFixed": true,
+      "dataId": "8478e928-aede-4fa1-a131-6244558e8cf4",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    },
+    {
+      "name": "23KA000",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "9283d4a4-26f2-462d-b672-60fa1b43f294",
+      "useOriginal": true,
+      "useMirrored": false
+    },
+    {
+      "name": "23K8000_ServoCover",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "87659c78-019d-4ef8-b7ce-1ea5c2dc966f",
+      "useOriginal": true,
+      "useMirrored": false
+    },
+    {
+      "name": "23K8000_ServoCoverRight",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "d57de2c6-a401-4e8a-a437-d16de4ec16e5",
+      "useOriginal": false,
+      "useMirrored": true
+    },
+    {
+      "name": "23K800_Conditional",
+      "insertionPoint": "0, 0, +80",
+      "isFixed": true,
+      "dataId": "9e933a2a-3bb1-472b-8c0b-0ad9b464c3e0",
+      "useOriginal": true,
+      "useMirrored": false
+    },
+    {
+      "name": "23.800_DOORHOLE_bottomdoor_bottom",
+      "insertionPoint": "0, 0, +8",
+      "isFixed": true,
+      "dataId": "f641a567-0d64-460a-b43c-d819e352e68c",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "c3dda3f7-b181-4ebe-ac39-826de3b89cb0",
+    "useOriginal": true,
+    "useMirrored": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "cabinetBROuterCorner": "0.0",
+    "cabinetBLOuterCorner": "0.0",
+    "cabinetTROuterCorner": "0.0",
+    "cabinetTLOuterCorner": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

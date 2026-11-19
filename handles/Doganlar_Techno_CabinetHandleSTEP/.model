@@ -1,0 +1,11 @@
+[Attributes]
+GeometryFormat=STEP
+GeometryFile=.stp
+HoleDefinitionFile=.holes.json
+GeometryUnit=Millimeters
+GeometryScale=1
+GeometryOriginMode=BoundingBoxCenterMinZ
+GeometryRotationX=
+GeometryRotationY=0
+GeometryRotationZ=90
+tags=Doganlar_Techno_CabinetHandle

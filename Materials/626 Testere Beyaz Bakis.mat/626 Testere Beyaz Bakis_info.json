@@ -1,0 +1,20 @@
+{
+  "name": "626 Testere Beyaz Bakis",
+  "searchTags": "Bakiş",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "626 Testere Beyaz Bakis_color.jpg",
+  "localThumbnailFileName": "626 Testere Beyaz Bakis_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1820,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

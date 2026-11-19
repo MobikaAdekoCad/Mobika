@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "DoorCapX": "25",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "CapDia": "35.00",
+    "CapDep": "14",
+    "MarkDoorDia": "3.00",
+    "MarkDoorDep": "2.00",
+    "MarkSideDia": "3.00",
+    "MarkSideDep": "2",
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "8141098a-f458-4fff-9809-7dd2200a997c",
+      "name": "SAMET_LIFTUP_SOFTCLOSE",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

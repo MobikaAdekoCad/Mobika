@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "AD_HINGE_BLIND_INSET_BOSS",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "9c2835b3-3658-48ca-ab7c-4d2cca9e5a62",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_BLI",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "8cf3130c-9437-421f-9337-eaa55def1140",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_D_BLI",
+        "insertionPoint": "0, 0, 0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "d5ed7a05-49fd-411c-bc1e-12e119b6667b",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

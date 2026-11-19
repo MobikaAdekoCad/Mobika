@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "SAMET_LIFTUP_BOSS",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "49185d62-cff6-415b-8ca4-b8f7bb135472",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "SAMET_MP_HS",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "f42859c5-4c79-4e16-8ac1-3bafac2759fb",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "SAMET_MP_D_HS",
+        "insertionPoint": "0, 0, 0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "efdaf544-63d7-4e76-9f71-45a3756fa9cf",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

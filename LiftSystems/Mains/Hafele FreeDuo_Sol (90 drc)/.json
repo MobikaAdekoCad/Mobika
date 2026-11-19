@@ -1,0 +1,52 @@
+{
+  "sideBlocks": [
+    {
+      "name": "GÖVDE_HAFELE DUO MAKAS",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "7eac48de-861e-49b7-ad3c-fea7ca982da0",
+      "useOriginal": true,
+      "useMirrored": false,
+      "followDoor": false
+    },
+    {
+      "name": "KAPAK_HAFELE DUO MAKAS",
+      "insertionPoint": "0, 0, 30",
+      "isFixed": false,
+      "dataId": "d1430bf4-dc87-4b4c-8e70-1e8018189301",
+      "useOriginal": true,
+      "useMirrored": false,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "f406e1b2-1505-479a-b36a-b35568ec9cfc",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

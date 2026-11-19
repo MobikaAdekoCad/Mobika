@@ -1,0 +1,33 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "8767949a-74b8-4f4e-929e-8e4affd2fb4d",
+      "name": "SAMET_MASTER_SHARED",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    },
+    {
+      "isExpanded": false,
+      "dataId": "d0de87a2-870a-4fa9-bdc0-b1a007a400d8",
+      "name": "SAMET_STARTRACK_SHARED",
+      "insertionPoint": "0, 0, 0",
+      "enabled": false
+    },
+    {
+      "isExpanded": false,
+      "dataId": "8fc9db03-7a15-492c-8097-40ff24f624f4",
+      "name": "SAMET_STAR_SHARED",
+      "insertionPoint": "0, 0, 0",
+      "enabled": false
+    }
+  ]
+}

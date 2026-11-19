@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "e64dc60a-19da-484e-a0f5-084ebaf21690",
+      "name": "BLUM_CLIPTOP_AVENTOS",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

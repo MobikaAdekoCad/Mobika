@@ -1,0 +1,42 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [
+    {
+      "center": "-1.50,-29.00,-24.00",
+      "diameter": "MarkerHDoorDia",
+      "depth": "MarkerHDoorDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "bf666f26-a938-4ede-9508-2c99a59a7d56"
+    },
+    {
+      "center": "-1.50,-29.00,24.00",
+      "diameter": "MarkerHDoorDia",
+      "depth": "MarkerHDoorDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "83920d03-d63c-4935-b5c6-9346a3df51b1"
+    },
+    {
+      "center": "-1.5,-23.00,-0.00",
+      "diameter": "MarkerCapDia",
+      "depth": "MarkerCapDep",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "628299f0-98b9-4419-9239-1fabbe432932"
+    }
+  ],
+  "cuboids": [],
+  "dwgLayers": [
+    {
+      "name": "0",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "isSideHole": false,
+      "enabled": true
+    }
+  ],
+  "items": []
+}

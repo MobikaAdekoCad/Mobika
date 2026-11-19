@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "101725_STS90_48_3",
+        "insertionPoint": "1.5,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "8be9e0fa-7ea2-4fbc-bce9-84286537ac67",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "101748_STS90_48_10",
+        "insertionPoint": "1.5,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "75be839f-532f-4369-917e-a5b463ecf53e",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_102155111_MP_3",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "d5878026-e594-4a34-9e23-62a715db362e",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

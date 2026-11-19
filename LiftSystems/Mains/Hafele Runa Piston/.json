@@ -1,0 +1,52 @@
+{
+  "sideBlocks": [
+    {
+      "name": "GOVDE_HAFELE RUNA PISTON",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "4af34852-914b-4a0c-9463-9e40e06af2a1",
+      "useOriginal": true,
+      "useMirrored": false,
+      "followDoor": false
+    },
+    {
+      "name": "KAPAK_HAFELE RUNA PISTON",
+      "insertionPoint": "0, 0, 1",
+      "isFixed": false,
+      "dataId": "5d227e4c-bb1e-4ddc-9008-e1a39b416b8c",
+      "useOriginal": true,
+      "useMirrored": false,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "cf7f239a-97fe-46e9-9fa1-b76d87a9e2c5",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

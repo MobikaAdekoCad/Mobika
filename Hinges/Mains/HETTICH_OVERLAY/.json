@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "402f51ab-55ea-491f-9da1-a7f08da853c9",
+      "name": "HETTICH_OVERLAY",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

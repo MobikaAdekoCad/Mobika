@@ -1,0 +1,20 @@
+{
+  "name": "Bambu Orma",
+  "searchTags": "Orma",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Bambu Orma_color.jpg",
+  "localThumbnailFileName": "Bambu Orma_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1759,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

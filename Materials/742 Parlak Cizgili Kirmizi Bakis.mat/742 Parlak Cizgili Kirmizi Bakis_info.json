@@ -1,0 +1,20 @@
+{
+  "name": "742 Parlak Cizgili Kirmizi Bakis",
+  "searchTags": "Bakiş Parlake",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "742 Parlak Cizgili Kirmizi Bakis_color.jpg",
+  "localThumbnailFileName": "742 Parlak Cizgili Kirmizi Bakis_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1731,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

@@ -1,0 +1,86 @@
+{
+  "sideBlocks": [
+    {
+      "name": "22.8001 ABD L V20 HGR",
+      "insertionPoint": "0, 5.5, -89",
+      "isFixed": true,
+      "dataId": "7011c76c-dbd1-4319-8eaf-89d987f3bfdd",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "22F2801",
+      "insertionPoint": "0, 5.5, -89",
+      "isFixed": true,
+      "dataId": "49852cfe-ed1a-4fa9-b9ae-f04ed22829d7",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "ABD.1000.BL TGR",
+      "insertionPoint": "0, 5.5, -89",
+      "isFixed": true,
+      "dataId": "c6be444f-8dd4-4dde-9966-48b3cb627720",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "22F3901_top",
+      "insertionPoint": "0, 5, -89",
+      "isFixed": true,
+      "dataId": "e88e3fa6-be68-4028-b2af-f16740ec1661",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "22F3901_bottom",
+      "insertionPoint": "0, 5, 0",
+      "isFixed": true,
+      "dataId": "d958379f-c8d2-4d86-9d17-ea66385dc0db",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "175H3100_HF",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "efed3350-f9a1-43be-a68e-2e329b339b8c",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "65030c4c-d781-4ad9-9328-8b86f3fb4f54",
+    "useOriginal": true,
+    "useMirrored": false
+  },
+  "parameters": {
+    "topMargin": "0",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "189",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "cabinetBROuterCorner": "0.0",
+    "cabinetBLOuterCorner": "0.0",
+    "cabinetTROuterCorner": "0.0",
+    "cabinetTLOuterCorner": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 6
+}

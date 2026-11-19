@@ -1,0 +1,52 @@
+{
+  "sideBlocks": [
+    {
+      "name": "HAFELE FREE FOLD KATLANIR_GUC UNITESI",
+      "insertionPoint": "0, 0, -((1.2*WUH)-736-18-33)",
+      "isFixed": true,
+      "dataId": "459044d1-9f0f-4274-89d4-7532c8a1e3cf",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "HAFELE FREE FOLD KATLANIR_KAPAK",
+      "insertionPoint": "0, 0, -((1.2*WUH)-736-33+15-18)",
+      "isFixed": true,
+      "dataId": "a5a088e2-7785-422e-9b6c-a7e10268e222",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "2fb11919-5fc6-474b-9605-018deff822cc",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 6
+}

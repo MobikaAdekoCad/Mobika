@@ -1,0 +1,41 @@
+{
+  "sideBlocks": [
+    {
+      "name": "12417610001001",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": false,
+      "dataId": "8c356687-5377-4875-9cac-fe652ccc1342",
+      "useOriginal": true,
+      "useMirrored": false,
+      "followDoor": false
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "db332286-18c5-4dac-a612-e888a5dc0d48",
+    "useOriginal": false,
+    "useMirrored": false,
+    "followDoor": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": null
+}

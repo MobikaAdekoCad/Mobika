@@ -1,0 +1,230 @@
+[
+  {
+    "Id": "ad268966-edc8-4a1b-a0cf-fbad315a0965",
+    "Name": {
+      "en": "BLUM AVENTOS"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "f92d40b4-afa5-4436-87f9-58399b8e474e",
+    "Name": {
+      "en": "HF Top ManualLift",
+      "tr": "HF Top Manuel"
+    },
+    "SearchKey": "HF Top ManualLift",
+    "IsHeader": false
+  },
+  {
+    "Id": "10e301af-4071-4bed-9d76-acf9d1f2beba",
+    "Name": {
+      "en": "HF Top ServoDrive",
+      "tr": "HF Top ServoDrive"
+    },
+    "SearchKey": "HF Top ServoDrive",
+    "IsHeader": false
+  },
+  {
+    "Id": "b41f67df-cc92-45ff-8a7b-7cac3842848e",
+    "Name": {
+      "en": "HK Top ManualLift",
+      "tr": "HK Top Manuel"
+    },
+    "SearchKey": "HK Top ManualLift",
+    "IsHeader": false
+  },
+  {
+    "Id": "0f32b7bb-f04e-4d35-a58f-d98a8fb7435d",
+    "Name": {
+      "en": "HK Top TipOn",
+      "tr": "HK Top Bas-Aç"
+    },
+    "SearchKey": "HK Top TipOn",
+    "IsHeader": false
+  },
+  {
+    "Id": "0d0ec7d0-ab6c-4a86-b5dd-40fd4dc6952c",
+    "Name": {
+      "en": "HK Top ServoDrive",
+      "tr": "HK Top ServoDrive"
+    },
+    "SearchKey": "HK Top ServoDrive",
+    "IsHeader": false
+  },
+  {
+    "Id": "945a937c-a9c7-4256-813c-4c38737d59f6",
+    "Name": {
+      "en": "HKS ManualLift",
+      "tr": "HKS Manuel"
+    },
+    "SearchKey": "HKS ManualLift",
+    "IsHeader": false
+  },
+  {
+    "Id": "58094679-b451-465f-aeed-a0983032d73a",
+    "Name": {
+      "en": "HKS TipOn",
+      "tr": "HKS Bas-Aç"
+    },
+    "SearchKey": "HKS TipOn",
+    "IsHeader": false
+  },
+  {
+    "Id": "fe5e18ad-228b-487e-9ddf-bc171bb63258",
+    "Name": {
+      "en": "HK-XS ManualLift",
+      "tr": "HK-XS Manuel"
+    },
+    "SearchKey": "HK-XS ManualLift",
+    "IsHeader": false
+  },
+  {
+    "Id": "9824cca4-ffaf-4cfe-b096-25ed227dd267",
+    "Name": {
+      "en": "HK-XS TipOn",
+      "tr": "HK-XS Bas-Aç"
+    },
+    "SearchKey": "HK-XS TipOn",
+    "IsHeader": false
+  },
+  {
+    "Id": "9fad0626-9855-4a58-98a1-8cd7326c29b5",
+    "Name": {
+      "en": "HS Top ManualLift",
+      "tr": "HS Top Manuel"
+    },
+    "SearchKey": "HS Top ManualLift",
+    "IsHeader": false
+  },
+  {
+    "Id": "a6070874-03f3-4807-af20-678a1db8124b",
+    "Name": {
+      "en": "HS Top ServoDrive",
+      "tr": "HS Top ServoDrive"
+    },
+    "SearchKey": "HS Top ServoDrive",
+    "IsHeader": false
+  },
+  {
+    "Id": "24921443-68a9-4ef9-8cec-f81a0269f7d0",
+    "Name": {
+      "tr": "HL Top Manuel"
+    },
+    "SearchKey": "HL Top ManualLift",
+    "IsHeader": false
+  },
+  {
+    "Id": "31866c29-69e2-4660-ad0a-8d80c94bc5d2",
+    "Name": {
+      "tr": "HL Top ServoDrive"
+    },
+    "SearchKey": "HL Top ServoDrive",
+    "IsHeader": false
+  },
+  {
+    "Id": "d16cfa93-7d1c-4293-bade-f3bfe0fbfc7b",
+    "Name": {
+      "en": "SAMET"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "d2cc4236-427b-4df2-a63f-f91aee899f61",
+    "Name": {
+      "en": "Samet SoloMech",
+      "tr": "Samet SoloMech"
+    },
+    "SearchKey": "Samet SoloMech",
+    "IsHeader": false
+  },
+  {
+    "Id": "c8d76b07-63ec-4032-935a-e883036b59b7",
+    "Name": {
+      "tr": "Samet MultiMech"
+    },
+    "SearchKey": "Samet MultiMech",
+    "IsHeader": false
+  },
+  {
+    "Id": "a9b8b6b5-d0a1-449c-89aa-d3be32087a53",
+    "Name": {
+      "tr": "Samet SlimMech"
+    },
+    "SearchKey": "Samet SlimMech",
+    "IsHeader": false
+  },
+  {
+    "Id": "65cf1c52-fc49-414f-b29d-09141bcb10ce",
+    "Name": {
+      "tr": "HAFELE"
+    },
+    "SearchKey": "",
+    "IsHeader": true
+  },
+  {
+    "Id": "c18b8a26-8f87-4ba4-b0c2-c271d4f66abf",
+    "Name": {
+      "tr": "Hafele FreeSpace"
+    },
+    "SearchKey": "Hafele FreeSpace",
+    "IsHeader": false
+  },
+  {
+    "Id": "ace99505-0618-4fed-a364-8328147615d8",
+    "Name": {
+      "tr": "Hafele FreeFlap"
+    },
+    "SearchKey": "Hafele FreeFlap",
+    "IsHeader": false
+  },
+  {
+    "Id": "da8f2cf3-0e52-41b6-8004-09cf31d5f703",
+    "Name": {
+      "tr": "Hafele FreeSwing"
+    },
+    "SearchKey": "Hafele FreeSwing",
+    "IsHeader": false
+  },
+  {
+    "Id": "44a2fd25-d694-457e-a0f0-411d2c65e4a9",
+    "Name": {
+      "tr": "Hafele FreeFold"
+    },
+    "SearchKey": "Hafele FreeFold",
+    "IsHeader": false
+  },
+  {
+    "Id": "bbb519cc-c342-4549-848a-442f16319144",
+    "Name": {
+      "tr": "Hafele FreeDuo"
+    },
+    "SearchKey": "Hafele FreeDuo",
+    "IsHeader": false
+  },
+  {
+    "Id": "68734360-ad34-42b4-8df5-69191c92d2e3",
+    "Name": {
+      "tr": "Hafele Free DuoForte"
+    },
+    "SearchKey": "Hafele Free DuoForte",
+    "IsHeader": false
+  },
+  {
+    "Id": "3b4b6b10-375f-4139-b9c8-f38e353a57d4",
+    "Name": {
+      "tr": "Hafele Maxi"
+    },
+    "SearchKey": "Hafele Maxi",
+    "IsHeader": false
+  },
+  {
+    "Id": "f6565df2-c70a-4e52-bb84-5b2f50f8786f",
+    "Name": {
+      "tr": "Hafele Runa"
+    },
+    "SearchKey": "Hafele Runa",
+    "IsHeader": false
+  }
+]

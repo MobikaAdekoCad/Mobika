@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "79T9550_BLIND_3",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "85d09e3b-3552-4391-a632-2414488a86b5",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "173L6130_MP3_3_BS",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "46f878f4-58cf-4c4d-8023-aa2b4aae8d80",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "175H3100_MP0_3D_BS",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "3de1fe85-b576-43c2-ab45-1a1340c0a139",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

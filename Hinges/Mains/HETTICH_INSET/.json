@@ -1,0 +1,19 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "cfd81ac1-9048-4700-a5df-583f34308d9d",
+      "name": "HETTICH_INSET",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "101733_STS_48_3_I",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "08b66ca0-a917-4f69-83b0-c67ab6c02cb3",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "101776_STS_48_10_I",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "3e1619d6-f7d4-438f-8e29-4caa910d89e5",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "1017562_STS_48_EF_I",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "e2a857e7-78ed-4381-96cb-3e2effd8f544",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_102412_MP7_3",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "8c1edba6-6891-48c7-bb4a-21e847b54828",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "ST_102450_MP7_10",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "951ed38a-1dbb-4159-8c28-0f009b10ac2c",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

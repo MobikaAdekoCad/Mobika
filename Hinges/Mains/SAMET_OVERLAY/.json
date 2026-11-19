@@ -1,0 +1,33 @@
+{
+  "parameters": {
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "c40a415e-12d9-44f1-bf64-dba0b9a649fc",
+      "name": "SAMET_MASTER_OVERLAY",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    },
+    {
+      "isExpanded": false,
+      "dataId": "8928c67a-276f-4b15-aaee-5308f4533d3d",
+      "name": "SAMET_STARTRACK_OVERLAY",
+      "insertionPoint": "0, 0, 0",
+      "enabled": false
+    },
+    {
+      "isExpanded": false,
+      "dataId": "16758137-3fc9-4420-a0dd-d34039cd9225",
+      "name": "SAMET_STAR_OVERLAY",
+      "insertionPoint": "0, 0, 0",
+      "enabled": false
+    }
+  ]
+}

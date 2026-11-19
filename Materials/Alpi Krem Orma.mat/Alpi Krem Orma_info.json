@@ -1,0 +1,20 @@
+{
+  "name": "Alpi Krem Orma",
+  "searchTags": "Orma",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Alpi Krem Orma_color.jpg",
+  "localThumbnailFileName": "Alpi Krem Orma_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1299,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

@@ -1,0 +1,34 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [
+    {
+      "center": "24,-0.00,0",
+      "diameter": "MarkSideDia",
+      "depth": "MarkSideDep",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "f10f6c1d-efcf-4e42-a719-3dcf9ad33266"
+    },
+    {
+      "center": "52,-0.00,-0.00",
+      "diameter": "MarkSideDia",
+      "depth": "MarkSideDep",
+      "direction": "0, -1, 0",
+      "enabled": true,
+      "dataId": "30687881-aa84-4de8-92f3-e29849206c66"
+    }
+  ],
+  "cuboids": [],
+  "dwgLayers": [
+    {
+      "name": "Default",
+      "insertionPoint": "0,0,0",
+      "depth": "0",
+      "isSideHole": false,
+      "enabled": true
+    }
+  ],
+  "items": []
+}

@@ -1,0 +1,30 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "78Z5500T_AventosHf_3",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "3164bd3a-8d93-4075-95fb-9df382a56a1a",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "175H3100_MP0_3D_HS",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "487ca397-c9b6-4c40-b64e-6cb770a3dfd6",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

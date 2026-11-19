@@ -1,0 +1,29 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "31.5",
+    "DoorMarkX": "5.5",
+    "DoorMarkY": "52",
+    "SideMarkX": "19",
+    "CapDia": "35.00",
+    "CapDep": "14",
+    "MarkDoorDia": "3.00",
+    "MarkDoorDep": "2.00",
+    "MarkSideDia": "3.00",
+    "MarkSideDep": "2"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "3938a444-f749-45bb-a5e5-178ea012e04f",
+      "name": "HETTICH_BIFOLD_SOFTCLOSE",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

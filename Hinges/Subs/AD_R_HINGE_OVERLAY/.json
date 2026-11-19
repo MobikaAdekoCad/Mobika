@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "AD_R_HINGE_OVERLAY_BOSS",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "0cfdde0c-2e7e-4909-88d8-acc846279c05",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MPR_O",
+        "insertionPoint": "0,0,0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "fca1fa69-9190-4a63-bbe6-e3ca0748f7ec",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MPR_D_O",
+        "insertionPoint": "0,0,0",
+        "enabled": false,
+        "isFixed": false,
+        "dataId": "f16b4ade-f849-4b82-93a6-d8f74ff5c713",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}

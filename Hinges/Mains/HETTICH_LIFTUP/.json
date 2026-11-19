@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "DoorCapX": "25",
+    "DoorMarkX": "5.5",
+    "DoorMarkY": "52",
+    "CapDia": "35.00",
+    "CapDep": "14",
+    "MarkDoorDia": "3.00",
+    "MarkDoorDep": "2.00",
+    "MarkSideDia": "3.00",
+    "MarkSideDep": "2",
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "f42e084c-094a-44bd-bcc8-42abe06bc808",
+      "name": "HETTICH_LIFTUP",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

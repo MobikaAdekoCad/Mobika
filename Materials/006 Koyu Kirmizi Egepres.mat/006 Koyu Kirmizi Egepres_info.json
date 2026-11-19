@@ -1,0 +1,20 @@
+{
+  "name": "006 Koyu Kirmizi Egepres",
+  "searchTags": "Egepres Akrilik",
+  "grainDirection": -1.0,
+  "code": "",
+  "localTextureFileName": "006 Koyu Kirmizi Egepres_color.jpg",
+  "localThumbnailFileName": "006 Koyu Kirmizi Egepres_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "255, 255, 255",
+  "diffuseColor": "255, 255, 255",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 400,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

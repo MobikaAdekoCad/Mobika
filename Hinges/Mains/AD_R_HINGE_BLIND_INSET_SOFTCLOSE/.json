@@ -1,0 +1,30 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "24.5",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "CapDia": "MarkerCapDia",
+    "CapDep": "MarkerCapDep",
+    "MarkDoorDia": "MarkerHDoorDia",
+    "MarkDoorDep": "MarkerHDoorDep",
+    "MarkSideDia": "MarkerHSideDia",
+    "MarkSideDep": "MarkerHSideDep"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "customData": {},
+      "isExpanded": false,
+      "dataId": "cc165397-17dd-48ab-b80f-18299fb91114",
+      "name": "AD_R_HINGE_BLIND_INSET_SOFTCLOSE",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ],
+  "customData": {}
+}

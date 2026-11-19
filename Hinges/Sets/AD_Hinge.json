@@ -1,0 +1,12 @@
+{
+  "Name": "AD_Hinge",
+  "OutsetHinge": "AD_HINGE_OVERLAY",
+  "InsetHinge": "AD_HINGE_INSET",
+  "SharedOutsetHinge": "AD_HINGE_SHARED",
+  "BlindCornerHinge": "AD_HINGE_BLIND",
+  "BenderDoorHinge": "AD_HINGE_BIFOLD",
+  "AngledHinge": "AD_HINGE_INSET",
+  "RobotOutsetHinge": "AD_HINGE_ROBOT_OVERLAY",
+  "RobotInsetHinge": "AD_HINGE_INSET",
+  "RobotSharedHinge": "AD_HINGE_ROBOT_SHARED"
+}

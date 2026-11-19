@@ -1,0 +1,29 @@
+{
+  "parameters": {},
+  "Code": "20K2E00T06",
+  "Quantity": "1",
+  "Unit": "tk",
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "0,38.50,-49.63",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "b7f022d0-8865-4c35-b831-0b18bd0dbfaa"
+    },
+    {
+      "center": "0,102.50,-49.63",
+      "diameter": "5",
+      "depth": "5",
+      "direction": "-1,0,0",
+      "enabled": true,
+      "dataId": "9a39665a-af72-4cfc-8534-eaf3428ada85"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12
+}

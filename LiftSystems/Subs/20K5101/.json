@@ -1,0 +1,29 @@
+{
+  "parameters": {},
+  "Code": "20K5101",
+  "Quantity": "1",
+  "Unit": "ad",
+  "vendor": "",
+  "model": "",
+  "holes": [
+    {
+      "center": "-15.50,38.50,-11.50",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "1eb7c7c1-d812-43d0-9cab-8b0cf8f28ebe"
+    },
+    {
+      "center": "-15.50,38.50,-43.50",
+      "diameter": "MarkerLiftDia_V",
+      "depth": "MarkerLiftDep_V",
+      "direction": "-1, 0, 0",
+      "enabled": true,
+      "dataId": "1d94291e-16e1-4b09-bf7c-0c8b43f21806"
+    }
+  ],
+  "cuboids": [],
+  "subLifts": [],
+  "role": 12
+}

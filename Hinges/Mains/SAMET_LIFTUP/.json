@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "DoorCapX": "25",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "CapDia": "35.00",
+    "CapDep": "14",
+    "MarkDoorDia": "3.00",
+    "MarkDoorDep": "2.00",
+    "MarkSideDia": "3.00",
+    "MarkSideDep": "2",
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "d7936ced-0721-4ec8-9683-17e50073ce3b",
+      "name": "SAMET_LIFTUP",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "DoorCapX": "25",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "CapDia": "MarkerCapDia",
+    "CapDep": "MarkerCapDep",
+    "MarkDoorDia": "MarkerHDoorDia",
+    "MarkDoorDep": "MarkerHDoorDep",
+    "MarkSideDia": "MarkerHSideDia",
+    "MarkSideDep": "MarkerHSideDep",
+    "MD": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "be6424e9-e18c-4ce3-9800-9d447a2fb08b",
+      "name": "AD_HINGE_LIFTUP",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

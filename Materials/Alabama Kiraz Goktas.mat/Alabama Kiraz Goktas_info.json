@@ -1,0 +1,20 @@
+{
+  "name": "Alabama Kiraz Goktas",
+  "searchTags": "Göktaş Kapak",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Alabama Kiraz Goktas_color.jpg",
+  "localThumbnailFileName": "Alabama Kiraz Goktas_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 753,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

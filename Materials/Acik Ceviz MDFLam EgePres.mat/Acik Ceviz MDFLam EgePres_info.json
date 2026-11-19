@@ -1,0 +1,20 @@
+{
+  "name": "Acik Ceviz MDFLam EgePres",
+  "searchTags": "Egepres MDF Lam",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "Acik Ceviz MDFLam EgePres_color.jpg",
+  "localThumbnailFileName": "Acik Ceviz MDFLam EgePres_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 549,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

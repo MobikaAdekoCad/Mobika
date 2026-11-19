@@ -1,0 +1,20 @@
+{
+  "name": "637 Paradioso Bakis",
+  "searchTags": "Baki�",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "637 Paradioso Bakis_color.jpg",
+  "localThumbnailFileName": "637 Paradioso Bakis_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1327,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

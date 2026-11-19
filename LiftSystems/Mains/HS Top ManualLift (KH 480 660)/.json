@@ -1,0 +1,82 @@
+{
+  "sideBlocks": [
+    {
+      "name": "22S2501",
+      "insertionPoint": "0, -1.5, -9.5",
+      "isFixed": true,
+      "dataId": "ebffadce-6f01-4d6a-9c06-503abb3c9b4b",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "22S3501",
+      "insertionPoint": "0, -1.5, -9.5",
+      "isFixed": true,
+      "dataId": "31f9b39a-8f63-4ef2-8864-1a16013ac578",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "22.8001",
+      "insertionPoint": "0, -1.5, -9.5",
+      "isFixed": true,
+      "dataId": "2c5d374e-fd72-4456-964c-eb08a22a4f3f",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "ABD.1009.BL",
+      "insertionPoint": "0, -1.5, -41.5",
+      "isFixed": true,
+      "dataId": "f545f875-95f3-45e4-b00b-eaeea9daa5ae",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": false
+    },
+    {
+      "name": "20S4200",
+      "insertionPoint": "0, -1.5, -195",
+      "isFixed": true,
+      "dataId": "b7da597b-d2b4-49ed-b1ae-b8bf3eada2a6",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "c3dda3f7-b181-4ebe-ac39-826de3b89cb0",
+    "useOriginal": true,
+    "useMirrored": false
+  },
+  "parameters": {
+    "topMargin": "9.5",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "0.0",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "cabinetBROuterCorner": "0.0",
+    "cabinetBLOuterCorner": "0.0",
+    "cabinetTROuterCorner": "0.0",
+    "cabinetTLOuterCorner": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 5
+}

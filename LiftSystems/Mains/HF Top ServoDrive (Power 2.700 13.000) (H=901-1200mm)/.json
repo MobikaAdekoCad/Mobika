@@ -1,0 +1,129 @@
+{
+  "sideBlocks": [
+    {
+      "name": "22F2501",
+      "insertionPoint": "0, 5.5, -89",
+      "isFixed": false,
+      "dataId": "ef5237bb-ae76-46b8-84de-71e3e6e518ec",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "23.8000 ABD+ZUT V1HGIG_SERVOCOVER",
+      "insertionPoint": "0, 5.5, -89",
+      "isFixed": true,
+      "dataId": "df090d87-f771-41a4-9072-1564585b2542",
+      "useOriginal": true,
+      "useMirrored": false
+    },
+    {
+      "name": "23.A000 ANT+ZUT V1 TGR",
+      "insertionPoint": "0, 5, -89",
+      "isFixed": true,
+      "dataId": "b0afeef8-95c0-4536-bf78-a8f8252473ef",
+      "useOriginal": true,
+      "useMirrored": false
+    },
+    {
+      "name": "22.8001 ABD L V20 HGR",
+      "insertionPoint": "0, 5, -89",
+      "isFixed": true,
+      "dataId": "a85828b3-6069-431e-a42e-0b00e5fc1217",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "23.8000 ABD+ZUT V1HGIG Conditional",
+      "insertionPoint": "0, 0, +80",
+      "isFixed": true,
+      "dataId": "52b178ef-3c08-4133-9e7d-69db8d4e6bed",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "22F3901_top",
+      "insertionPoint": "0, 5.5, -89",
+      "isFixed": true,
+      "dataId": "88f320fb-b8bf-4e9a-abf9-ce22d52ad5ad",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "22F3901_bottom",
+      "insertionPoint": "0, 5.5, 0",
+      "isFixed": true,
+      "dataId": "cbd01667-9be8-43c0-8c4e-1e8e00ffd68f",
+      "useOriginal": true,
+      "useMirrored": true
+    },
+    {
+      "name": "175H3100_HF",
+      "insertionPoint": "0, 0, 0",
+      "isFixed": true,
+      "dataId": "86227709-4983-44ea-b994-272073228e4f",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    },
+    {
+      "name": "23.800_DOORHOLE_bottomdoor_top",
+      "insertionPoint": "0, 0, -11",
+      "isFixed": true,
+      "dataId": "a21d7301-8239-4cc8-8e3b-e2111abf9c79",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    },
+    {
+      "name": "23.800_DOORHOLE_bottomdoor_bottom",
+      "insertionPoint": "0, 0, +8",
+      "isFixed": true,
+      "dataId": "7c63d939-ea1f-4404-b1b9-acf1f6ba1428",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    },
+    {
+      "name": "23.800_DOORHOLE_topdoor_bottom",
+      "insertionPoint": "0, 0, +8",
+      "isFixed": true,
+      "dataId": "1940028c-d2d2-4325-86ec-653c93fc089e",
+      "useOriginal": true,
+      "useMirrored": true,
+      "followDoor": true
+    }
+  ],
+  "stabilizer": {
+    "name": "",
+    "insertionPoint": "0, 0, 0",
+    "isFixed": false,
+    "dataId": "129e03ed-671e-41a9-bdde-b7f86acdda7e",
+    "useOriginal": true,
+    "useMirrored": false
+  },
+  "parameters": {
+    "topMargin": "30",
+    "frontMargin": "0.0",
+    "loadCapacity": "50.0",
+    "bottomMargin": "0.0",
+    "doorTopDist": "0.0",
+    "doorBottomDist": "0.0",
+    "doorSideDist": "0.0",
+    "bottomDoorTopDist": "189",
+    "bottomDoorBottomDist": "0.0",
+    "bottomDoorSideDist": "0.0",
+    "shelfGap": "0.0",
+    "cabinetBROuterCorner": "0.0",
+    "cabinetBLOuterCorner": "0.0",
+    "cabinetTROuterCorner": "0.0",
+    "cabinetTLOuterCorner": "0.0",
+    "volumeOuterTopDist": "0.0",
+    "volumeOuterBottomDist": "0.0",
+    "volumeInnerTopDist": "0.0",
+    "volumeInnerBottomDist": "0.0"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "doorLayout": 6
+}

@@ -1,0 +1,20 @@
+{
+  "name": "9130 Yukon  Eiche Venni",
+  "searchTags": "Venni",
+  "grainDirection": 0.0,
+  "code": "",
+  "localTextureFileName": "9130 Yukon  Eiche Venni_color.jpg",
+  "localThumbnailFileName": "9130 Yukon  Eiche Venni_thumb.png",
+  "specularColor": "",
+  "reflectanceColor": "White",
+  "diffuseColor": "White",
+  "shininess": 0.0,
+  "transparency": 255,
+  "textureLength": 1682,
+  "environmentMapping": 0.0,
+  "customData": {},
+  "type": "",
+  "includeInDXF": true,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

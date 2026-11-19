@@ -1,0 +1,30 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "24.5",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "CapDia": "MarkerCapDia",
+    "CapDep": "MarkerCapDep",
+    "MarkDoorDia": "MarkerHDoorDia",
+    "MarkDoorDep": "MarkerHDoorDep",
+    "MarkSideDia": "MarkerHSideDia",
+    "MarkSideDep": "MarkerHSideDep"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "customData": {},
+      "isExpanded": false,
+      "dataId": "ed8c98e4-0ef4-4676-83a1-2f823513d0e3",
+      "name": "AD_R_HINGE_OVERLAY",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ],
+  "customData": {}
+}

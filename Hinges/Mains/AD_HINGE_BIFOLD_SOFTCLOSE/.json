@@ -1,0 +1,29 @@
+{
+  "parameters": {
+    "MD": "0.0",
+    "DoorCapX": "31.5",
+    "DoorMarkX": "6",
+    "DoorMarkY": "48",
+    "SideMarkX": "19",
+    "CapDia": "MarkerCapDia",
+    "CapDep": "MarkerCapDep",
+    "MarkDoorDia": "MarkerHDoorDia",
+    "MarkDoorDep": "MarkerHDoorDep",
+    "MarkSideDia": "MarkerHSideDia",
+    "MarkSideDep": "MarkerHSideDep"
+  },
+  "vendor": "",
+  "model": "",
+  "kitCode": "",
+  "tag": "",
+  "description": "",
+  "items": [
+    {
+      "isExpanded": false,
+      "dataId": "6b1e644b-d6ff-48c9-b61f-b926f6952b3c",
+      "name": "AD_HINGE_BIFOLD_SOFTCLOSE",
+      "insertionPoint": "0, 0, 0",
+      "enabled": true
+    }
+  ]
+}

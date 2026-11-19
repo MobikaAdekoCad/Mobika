@@ -1,0 +1,20 @@
+{
+  "name": "Cihaz_mat_antrasit",
+  "searchTags": "",
+  "grainDirection": -1,
+  "code": "",
+  "attribute1": "",
+  "attribute2": "",
+  "attribute3": "",
+  "attribute4": "",
+  "localTextureFileName": "arkalik.jpg",
+  "localThumbnailFileName": null,
+  "specularColor": "185, 185, 160",
+  "reflectanceColor": "150, 169, 150",
+  "diffuseColor": "225, 198, 193",
+  "shininess": 1.0,
+  "transparency": 255,
+  "textureLength": 70,
+  "roughness": 1.0,
+  "reflectivity": 0.0
+}

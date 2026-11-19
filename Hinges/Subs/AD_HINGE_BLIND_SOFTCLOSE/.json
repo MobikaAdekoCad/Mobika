@@ -1,0 +1,39 @@
+{
+  "vendor": "",
+  "model": "",
+  "parameters": {},
+  "holes": [],
+  "cuboids": [],
+  "dwgLayers": [],
+  "items": [
+    [
+      {
+        "name": "AD_HINGE_BLIND_INSET_BOSS_F",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": false,
+        "dataId": "ac6e6303-8872-46d7-bf3a-26a030c3c6dc",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_BLIF",
+        "insertionPoint": "0, 0, 0",
+        "enabled": true,
+        "isFixed": true,
+        "dataId": "229071d4-ddd2-4c6a-b6d9-b9a6f793a6c5",
+        "isStrech": false,
+        "stretchDirection": ""
+      },
+      {
+        "name": "MP_D_BLIF",
+        "insertionPoint": "0, 0, 0",
+        "enabled": false,
+        "isFixed": true,
+        "dataId": "0981658a-b505-4687-a0cc-5b642df0a685",
+        "isStrech": false,
+        "stretchDirection": ""
+      }
+    ]
+  ]
+}
