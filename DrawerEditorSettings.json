@@ -1,17 +1,25 @@
 {
   "presets": {
     "default": {
-      "drawerCount": 1,
+      "drawerCount": 3,
       "zValues": [
-        "4"
+        "4",
+        "22",
+        "22"
       ],
       "depthOrders": [
-        2
+        0,
+        0,
+        0
       ],
       "railModels": [
-        "Samet Smartslide Half Open Clip"
+        "Hettich Quadro V6 Clip",
+        "Hettich Quadro V6 Clip",
+        "Hettich Quadro V6 Clip"
       ],
       "boxModels": [
+        "DrwBox 5PV1",
+        "DrwBox 5PV1",
         "DrwBox 5PV1"
       ]
     }

@@ -185,7 +185,7 @@
   },
   "PlBackOff": {
     "type": "decimal",
-    "value": "90"
+    "value": "80"
   },
   "PlSideOff": {
     "type": "decimal",
@@ -193,7 +193,7 @@
   },
   "PlMinSideOff": {
     "type": "decimal",
-    "value": "20"
+    "value": "22"
   },
   "PlStdSideOff": {
     "type": "decimal",
