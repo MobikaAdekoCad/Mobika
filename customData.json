@@ -3,7 +3,12 @@
     "CustomDataList": []
   },
   "Component": {
-    "CustomDataList": []
+    "CustomDataList": [
+      {
+        "Key": "ROTALAR",
+        "Values": []
+      }
+    ]
   },
   "DWG": {
     "CustomDataList": []

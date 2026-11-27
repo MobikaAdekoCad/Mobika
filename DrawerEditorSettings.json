@@ -1,24 +1,20 @@
 {
   "presets": {
     "default": {
-      "drawerCount": 3,
+      "drawerCount": 2,
       "zValues": [
         "4",
-        "22",
         "22"
       ],
       "depthOrders": [
-        0,
         0,
         0
       ],
       "railModels": [
         "Hettich Quadro V6 Clip",
-        "Hettich Quadro V6 Clip",
         "Hettich Quadro V6 Clip"
       ],
       "boxModels": [
-        "DrwBox 5PV1",
         "DrwBox 5PV1",
         "DrwBox 5PV1"
       ]
