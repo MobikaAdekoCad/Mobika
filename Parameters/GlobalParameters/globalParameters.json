@@ -539,7 +539,7 @@
     "type": "decimal",
     "value": "TRUE"
   },
-  "TOP_LED": {
+  "LED_TOP": {
     "type": "decimal",
     "value": "TRUE"
   },
@@ -746,5 +746,21 @@
   "MicroTallWGola": {
     "type": "decimal",
     "value": "450"
+  },
+  "ESIT": {
+    "type": "decimal",
+    "value": "(W-PT-PT)/2-9"
+  },
+  "W": {
+    "type": "decimal",
+    "value": "500"
+  },
+  "DIKEY_ESIT": {
+    "type": "decimal",
+    "value": "(H-PT-PT-PLH)/2-9"
+  },
+  "H": {
+    "type": "decimal",
+    "value": "1000"
   }
 }

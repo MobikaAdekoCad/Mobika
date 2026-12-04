@@ -5,8 +5,34 @@
   "Component": {
     "CustomDataList": [
       {
-        "Key": "ROTALAR",
-        "Values": []
+        "Key": "ROTA_KODU_SAG_SOL_HRAF",
+        "Values": [
+          "10100001000001111"
+        ]
+      },
+      {
+        "Key": "ROTA_KODU_ALT_UST_SRAF",
+        "Values": [
+          "10100000100001111"
+        ]
+      },
+      {
+        "Key": "ROTA_KODU_ALT_MODUL_ALT",
+        "Values": [
+          "10100001100001111"
+        ]
+      },
+      {
+        "Key": "ROTA_KODU_ARKALIK",
+        "Values": [
+          "01000000001001111"
+        ]
+      },
+      {
+        "Key": "ROTA_KODU_KAYIT_TCON_TCARKA",
+        "Values": [
+          "10010000100001111"
+        ]
       }
     ]
   },
