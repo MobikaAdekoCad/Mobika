@@ -1,6 +1,6 @@
 {
   "name": "TEKYUZ-MATLAKE-RAL9001-KREMBEYAZ",
-  "searchTags": "",
+  "searchTags": "NOBU_TEK_YUZ_LAKE",
   "grainDirection": -1.0,
   "code": "",
   "localTextureFileName": "TEKYUZ-MATLAKE-RAL9001-KREMBEYAZ_color.png",
@@ -13,7 +13,7 @@
   "textureLength": 1000,
   "environmentMapping": 0.0,
   "customData": {},
-  "type": "",
+  "type": "LAKE",
   "includeInDXF": true,
   "roughness": 1.0,
   "reflectivity": 0.5,

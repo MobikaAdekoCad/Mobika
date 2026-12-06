@@ -1,6 +1,6 @@
 {
   "name": "TEKYUZ-PARLAKLAKE-OP133-SARI",
-  "searchTags": "M_Tekyuz_Parlak_Lake TYSIENA_DOOR TYSL100USTELKSIENA_DOOR TYSL100USTSYHSIENA_DOOR TYSL100YANELKSIENA_DOOR TYSL100YANSYHSIENA_DOOR TYSL200ELKSIENA_DOOR TYSL200BYZSIENA_DOOR TYSL200SYHSIENA_DOOR TYSL300ELKSIENA_DOOR TYSL300BYZSIENA_DOOR TYSL300SYHSIENA_DOOR VienaAhsap_Plinths  KitchenupAhsap_Plinths  TYSL100SIENA_DOOR  TYSL200SIENA_DOOR  TYSL300SIENA_DOOR ",
+  "searchTags": "NOBU_PARLAK_LAKE",
   "grainDirection": -1.0,
   "code": "",
   "localTextureFileName": "TEKYUZ-PARLAKLAKE-OP133-SARI_color.jpg",
@@ -13,7 +13,7 @@
   "textureLength": 1000,
   "environmentMapping": 0.0,
   "customData": {},
-  "type": "",
+  "type": "LAKE",
   "includeInDXF": true,
   "roughness": 1.0,
   "reflectivity": 0.5,
