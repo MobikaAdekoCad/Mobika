@@ -5,7 +5,7 @@
     {
       "center": "0,0,-4",
       "diameter": "12",
-      "depth": "14",
+      "depth": "11",
       "direction": "1,0,0",
       "enabled": true,
       "dataId": "92dc15d0-f965-474b-affa-76a101270578",
@@ -16,9 +16,9 @@
       "diameter": "5",
       "depth": "14",
       "direction": "-1,0,0",
-      "enabled": false,
+      "enabled": true,
       "dataId": "7b5d45a8-720c-4750-b344-110fa5dc4d49",
-      "isSideHole": false
+      "isSideHole": true
     },
     {
       "center": "0,0,-4+32",

@@ -762,5 +762,21 @@
   "H": {
     "type": "decimal",
     "value": "1000"
+  },
+  "LED_CABLE_W": {
+    "type": "decimal",
+    "value": "5"
+  },
+  "LED_CABLE_D": {
+    "type": "decimal",
+    "value": "3"
+  },
+  "LEDKABLOKANALILEFT": {
+    "type": "decimal",
+    "value": "TRUE"
+  },
+  "LEDKABLOKANALIRIGHY": {
+    "type": "decimal",
+    "value": "TRUE"
   }
 }

@@ -1,18 +1,22 @@
 {
   "presets": {
     "default": {
-      "drawerCount": 1,
+      "drawerCount": 2,
       "zValues": [
-        "4"
+        "4",
+        "22"
       ],
       "depthOrders": [
-        0
+        1,
+        1
       ],
       "railModels": [
-        "Hettich Quadro V6 Clip"
+        "Blum Tandembox Antaro C Single Border",
+        "Blum Tandembox Antaro C Single Border"
       ],
       "boxModels": [
-        "DrwBox 5PV1"
+        "DrwBox 2PV1",
+        "DrwBox 2PV1"
       ]
     }
   },
