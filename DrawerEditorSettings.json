@@ -1,20 +1,24 @@
 {
   "presets": {
     "default": {
-      "drawerCount": 2,
+      "drawerCount": 3,
       "zValues": [
         "4",
+        "22",
         "22"
       ],
       "depthOrders": [
         0,
-        0
+        0,
+        1
       ],
       "railModels": [
-        "Blum Tandembox Antaro C Inner",
-        "Blum Tandembox Antaro C Inner"
+        "Blum Tandembox Antaro M Inner",
+        "Blum Tandembox Antaro M Inner",
+        "Blum Tandembox Antaro M Inner"
       ],
       "boxModels": [
+        "DrwBox 2PV1",
         "DrwBox 2PV1",
         "DrwBox 2PV1"
       ]
