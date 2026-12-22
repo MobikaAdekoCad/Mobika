@@ -1,8 +1,14 @@
 {
   "lastUsedEdgeHinge": [
-    "SET Blum.hingeArr",
+    "LiftUp_Top.hingeArr",
     "0",
     "0"
   ],
-  "edgeHingeRobot": "0"
+  "edgeHingeRobot": "0",
+  "lastUsedMiddleHinge": [
+    "LiftUp_Btwn.hingeArr",
+    "0",
+    "0"
+  ],
+  "middleHingeRobot": "0"
 }
